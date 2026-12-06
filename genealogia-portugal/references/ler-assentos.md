@@ -77,3 +77,14 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - Confirma o ano no corpo do assento, não no título do livro.
 - "Aos vinte e nove dias…" seguido de "digo" é uma correção do pároco ("vinte e dois, digo vinte e nove").
 - Batismos costumam ser poucos dias depois do nascimento; nem sempre.
+
+## Acrescentado na versão 0.2.1
+
+- **Quando mudou o que os assentos nomeiam.** Em várias dioceses uma ordem de visitação mandou declarar os nomes dos pais e dos avós a partir de uma data (no caso estudado, agosto de 1732, na Madeira); com o tempo o costume relaxou. Antes dessa data, a ausência de avós não é falha de pesquisa; muito depois, dá-se o mesmo. Procura estas ordens nas margens e nas folhas finais dos livros, e nos registos de visitação. Para cada livro, anota até quando nomeia os avós.
+- **Os assentos de casamento com os quatro (ou oito) avós** são dos mais rendíveis: criam vários antepassados de uma vez. Lê sempre o assento inteiro, não só a filiação. Um casamento que diz «neta materna de X e Y» pode revelar uma filha do casal que não se conhecia; regista como inferência.
+- **Dispensas**: o grau escrito é uma pista e um teste. Segundo grau = primos direitos; terceiro = primos em segundo grau; quarto = um bisavô comum. «Grau igual» = os dois à mesma distância do tronco; «uma só via» = um só tronco; «afinidade» = parentesco por casamento anterior (pode haver dispensa sem parentesco de sangue). Procura o casal comum a essa distância.
+- **Ler ampliando**: amplia a imagem até três vezes e espera pela versão nítida; confirma números por extenso («vinte e nove» / «trinta e nove»; «oitocentos» pode ser «setecentos»). Um erro de idade inventa pessoas.
+- **Um assento cortado entre duas imagens** perde nomes (sobretudo o da mãe): lê o fim de uma e o início da seguinte.
+- **Tinta que passa de um lado para o outro** da folha esconde nomes; o registo, o índice do arquivo e o OCR podem ler coisas diferentes. Marca a leitura como duvidosa e deixa o assento para a sala de leitura.
+- **Os óbitos do séc. XVIII** dão estado civil, sepultura e, por vezes, o testamento resumido (hábito, missas, acompanhantes, herdeiros, testamenteiro); os do XIX dão idade, cônjuge, pais e naturalidade dos pais. As missas «pelos pais, sogros, maridos» revelam parentescos e casamentos anteriores.
+- **Os batismos de 1860–1910** (Madeira) nomeiam os quatro avós, com notas na margem de casamento e óbito; ler o batismo de um irmão sobe uma geração.

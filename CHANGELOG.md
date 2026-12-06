@@ -1,5 +1,14 @@
 # Alterações
 
+## 0.2.1 — dezembro de 2026
+- Lições de mais de 90 sessões de um caso real passam para as referências:
+  - `armadilhas.md`: homónimos em cadeia, o mesmo homem com apelidos diferentes, apelidos como desambiguadores, «de sua mãe», árvores colaborativas e correspondências copiadas, filiações sem nó criado na árvore.
+  - `familysearch-texto-completo.md`: paginação, varrimento por chamada interna com expressão regular, um ark por imagem, tabelas de calibração, livros mal catalogados.
+  - `ler-assentos.md`: ordens de visitação que mudam o conteúdo dos assentos, dispensas como teste (grau igual, uma só via, afinidade), leitura com ampliação.
+  - `provas-e-organizacao.md`: auditoria de dispensas, backups, ids únicos antes do GEDCOM, registo de negativos firmes e não firmes.
+  - `quando-o-online-acaba.md`: prazos e custos de reproduções, passaportes, expostos, testamentos de mão comum.
+  - Nova referência `condicao-social-e-escravatura.md`.
+
 ## 0.2.0 — dezembro de 2026
 - Graus de prova novos (`orig`, `indice`, `prob`, `hip`, `duv`, `refut`), níveis por facto e grupos de independência; o padrão de prova (GPS) e a análise de fontes de Mills.
 - Novas referências: leitura com IA (protocolo), Madeira 1500–1700, ADN e endogamia.

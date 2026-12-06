@@ -93,3 +93,17 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 - Na pesquisa de registos indexados (não a de texto completo), um parâmetro de coleção vazio no endereço pode dar erro: tira-o em vez de o deixar em branco.
 - A sessão do FamilySearch expira (por exemplo, de um dia para o outro). Se a página mostrar "Entrar", pede à pessoa para iniciar sessão — o agente não escreve palavras-passe.
 - Perfis da árvore colaborativa com **muitas fontes anexadas** podem dar pistas de uma geração — mas continuam a ser derivados: segue as fontes até à imagem.
+
+## 7. Técnicas de escala (acrescentado na 0.2.1)
+
+- **Paginar**: junta `&offset=N` (com `count=100`) ao endereço de pesquisa; a primeira página mostra só os primeiros cem resultados. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: divide por lugar, por livro ou por par de nomes.
+- **Varrer com a chamada interna do próprio site**: a página de resultados chama um serviço de texto completo que devolve, por imagem, o texto transcrito e o identificador. Com a sessão da pessoa já iniciada, um `fetch` dentro da página permite varrer centenas de imagens e filtrar por expressão regular. Serve só para triagem: cada acerto confirma-se à vista. Pesquisa só por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos.
+- **Cada imagem tem o seu ark**; mudar o parâmetro `i` não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
+- **Tabela de calibração** imagem → mês/ano por livro, guardada nas notas; relação fólio ≈ imagem + N nos livros com índice por fólio. Um livro de casamentos com índice alfabético por marido: ler primeiro o índice.
+- **Usa um separador de cada vez**; dois em simultâneo bloqueiam o visualizador. Guarda o ponto de leitura e confirma-o ao retomar.
+- **A pesquisa por ano (filtro de anos) devolve zero**; filtra por lugar e lê as datas no resultado.
+- **Procura nomes raros de mulher entre aspas**; nomes de homem e ofícios dão ruído.
+- **Onde há acentos, pesquisa as duas formas** e testa variantes deformadas do OCR («Pereira» lido «Pereyra» ou «Ferreira»).
+- **Mais de uma plataforma**: quando o OCR de uma falha, o índice de outra pode dar o livro e a folha.
+- **Livros mal catalogados**: um livro de «crismas» ou «índices» pode ser um livro de batismos completo; ver as primeiras imagens de um livro (às vezes há traslados de assentos mais antigos, copiados em visitação) antes de concluir que a série começa no ano do título.
+- **A invocação da igreja e o nome do pároco** são as chaves de controlo mais seguras.

@@ -125,3 +125,17 @@ Uma família não é uma lista de nomes. No fim, entrega duas coisas:
 2. **A história da família** em capítulos (guia em `templates/historia-da-familia.md`): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
 Antes de partilhar qualquer uma: `--so-falecidos`, e ver `privacidade-e-etica.md`.
+
+## Acrescentado na versão 0.2.1
+
+### Auditorias que valem a pena
+- **Auditoria de coerência** (`scripts/auditoria_arvore.py`): datas impossíveis, intervalos de geração > 60–70 anos, filho casado antes de nascer, duplicados, ids repetidos. Corre-a sempre que a árvore crescer muito: apanha o que a leitura documento a documento não vê (no caso real, um salto de 73 anos entre pai e filho). Quando um elo falha, baixa o grau e anota; não apagues.
+- **Auditoria das dispensas**: para cada casamento entre parentes calcula, a partir da árvore, o grau canónico e compara com o grau escrito no assento; faz também o teste negativo (sem dispensa não pode haver antepassado comum até ao 4.º grau). É um teste independente da árvore: três acertos exatos valem mais do que mil nomes concordantes. Se o resultado depende de um elo em dúvida, diz-o.
+- **Antes de exportar o GEDCOM**: ids únicos (ids repetidos fazem os sites fundir pessoas) e os nomes compostos separados do apelido, com lugares completos.
+- **Backups numerados** da árvore no fim de cada livro ou bloco de trabalho, com contagens por grau de prova e por geração.
+
+### Registar o que não resultou
+- Regista os negativos com detalhe (livro, imagens, nomes procurados) e diz se foram firmes (imagens legíveis) ou não firmes (tinta, margens, OCR). «Procurado, nada achado» numa fonte não é ausência de rasto.
+- No fim de cada bloco escreve um balanço: livros varridos, rendimento, contagens, verificações pendentes, o que só se resolve com imagens sem índice, presença no arquivo, custo ou ADN.
+- **Não escrevas horas ou durações sem consultar o relógio**; relatórios de tempo estimados de cabeça saem sistematicamente errados.
+- Um colapso de linhagem (o mesmo casal por dois caminhos) marca-se, não se duplica.

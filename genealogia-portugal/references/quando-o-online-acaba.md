@@ -39,3 +39,12 @@ Fundos concretos (Resíduos e Capelas, inventários, arquivo Clode, Câmara Ecle
 
 ## Saber parar
 Uma linha que fecha num exposto, num filho de pais incógnitos ou num livro perdido **é um resultado**, não um falhanço. Regista onde fecha, porquê, e o que a poderia reabrir (documento concreto ou ADN).
+
+## Acrescentado na versão 0.2.1
+
+- **Pedidos de reproduções a arquivos**: confirma o custo por imagem e o prazo de disponibilidade (num caso, as imagens ficam online só 30 dias: descarrega logo). Regra útil: só usar fontes gratuitas e deixar o resto para a sala de leitura, com a cota completa e o que cada assento deve provar.
+- **Passaportes dos governos civis** (índices por ano) apanham irmãos que emigraram, com nomes dos pais; úteis sobretudo para 1876–1890 e para destinos como o Brasil e os EUA. Listas de passageiros (Boston, Ellis Island) e passaportes de regresso dão idades, aspeto, acompanhante e datas.
+- **Livros de expostos**: ler por inteiro os livros do período antes de concluir que não há rasto; o nome de quem criou a criança («criado em casa de…») é a pista; contas dos expostos e livros de amas podem estar sem imagem. Depois só ADN.
+- **Testamentos «de mão comum»** (casal) aprovados pelo escrivão do juiz de paz ou tabelião: ficam nos fundos locais, nomeiam herdeiros e testamenteiros.
+- **Fundos de família** (inventários, partilhas, escrituras) confirmam irmãos; verifica se a linha que deixou o fundo é mesmo a tua e não um colateral.
+- **Assentos sem imagem online** acumulam-se numa lista única de pedidos, com cota, folha e o que provam.

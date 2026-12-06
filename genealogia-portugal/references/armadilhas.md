@@ -38,3 +38,27 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 15. **Antes de mudar uma ligação, procura nas tuas notas.** É fácil "corrigir" algo que outro assento já resolveu.
 16. **Não generalizes a partir de uma pesquisa**: "os batismos desta freguesia não nomeiam avós" pode ser verdade para um livro e falso para o seguinte.
 17. **Marca o grau de certeza no momento**, não depois. Depois esquece-se de que era um palpite.
+
+## Acrescentado na versão 0.2.1 (do mesmo caso real)
+
+### Identidade e nomes
+18. **O mesmo homem aparece com apelidos diferentes** (o do pai num assento, o da mãe noutro; ou o apelido de uma casa). Confirma a identidade com uma terceira fonte (passaporte, óbito, casamento). O contrário também vale: filhos do mesmo casal podem usar apelidos diferentes, por isso procurar por um só apelido perde metade dos irmãos.
+19. **Os apelidos começaram como desambiguadores** (alcunha, sítio, ofício, padrinho, a mãe ou uma avó) numa freguesia com poucas centenas de famílias. Por isso passam pela linha das mulheres, mudam de geração para geração, e o patronímico muda enquanto a alcunha fica. Um apelido igual ao de um padrinho, de um mercador estrangeiro ou de um povoador famoso é hipótese, não ligação.
+20. **A fórmula «de sua mãe»** num assento antigo não marca filho natural nem pai defunto; pode ser só o estilo do escrivão. Verifica no resto do livro antes de a interpretar.
+21. **Nomes religiosos** («de Jesus», «da Conceição», «do Nascimento») não são apelidos de família e variam de um assento para outro; aceita a variante se o pai, o sítio e as datas batem.
+22. **Naturalidades trocadas entre dois assentos** (ele de uma freguesia e ela de outra, e no outro assento ao contrário) podem ser dois casais diferentes, não erro. Procura primeiro um segundo casal homónimo.
+23. **Dois homens com o mesmo nome e mulheres diferentes na mesma freguesia** podem ser três: o pai, o filho e um homónimo sem relação. Só um cônjuge ainda vivo, uma data ou o nome dos pais separam. Mantém dois nós até haver prova.
+24. **Filho «segundo/terceiro do nome»** indica irmãos que morreram antes. Procura óbitos de crianças e notas marginais.
+
+### Fontes e plataformas
+25. **Os índices automáticos (HTR) deformam apelidos de forma sistemática** (um «B» maiúsculo cursivo lido como outra letra, «Barros» por «Balos»). Pesquisa as variantes deformadas; se um apelido raro foi lido igual por arquivistas ao longo de décadas, é real.
+26. **Árvores colaborativas**: datas redondas (1520, 1539), um salto súbito para o continente antes de 1600, uma «âncora» que é só um gráfico de ascendência, um pai nascido depois do filho, ou um perfil com fontes espalhadas por décadas e países são sinais de fusão de várias pessoas. As «correspondências inteligentes» de outros sites copiam-se umas às outras: repetição não é prova independente. O valor delas é dar leituras alternativas de nomes estragados e pistas de emigração, que depois se verificam no livro.
+27. **Resumos de catálogos de arquivo são fontes derivadas**; contradizendo o assento, fica o assento. Um assento isolado que contradiz três fontes primárias independentes é provavelmente erro do padre.
+28. **Um assento mais próximo da pessoa** (o seu próprio casamento) prevalece sobre o de um descendente, onde o escrivão pode repetir nomes de outra geração. As idades nos óbitos são aproximadas: não escolhas sozinho um casamento por elas.
+29. **Uma assinatura autógrafa** decide a grafia de um apelido melhor do que o texto do escrivão. Quem assina com uma cruz não sabia escrever; isto não separa pai e filho homónimos.
+30. **Procurar duas vezes na árvore antes de dizer que falta a ascendência**: a pessoa pode já estar ligada noutro nó; e antes de «corrigir» uma filiação, ler o documento-mestre (o casamento já lido pode ter dado a resposta).
+31. **Factos de filiação escritos nas fichas mas sem nó criado na árvore** escondem antepassados (no caso real, 54 pessoas). Ao fechar cada sessão, verifica se há filiações no texto sem nó correspondente.
+
+### Pessoas mencionadas só como padrinho ou testemunha
+32. Um padrinho prova que estava vivo e onde morava. Um padre que aparece como padrinho em vários ramos revela uma rede social, não parentesco.
+33. Um casal «candidato a pais» tem de ter um filho indexado com o nome e a idade certos; senão fica `hip`.
