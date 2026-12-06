@@ -1,0 +1,12 @@
+{
+  "name": "genealogia-portugal",
+  "owner": { "name": "Simão Barros" },
+  "metadata": { "description": "Skills de genealogia para registos portugueses" },
+  "plugins": [
+    {
+      "name": "genealogia-portugal",
+      "source": "./",
+      "description": "Método e ferramentas para pesquisar a família em registos portugueses (continente, Madeira e Açores)."
+    }
+  ]
+}

@@ -12,6 +12,14 @@ Esta skill nasceu de um caso real: várias semanas a reconstituir uma árvore ma
 
 Não deixes o passado da tua família morrer: as pessoas morrem, e a memória morre com elas. O que não foi escrito desaparece.
 
+
+## Instalar
+
+- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portugal` e depois `/plugin install genealogia-portugal@genealogia-portugal`. Para atualizar: `/plugin marketplace update`.
+- **Outros agentes:** `npx skills add sipearba-byte/genealogia-portugal`.
+- **Manual:** copia a pasta `genealogia-portugal/` para a pasta de skills do teu agente, ou carrega o ficheiro `.skill`.
+
+
 ## O que a skill faz
 
 - Diz **onde estão os livros** da tua freguesia (tombo.pt, DigitArq, ABM na Madeira, Açores, FamilySearch) e as datas que mudam o que um assento contém.

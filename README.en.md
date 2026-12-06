@@ -12,6 +12,14 @@ This skill comes from a real case: several weeks rebuilding a Madeiran family tr
 
 Useful for anyone with Portuguese roots: Portuguese families, the diaspora in Brazil, the US, Venezuela, the Caribbean, and anyone tracing an ancestor for a citizenship file.
 
+
+## Install
+
+- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portugal`, then `/plugin install genealogia-portugal@genealogia-portugal`. Update with `/plugin marketplace update`.
+- **Other agents:** `npx skills add sipearba-byte/genealogia-portugal`.
+- **Manual:** copy the `genealogia-portugal/` folder into your agent's skills folder, or load the `.skill` file.
+
+
 ## What it does
 
 - Tells the agent **where the books are** for a parish (tombo.pt, DigitArq district archives, Torre do Tombo, Madeira, Azores, FamilySearch).
