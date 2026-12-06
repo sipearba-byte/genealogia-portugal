@@ -10,6 +10,7 @@
   - Nova referência `condicao-social-e-escravatura.md`.
 - Correção apanhada pelo backtest: 4.º grau canónico = trisavós comuns (não bisavós); o ADN para escravatura tem limites e já não é apresentado como «a via que responde».
 - Removida a sugestão de varrer o FamilySearch por chamadas automáticas: os termos de uso proíbem recolha em massa. A skill recomenda uso humano normal.
+- Inspirado no estudo de skills de outros países: frases de teste de disparo (`evals/trigger-queries.json`), cláusula de âmbito na descrição, estados de conclusão, modelos de plano de pesquisa (com círculo FAN) e de argumento de prova, script `comparar_leituras.py` com testes.
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

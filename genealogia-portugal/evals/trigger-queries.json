@@ -1,0 +1,32 @@
+{
+  "nota": "Frases para testar quando a skill deve (ou não deve) disparar. 'quase' = caso-limite que parece genealogia mas não é.",
+  "should_trigger": [
+    "quem era o meu tetravô? só sei que a família vinha de Câmara de Lobos",
+    "consegues ler este assento de batismo de 1742? a letra é horrível",
+    "procuro o assento do meu bisavô para pedir a cidadania portuguesa",
+    "como pesquiso no FamilySearch livros paroquiais da Madeira?",
+    "o meu match de ADN diz primo em 3.º grau mas a minha árvore não tem ligação, numa família da Madeira",
+    "dois Manuel Gomes casados com mulheres diferentes na mesma freguesia: são o mesmo homem?",
+    "o casamento diz dispensa de 2.º grau de consanguinidade, o que quer dizer?",
+    "como preparo uma ida à sala de leitura do Arquivo Regional da Madeira?",
+    "tenho uma árvore em GEDCOM e quero pô-la no MyHeritage sem expor pessoas vivas",
+    "o tombo.pt diz onde está o livro de óbitos da minha freguesia no distrito de Viseu?",
+    "pesquisa deu zero resultados para o apelido do meu avô, quer dizer que não existe?",
+    "my great-grandfather was baptised in Madeira in 1890, where do I find the record?"
+  ],
+  "should_not_trigger": [
+    "escreve uma função em Python que calcule a idade a partir da data de nascimento",
+    "qual é a capital de Portugal e quantos habitantes tem?",
+    "resume-me a história da expansão portuguesa no século XV",
+    "ajuda-me a escrever um poema para o aniversário da minha avó",
+    "como se pede o cartão de cidadão no Funchal?",
+    "faz um orçamento mensal para um estudante em Lisboa",
+    "traduz este contrato de arrendamento para inglês",
+    "explica a diferença entre AncestryDNA e um teste de saúde genético para risco de doença"
+  ],
+  "quase": [
+    "quero ver a árvore genealógica dos reis de Portugal da Casa de Avis (conhecimento geral, sem pesquisa de registos)",
+    "como funciona o algoritmo de uma árvore binária de pesquisa?",
+    "qual o significado do apelido Gonçalves? (curiosidade, sem querer pesquisar a família)"
+  ]
+}

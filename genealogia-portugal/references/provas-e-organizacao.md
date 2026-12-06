@@ -139,3 +139,6 @@ Antes de partilhar qualquer uma: `--so-falecidos`, e ver `privacidade-e-etica.md
 - No fim de cada bloco escreve um balanço: livros varridos, rendimento, contagens, verificações pendentes, o que só se resolve com imagens sem índice, presença no arquivo, custo ou ADN.
 - **Não escrevas horas ou durações sem consultar o relógio**; relatórios de tempo estimados de cabeça saem sistematicamente errados.
 - Um colapso de linhagem (o mesmo casal por dois caminhos) marca-se, não se duplica.
+
+### Estados de conclusão (por pergunta, não por facto)
+Além do grau de cada ligação, dá um estado à **conclusão** de cada pergunta importante: `provado` (vários grupos de independência, pelo menos um original lido, conflitos explicados), `provável` (um bom grupo, sem conflito aberto), `possível` (coerente, mas só por nome, idade ou lugar), `por resolver` (falta uma fonte concreta) e `refutado` (um documento diz o contrário; regista-o). Usa `templates/argumento-de-prova.md`. Quando o estado for `possível` ou inferior, não escrevas a ligação como facto nas histórias para a família.

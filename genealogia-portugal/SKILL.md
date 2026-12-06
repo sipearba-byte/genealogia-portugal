@@ -1,7 +1,7 @@
 ---
 name: genealogia-portugal
 description: >-
-  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania").
+  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania"). Não é para genealogia de casas reais ou figuras históricas sem pesquisa de registos, nem para código, nem para pedidos de documentos atuais (cartão de cidadão).
 ---
 
 # Genealogia em registos portugueses
@@ -36,10 +36,11 @@ Obrigatório desde 1911. Para esse período, certidões completas dão pais, av�
 - Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
 - Ler cada assento: `references/ler-assentos.md`. Com IA: `references/leitura-com-ia.md` (transcrição diplomática, segunda leitura cega por outro modelo, rever sempre nomes e datas).
 - **Casamento primeiro, batismos depois.** Descobre cedo que livros nomeiam os quatro avós.
-- Regista cada pesquisa, incluindo os zeros e porquê: `templates/registo-de-pesquisas.md`.
+- Regista cada pesquisa, incluindo os zeros e porquê: `templates/registo-de-pesquisas.md`. Para um problema concreto, começa por `templates/plano-de-pesquisa.md` (inclui o círculo FAN: padrinhos, testemunhas, vizinhos).
+- Duas leituras cegas do mesmo assento? `scripts/comparar_leituras.py a.txt b.txt` lista as divergências e marca sempre nomes, números e abreviaturas.
 
 ### 5. Verificar antes de ligar
-Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência.
+Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência. Para ligações que importam, escreve um argumento de prova (`templates/argumento-de-prova.md`) com o estado da conclusão: `provado`, `provável`, `possível`, `por resolver` ou `refutado`.
 
 ### 6. Organizar
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
@@ -78,5 +79,5 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | `references/privacidade-e-etica.md` | Antes de publicar ou partilhar |
-| `templates/` | Entrevista, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família |
+| `templates/` | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família |
 | `evals/` | Casos de teste da skill |

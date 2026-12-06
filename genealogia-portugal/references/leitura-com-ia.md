@@ -18,7 +18,7 @@
 1. **Segmentar**: um assento de cada vez (o nome na margem e a data são as âncoras). Em projetos grandes, ~1 em cada 6 "registos" extraídos automaticamente eram dois assentos fundidos — e o padrinho de um passava para o outro.
 2. **Transcrição diplomática** primeiro: tal como está escrito, com as abreviaturas, sem corrigir. Marca `[?]` nas leituras incertas e `[ilegível]` no que não se lê. Nunca completes um nome "pelo contexto".
 3. **Segunda leitura cega**: outro modelo, de outra família (ou o modelo do Transkribus como testemunha não-IA), sem ver a primeira leitura.
-4. **Comparar** e rever à vista só as divergências — e **sempre** nomes, datas e números, mesmo quando concordam.
+4. **Comparar** (`scripts/comparar_leituras.py`) e rever à vista só as divergências — e **sempre** nomes, datas e números, mesmo quando concordam.
 5. **Expandir abreviaturas** com um glossário, guardando as duas formas (`Glz` → `Gonçalves`). Nunca normalizar apelidos.
 6. **Extrair** para o esquema fixo do tipo de assento (`templates/assento.json`), com o trecho de origem em cada campo.
 7. **Verificar**: campos obrigatórios presentes (ex.: batismo sem pai nem nota de "pais incógnitos" → suspeito), datas coerentes com o livro e com os assentos vizinhos, nenhum nome copiado do assento ao lado.
