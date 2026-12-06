@@ -17,6 +17,7 @@
 - Nova referência `por-distrito.md`: por onde começar em cada distrito, ilhas incluídas, com o que não foi confirmado marcado.
 - Revisão independente: scripts passam a proteger por defeito pessoas possivelmente vivas (também as sem datas), usam códigos neutros na página HTML e têm `--incluir-vivos` para desligar; princípio 9 (termos das plataformas); corrigidos Porto/Braga/Coimbra, 1859/1732, grau e ADN nos casos de teste, títulos e contagens.
 - Plugin e marketplace (`.claude-plugin/`), validados com `claude plugin validate`; instruções de instalação nos README.
+- READMEs reescritos em tom mais direto, com a nota de uso de IA; CONTRIBUTING.md e modelo de *issue* «Lição nova»; secção «Melhorar a skill» (o agente propõe partilhar lições, só com autorização do utilizador).
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

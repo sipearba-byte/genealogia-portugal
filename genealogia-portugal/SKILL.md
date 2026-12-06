@@ -65,6 +65,9 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
 - No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 
+## Melhorar a skill
+Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha nova, uma forma de pesquisar que funcionou, um erro nas referências), diz ao utilizador no fim e pergunta se quer partilhá-lo com quem mantém a skill. Só se disser que sim, escreve o texto de uma *issue* (modelo «Lição nova» em `CONTRIBUTING.md`), sem nomes de famílias reais nem dados de pessoas vivas, mostra-lho e deixa que seja ele a enviá-lo. Nunca envies nada sozinho.
+
 ## Ficheiros desta skill
 
 | Ficheiro | Quando ler |
