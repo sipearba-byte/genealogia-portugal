@@ -12,6 +12,7 @@
 - **Ancestry e 23andMe** não aceitam ficheiros de fora. A 23andMe mudou de dono em 2025, depois de falência.
 - **FamilyTreeDNA**: Y-ADN (incluindo Big Y), ADNmt e projetos de grupo; aceita alguns ficheiros de outras empresas.
 - **GEDmatch**: comparação entre empresas; tem opções de partilha com autoridades — lê e decide.
+- **Nunca colas tokens ou credenciais da tua conta de ADN num site ou ferramenta de terceiros** (nem em «truques» que prometem mais dados). Percentagens abaixo de 1 % são ruído estatístico, não sinal. Ferramentas que leem o ficheiro bruto só no teu browser são menos arriscadas, mas confirma o que fazem antes de o carregares.
 
 ## Endogamia
 Em ilhas e aldeias pequenas, os casais tinham muitas vezes antepassados em comum. Consequência: os *matches* parecem mais próximos do que são.

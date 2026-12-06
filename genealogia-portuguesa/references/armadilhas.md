@@ -72,3 +72,12 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 37. **A pesquisa de texto completo do FamilySearch é inconsistente**: a mesma pesquisa pode dar milhares de resultados de manhã e zero à tarde. Um zero sem pesquisa de controlo não é prova de ausência. Repete a pesquisa, noutra hora ou com outro filtro, antes de o registares como zero.
 38. **Quando erras, diz ao utilizador e corrige o dossiê na hora.** Anunciar como novo o que já estava registado, ou atribuir a uma pessoa o bloco de outra coluna, é normal que aconteça; o que estraga a confiança é descobri-lo mais tarde sem aviso.
 
+
+## Acrescentado na versão 0.2.3 (segunda passagem pelo chat de pesquisa)
+
+### Datas, nomes e crenças da família
+39. **Duas leituras diferentes da data de um batismo?** Antes de escolher, vê se uma veio do assento vizinho na mesma página: os assentos seguem-se de perto e as datas confundem-se. Amplia a imagem, marca a leitura incerta como «por confirmar» e mantém o resto da ficha.
+40. **O mesmo nome com grafias diferentes em índices diferentes** (Justina e Justiniana, Rosa e Roza) pode ser uma só mulher. Antes de criar duas pessoas, compara pais, sítio e datas.
+41. **Testa uma crença da família com uma tabela «contra / a favor».** Lista cada documento e o que diz. Um campo em branco num passaporte (por exemplo, «levando em sua companhia») e o estado civil declarado pesam mais do que uma lembrança. Diz sempre o que o documento **prova** e o que apenas **não exclui**: a crença pode ainda ser verdade num período sem documentos. No caso real, a família achava que um antepassado tinha formado família no estrangeiro; o passaporte e o bilhete de identidade diziam solteiro e viajou sozinho.
+42. **Um apelido que sugere origem estrangeira ou de prestígio só vale se a descendência o traça.** Vê os pais de quem o usa. No caso real, três pistas «exóticas» no mesmo dia caíram quando se leu o assento. O apelido pode vir da mãe, da avó ou do padrinho (ver 12).
+43. **A árvore de um parente é confirmação independente, não fonte principal.** Se ele chegou à mesma cadeia por memória ou certidões e tu por assentos, as duas rotas juntas valem muito. Pergunta-lhe de onde veio cada parte (memória oral, certidões, alguém mais velho), se tem documentos ou fotografias e quem são os pais dos casais do topo. Se a imagem da árvore for ambígua (parênteses, colunas), pede uma foto mais próxima em vez de adivinhar quem é irmão e quem é primo.

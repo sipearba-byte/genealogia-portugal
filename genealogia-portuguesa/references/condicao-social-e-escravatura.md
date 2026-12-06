@@ -19,3 +19,8 @@
 - Testamentos, missas pedidas e legados também mostram estatuto: hábito, acompanhamento de religiosos, trintários, pobres pagos para acompanhar; versus «cova da fábrica», «não fez testamento por ser pobre». Servem para a história, não para ligar pessoas.
 - **Contexto ≠ prova**: coincidência de apelido com um povoador, uma epidemia ou uma fome no ano do nascimento não se aplicam a um indivíduo sem documento.
 - Trata com cuidado temas dolorosos (abandono, ilegitimidade, pobreza, mortes de crianças, escravatura): para a família não são «só história».
+
+## Estatuto e que fontes esperar
+- Sinais num assento: noivos que «não sabem escrever» (assinam as testemunhas), moradores em sítios rurais, sem profissão declarada, sem «Dom/Dona» nem tratamento honorífico, casamento tardio. Testemunhas com nomes longos e compostos sugerem outra condição.
+- São indícios de contexto, não prova sobre um indivíduo, e não há vergonha nenhuma neles: era o caso da maioria da população rural.
+- Consequência para a pesquisa: famílias sem bens quase não deixam escrituras, testamentos nem inventários. Os caminhos são os registos paroquiais, os passaportes e as dispensas matrimoniais (os pobres também as pediam, e o processo pode trazer a árvore de parentesco desenhada).

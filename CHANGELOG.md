@@ -1,5 +1,13 @@
 # Alterações
 
+## 0.2.3 — dezembro de 2026
+- `armadilhas.md` (39-43): leituras diferentes da data de um batismo (assento vizinho), o mesmo nome com grafias diferentes, testar crenças da família com tabela «contra / a favor», apelidos de aparência estrangeira, a árvore de um parente como confirmação independente.
+- `condicao-social-e-escravatura.md`: sinais de estatuto num assento e que fontes esperar.
+- `arquivos-por-regiao.md`: receita do Archeevo, cópia integral em vez de narrativa, dispensas depositadas no Arquivo da Diocese, listas de passageiros dos EUA.
+- `adn-e-endogamia.md`: não colar credenciais de ADN em sites de terceiros.
+- `poupar-tempo-e-quando-bates-num-muro.md`: limites das tarefas agendadas (nuvem, sem browser nem login).
+- Fonte: segunda passagem pelas mensagens do utilizador e pelas correções do assistente no chat de pesquisa original.
+
 ## 0.2.2 — dezembro de 2026
 - `armadilhas.md` (34-38): índices que dão a um homem os avós maternos dos filhos, batismo não é nascimento, testar hipóteses de irmãos com as vidas dos pais, pesquisas de texto completo inconsistentes (zero sem controlo não é ausência), assumir o erro e corrigir o dossiê na hora.
 - `poupar-tempo-e-quando-bates-num-muro.md`: nova secção «Sessões longas sem supervisão» (não perguntar quando o utilizador pede, quando parar mesmo assim, pedidos a arquivos só depois de esgotar as outras plataformas).

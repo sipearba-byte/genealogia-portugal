@@ -17,6 +17,7 @@ Lições de um caso real em que semanas de pesquisa com IA gastaram muito limite
 - Se o utilizador disser que não quer perguntas durante um período («não me perguntes nada na próxima hora»), não perguntes. Decide o razoável, trabalha por blocos, escreve as dúvidas e as decisões numa lista e entrega tudo no fim com um balanço curto.
 - Mesmo assim, para e deixa a decisão ao utilizador quando for irreversível, custar dinheiro, enviar mensagens ou submeter pedidos a um arquivo em seu nome, ou exigir uma palavra-passe.
 - Fecha cada bloco com os ficheiros atualizados (notas, árvore, lista de pedidos), porque o utilizador pode voltar de outro dispositivo e não ver o que se passou.
+- **Tarefas agendadas correm na nuvem, numa sessão nova**: sem a memória da conversa e **sem o teu browser nem as tuas sessões iniciadas** (por exemplo, a do FamilySearch). Funcionam com o computador desligado, mas só servem para fontes abertas (contexto histórico, catálogos públicos, arquivos sem login). O que exige login ou a leitura de imagens no teu browser tem de ser feito ao vivo. Escreve o pedido agendado como se o agente não soubesse nada: estado da árvore, regras de prova, o que já foi tentado e as cotas.
 - **Antes de pedir reproduções a um arquivo**, procura o mesmo assento nas outras plataformas, que muitas vezes o mostram grátis (no caso real, cinco de sete pedidos previstos eram desnecessários). Junta os pedidos num só e confirma o custo.
 - Os limites e as janelas promocionais dos planos mudam: confirma-os na página oficial antes de os usares para um trabalho pesado.
 

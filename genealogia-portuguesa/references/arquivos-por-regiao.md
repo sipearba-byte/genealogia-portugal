@@ -44,6 +44,9 @@ Notas sobre o DigitArq:
 - Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. A base de casamentos não dá os pais dos noivos.
 - A pesquisa do Archeevo é **instável** (a mesma pesquisa dá milhares de resultados ou zero, sem padrão) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.
 - Pedidos de cópias e de busca são pagos e feitos com conta; se o link de download falhar, escreve ao arquivo.
+- **Navegar no Archeevo** (receita de um caso real; confirma se mudou): a caixa de pesquisa da página inicial só encontra títulos de volumes, não nomes dentro dos livros. Abre a descrição do volume e usa o botão **Visualizar**; o endereço do visualizador tem a forma `/viewer/descriptions/<descrição>/<imagem>`. Há painel de miniaturas, setas no fundo e «ajustar à altura» para ver a página inteira; amplia por região para ler. Em livros de batismos do fim do séc. XIX há um assento por página e a ordem das imagens nem sempre segue o número do assento: confirma pela margem.
+- **Pedido de cópias**: para um casamento civil pede a **cópia integral** e não a certidão de narrativa; a narrativa resume, a integral transcreve a filiação dos quatro pais. O balcão online também faz a procura de assentos que não localizas. No caso real havia um limite de registos por pedido e um intervalo entre pedidos; confirma as condições atuais na página do balcão. Se um ficheiro do pedido vier partido, diz ao arquivo qual (os outros costumam estar bem).
+- **Dispensas matrimoniais**: o arquivo indica que algumas séries paroquiais estão depositadas no **Arquivo da Diocese** e não no ABM. Antes de pedir um processo de dispensa, pergunta na sala de leitura onde ele está (visto num instrumento de descrição; confirma).
 - O **FamilySearch tem transcrição automática pesquisável** de muitos livros madeirenses, alguns desde o séc. XVI — o motor mais rápido para a Madeira (ver `familysearch-texto-completo.md`).
 - Para antes de 1700: `madeira-1500-1700.md`.
 
@@ -67,6 +70,7 @@ Notas sobre o DigitArq:
 ## Emigração
 
 - **EUA**: listas de passageiros, cartões de recrutamento da I Guerra, censos — com o nome adaptado (Francisco → Frank, Martins → Martin).
+  - Nos índices de listas de passageiros o ano pode estar um ano fora do manifesto, e um «Jr.» no índice pode querer dizer que o pai tinha o mesmo nome. O manifesto traz a última morada e o **parente mais próximo no país de origem**: abre a imagem em vez de te fiares no índice.
 - **Brasil**: listas de chegada e arquivos de imigração (por exemplo, o acervo digital do Museu da Imigração de São Paulo).
 - **Passaportes**: em alguns arquivos distritais, no ABM e na plataforma dos Açores. Podem trazer a família que viajava junta e a descrição física.
 - Pesquisa a forma portuguesa e a adaptada do nome.
