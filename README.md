@@ -18,7 +18,7 @@ Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 70
 - Cada ligação tem um grau de prova (visto no original, só em índice, provável, hipótese, em dúvida, refutado), e três cópias do mesmo assento contam uma vez.
 - Tem uma lista de armadilhas reais e um guia para quando o online acaba (sala de leitura, dispensas, testamentos, inventários).
 - Tem um guia da Madeira entre 1500 e 1700 e um guia de ADN para famílias endogâmicas.
-- Inclui scripts em Python, sem dependências: auditoria da árvore, exportação para GEDCOM e uma árvore interativa em HTML, com uma «Vista de cima» que mostra todos os antepassados num leque.
+- Inclui scripts em Python, sem dependências: auditoria da árvore, exportação para GEDCOM e uma árvore interativa em HTML, que mostra os antepassados de cima para baixo (tu no topo, depois os pais, os avós…), com clique em cada pessoa para ver os detalhes.
 - Ajuda a contar o que se descobriu: curiosidades, progresso por geração e a história da família em capítulos.
 
 ## Instalar

@@ -59,7 +59,7 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
-- **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..."` (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: carregar no pai ou na mãe sobe uma geração; cada cartão tem datas, lugares, ofício, **curiosidades**, grau de certeza e fontes. Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
+- **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..."` (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; as gerações mais distantes abrem-se com um «+». Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
 - **A história da família** em capítulos: `templates/historia-da-familia.md`.
 
 ## Como responder à pessoa

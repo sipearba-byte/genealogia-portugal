@@ -58,6 +58,17 @@ class TestScripts(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             self.assertIn("Rita Exemplo", open(out, encoding="utf-8").read())
 
+    def test_html_arvore_de_cima_para_baixo(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "a.html")
+            r = correr(os.path.join(S, "gerar_arvore_html.py"), EXEMPLO, out, "--raiz", "rita1990", "--incluir-vivos")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            t = open(out, encoding="utf-8").read()
+            self.assertIn('id="arv"', t)            # a tela da árvore
+            self.assertIn('id="painel"', t)         # painel de detalhes ao clicar
+            self.assertIn("Ver tudo", t)
+            self.assertNotIn("setPointerCapture", t)  # apanhava os cliques nos cartões
+
     def test_gedcom_omite_vivos_por_defeito(self):
         with tempfile.TemporaryDirectory() as d:
             out = os.path.join(d, "a.ged")

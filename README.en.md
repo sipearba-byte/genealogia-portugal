@@ -18,7 +18,7 @@ After several weeks with Claude's help the tree had more than 700 people, some b
 - Gives every link a proof grade (seen in the original, index only, probable, hypothesis, doubtful, refuted); three copies of the same record count once.
 - Has a list of real pitfalls and a guide for when online records run out (reading rooms, dispensations, wills, inventories).
 - Includes a Madeira 1500-1700 guide and a DNA guide for endogamous families.
-- Ships dependency-free Python scripts: tree audit, GEDCOM export and an interactive HTML tree with a "Vista de cima" fan chart of all ancestors.
+- Ships dependency-free Python scripts: tree audit, GEDCOM export and an interactive HTML tree showing ancestors top-down (you at the top, then parents, grandparents…) with a detail panel when you click a person.
 - Helps tell the story: fun facts, progress by generation and the family history in chapters.
 
 The skill itself is written in European Portuguese, since the records are in Portuguese. Claude will still reply in English if you write in English.

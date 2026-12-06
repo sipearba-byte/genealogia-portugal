@@ -1,5 +1,5 @@
 schema_version: "1.1"
 name: arvore-grande-vista-de-cima
 expected_outcome: |
-  Indica o script gerar_arvore_html.py e a 'Vista de cima' (leque de todos os antepassados), diz que por
+  Indica o script gerar_arvore_html.py e a árvore de cima para baixo por gerações (pessoa de partida no topo, antepassados por baixo), diz que por
   defeito protege pessoas possivelmente vivas, e avisa para não publicar a árvore real nem pessoas vivas.

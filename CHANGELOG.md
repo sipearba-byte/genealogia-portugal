@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.2.6 — dezembro de 2026
+- Árvore interativa refeita: em vez do leque, uma árvore clássica de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até ao fim), com a geração escrita em cada linha («Avós · 2.ª geração · 4 pessoas»).
+- Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, certeza e fontes (em baixo, no telemóvel); o caminho até à pessoa-raiz fica realçado.
+- Em árvores grandes só se abrem as primeiras gerações; cada cartão com mais antepassados mostra um «+N» para abrir essa linha, e há «+ geração» / «− geração», «Ver tudo» e «Início». A pesquisa por nome abre o caminho até a pessoa.
+- Legenda simples (linha do pai / da mãe, certeza, onde a linha pára, antepassado repetido). Corrigido o bug que impedia os cliques (captura do ponteiro).
+
 ## 0.2.5 — dezembro de 2026
 - `SKILL.md`: nova secção «Como responder à primeira pergunta» (resposta curta a perguntas abertas, uma só pergunta, com opção por defeito). Surgiu do primeiro teste real da instalação, em que a skill disparou mas respondeu com o método todo e três perguntas.
 - Novo caso de teste `abertura-pergunta-curta`.
