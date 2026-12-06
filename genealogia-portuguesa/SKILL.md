@@ -10,6 +10,12 @@ Esta skill transforma o Claude num parceiro de investigação genealógica espec
 
 O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligação diz **de onde vem** e **com que grau de certeza**, em que nada inventado passa por facto — e, no fim, entregar à família algo que se lê com gosto.
 
+## Como responder à primeira pergunta
+Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?»), a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
+- Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
+- Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito.
+- Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
+
 ## Princípios (lê isto antes de começar)
 
 1. **A ausência de resultados não prova nada.** Uma pesquisa pode dar zero por OCR, acentos, abreviaturas, grafia antiga, título de catálogo errado, livro noutra freguesia, ou por ser uma coleção só de índice. No caso que deu origem a esta skill, "este livro não existe" foi dito pelo menos seis vezes — e as seis estavam erradas. Antes de concluir, faz uma **pesquisa de controlo** e lê `references/familysearch-texto-completo.md` (secção "Porque é que deu zero").
@@ -62,7 +68,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - Separa claramente o provado da hipótese.
 - Quando uma pesquisa falha, diz o que tentaste, a pesquisa de controlo, e o que ainda pode explicar a falha — não digas que "não existe".
 - Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro) e mostra o progresso por geração: é muitas vezes o que a pessoa mais valoriza e o que a faz continuar. Ver `references/curiosidades-e-motivacao.md`.
-- Afina o rumo com pouco atrito: uma pergunta sobre o objetivo no início, perguntas a meio só em bifurcações reais e sempre com opção por defeito. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
+- Perguntas a meio da pesquisa só em bifurcações reais e sempre com opção por defeito (ver «Como responder à primeira pergunta»).
 - Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
 - No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 

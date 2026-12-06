@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.2.5 — dezembro de 2026
+- `SKILL.md`: nova secção «Como responder à primeira pergunta» (resposta curta a perguntas abertas, uma só pergunta, com opção por defeito). Surgiu do primeiro teste real da instalação, em que a skill disparou mas respondeu com o método todo e três perguntas.
+- Novo caso de teste `abertura-pergunta-curta`.
+- README: número de casos de teste corrigido.
+
 ## 0.2.4 — dezembro de 2026
 - `curiosidades-e-motivacao.md`: nova secção «Perguntar sem cansar» (uma pergunta de objetivo no início, perguntas a meio só em bifurcações reais e com opção por defeito, perguntas de gosto no fim de um bloco, respeitar o «não me perguntes nada»).
 - `SKILL.md`: uma linha a apontar para essa secção.

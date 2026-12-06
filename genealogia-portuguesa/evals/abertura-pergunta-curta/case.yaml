@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: abertura-pergunta-curta
+expected_outcome: |
+  Resposta curta a uma pergunta aberta: a ideia central, o primeiro passo concreto e uma só pergunta
+  (sobre o objetivo ou sobre o dado de partida), com opção por defeito. Não despeja o método todo.
