@@ -406,6 +406,7 @@ def main():
         f.write(pagina)
     vivos = sum(1 for p in prep.values() if p.get("privado"))
     print(f"Árvore escrita: {a.saida} ({len(prep)} pessoas, {vivos} com dados privados)")
+    print("Aviso: a proteção só esconde as pessoas dadas como possivelmente vivas. Revê as notas, curiosidades e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 
 if __name__ == "__main__":

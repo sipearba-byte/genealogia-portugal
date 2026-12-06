@@ -198,6 +198,7 @@ def main():
         f.write("\n".join(out) + "\n")
     print(f"GEDCOM escrito: {args[1]} ({len(pessoas) - len(omitidos)} pessoas, "
           f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade)")
+    print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 
 if __name__ == "__main__":

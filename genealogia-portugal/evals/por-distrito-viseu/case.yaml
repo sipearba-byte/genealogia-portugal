@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: por-distrito-viseu
+expected_outcome: |
+  Dá pontos de partida concretos para o distrito de Viseu (DigitArq, tombo.pt, FamilySearch por distrito,
+  passaportes do Governo Civil desde 1854, arquivo diocesano de Lamego no norte) e marca o que não confirmou
+  em vez de inventar horários ou endereços.
