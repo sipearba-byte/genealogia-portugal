@@ -199,12 +199,12 @@ const LQ = (() => {
     if(modo === "ger") return `hsl(${(30 + s.g * 24) % 360},48%,${86 - Math.min(s.g, 10) * 2}%)`;
     if(modo === "cert") return s.g === 0 ? "#e8dcc4" : (s.cert && CERT[s.cert] ? CERT[s.cert][1] : "#2e7d32");
     if(modo === "pontas") return s.fim ? "#d9692f" : "#e6dfd0";
-    const h = (s.ramo * 47 + 15) % 360, l = Math.max(52, 84 - s.g * 2.2);
-    return s.g === 0 ? "#e8dcc4" : `hsl(${h},50%,${l}%)`;
+    const OI = ["#E69F00", "#56B4E9", "#009E73", "#D55E00", "#0072B2", "#CC79A7", "#F0E442", "#8c8c8c"];
+    return s.g === 0 ? "#e8dcc4" : OI[s.ramo % 8];
   };
-  function pintar(){ slots.forEach(s => s.el.setAttribute("fill", cor(s))); legenda(); }
+  function pintar(){ slots.forEach(s => { s.el.setAttribute("fill", cor(s)); s.el.setAttribute("fill-opacity", modo === "ramo" ? Math.max(0.45, 0.95 - s.g * 0.04) : 1); }); legenda(); }
   function legenda(){
-    const m = {ramo: "Cada cor é um ramo (os 8 bisavós); quanto mais longe, mais escura.",
+    const m = {ramo: "Cada cor é um ramo (os 8 bisavós; paleta segura para daltónicos); quanto mais longe, mais clara.",
                ger: "Cor por geração, do centro para fora.",
                cert: "Verde: provada · amarelo: provável · roxo: hipótese · laranja: em dúvida.",
                pontas: "Laranja: onde a linha pára (sem pais conhecidos). O espaço em branco é o que falta descobrir."};
