@@ -1,6 +1,7 @@
 # Alterações
 
 ## 0.3.0 — dezembro de 2026
+- Fontes: nova linha sobre emigração para a Guiana Inglesa, Trindade e Suriname (com o que está verificado e o que não) e a cota-padrão do Registo Geral de Presos.
 - Exemplo público: `exemplo/familia-inventada.html` (+ `.json`, gerador e capturas de ecrã), uma família totalmente inventada de 254 antepassados em 9 gerações, para mostrar o resultado final sem expor ninguém real. Passa na auditoria do próprio repositório.
 - Árvore: cabeçalho mais compacto (a árvore ganha cerca de um terço mais de ecrã); notas e ajuda passam para a legenda. Teste novo que garante que o exemplo gera e audita sem avisos.
 
