@@ -28,7 +28,7 @@ Agregador independente: organiza por distrito → concelho → freguesia → liv
 
 | Onde | O quê |
 |---|---|
-| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) podem ainda responder: não está confirmado que redirecionem, por isso confirma no tombo.pt |
+| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado em vários distritos; ver `por-distrito.md`), mas muitos links antigos para livros deixaram de funcionar |
 | **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
 | **Porto, Braga, Coimbra** | Fontes menos fiáveis dizem que têm plataformas próprias (Porto, Braga/Universidade do Minho, Coimbra/Universidade); **não confirmado**. Confirma sempre o endereço no tombo.pt |
 | **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |

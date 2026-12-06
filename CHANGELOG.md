@@ -14,6 +14,7 @@
 - Árvore interativa: nova «Vista de cima», um leque zoomável com todos os antepassados (cores por ramo/geração/certeza/onde a linha pára, antepassados repetidos a dourado, rato e toque).
 - Nova referência `recursos-em-portugues.md`; corrigidas afirmações não confirmadas (redirecionamentos do DigitArq, plataformas de Porto/Braga/Coimbra, prazos de acesso).
 - Nova referência `curiosidades-e-motivacao.md` (como contar curiosidades e mostrar progresso por geração) e campo «Curiosidades e progresso» na nota de sessão.
+- Nova referência `por-distrito.md`: por onde começar em cada distrito, ilhas incluídas, com o que não foi confirmado marcado.
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

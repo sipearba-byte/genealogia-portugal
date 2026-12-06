@@ -30,7 +30,7 @@ Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós
 Obrigatório desde 1911. Para esse período, certidões completas dão pais, avós e idades. Antes, os livros paroquiais.
 
 ### 3. Encontrar o livro certo
-`references/arquivos-por-regiao.md`: tombo.pt diz onde está cada livro; o DigitArq unificado, Porto/Braga/Coimbra, o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
+`references/arquivos-por-regiao.md` e, por distrito, `references/por-distrito.md`: tombo.pt diz onde está cada livro; o DigitArq unificado, Porto/Braga/Coimbra, o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
 
 ### 4. Pesquisar e ler
 - Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
@@ -77,6 +77,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
+| `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |
 | `references/curiosidades-e-motivacao.md` | No fim de cada sessão; para contar o que se descobriu e manter a motivação |
 | `references/recursos-em-portugues.md` | Portais, bases, voluntários, cursos e ferramentas em português |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |
