@@ -62,3 +62,13 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 ### Pessoas mencionadas só como padrinho ou testemunha
 32. Um padrinho prova que estava vivo e onde morava. Um padre que aparece como padrinho em vários ramos revela uma rede social, não parentesco.
 33. Um casal «candidato a pais» tem de ter um filho indexado com o nome e a idade certos; senão fica `hip`.
+
+## Acrescentado na versão 0.2.2 (leitura das mensagens do utilizador no chat de pesquisa)
+
+### Índices, datas e hipóteses
+34. **Um índice pode dar a um homem os avós maternos dos filhos dele**, porque o indexador leu os avós do batizado como se fossem os do pai. Antes de inventar um «homónimo» para explicar pais diferentes, lê o batismo ou o casamento do próprio.
+35. **Batismo não é nascimento.** Guarda as duas datas. Um documento tardio (bilhete de identidade, passaporte, ficha militar) costuma dar o nascimento exato; usa-o para corrigir a ficha em vez de copiar a data do batismo.
+36. **Testa uma hipótese de irmãos entre dois ramos com as vidas dos pais.** Se a mãe de um estava viva, ou casada com outro homem, quando o outro nasceu, a hipótese cai. Quando uma hipótese enfraquece, baixa-a para `possível` e escreve porquê, em vez de a apagar em silêncio.
+37. **A pesquisa de texto completo do FamilySearch é inconsistente**: a mesma pesquisa pode dar milhares de resultados de manhã e zero à tarde. Um zero sem pesquisa de controlo não é prova de ausência. Repete a pesquisa, noutra hora ou com outro filtro, antes de o registares como zero.
+38. **Quando erras, diz ao utilizador e corrige o dossiê na hora.** Anunciar como novo o que já estava registado, ou atribuir a uma pessoa o bloco de outra coluna, é normal que aconteça; o que estraga a confiança é descobri-lo mais tarde sem aviso.
+

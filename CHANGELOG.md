@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.2.2 — dezembro de 2026
+- `armadilhas.md` (34-38): índices que dão a um homem os avós maternos dos filhos, batismo não é nascimento, testar hipóteses de irmãos com as vidas dos pais, pesquisas de texto completo inconsistentes (zero sem controlo não é ausência), assumir o erro e corrigir o dossiê na hora.
+- `poupar-tempo-e-quando-bates-num-muro.md`: nova secção «Sessões longas sem supervisão» (não perguntar quando o utilizador pede, quando parar mesmo assim, pedidos a arquivos só depois de esgotar as outras plataformas).
+- Fonte: leitura das mensagens do utilizador e das correções no chat de pesquisa original.
+
 ## 0.2.1 — dezembro de 2026
 - Lições de mais de 90 sessões de um caso real passam para as referências:
   - `armadilhas.md`: homónimos em cadeia, o mesmo homem com apelidos diferentes, apelidos como desambiguadores, «de sua mãe», árvores colaborativas e correspondências copiadas, filiações sem nó criado na árvore.
