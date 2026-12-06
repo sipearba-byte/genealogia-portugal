@@ -77,6 +77,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
+| `references/recursos-em-portugues.md` | Portais, bases, voluntários, cursos e ferramentas em português |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | `references/privacidade-e-etica.md` | Antes de publicar ou partilhar |
 | `templates/` | Entrevista, plano de pesquisa (com círculo FAN), argumento de prova, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família |

@@ -12,6 +12,7 @@
 - Removida a sugestão de varrer o FamilySearch por chamadas automáticas: os termos de uso proíbem recolha em massa. A skill recomenda uso humano normal.
 - Inspirado no estudo de skills de outros países: frases de teste de disparo (`evals/trigger-queries.json`), cláusula de âmbito na descrição, estados de conclusão, modelos de plano de pesquisa (com círculo FAN) e de argumento de prova, script `comparar_leituras.py` com testes.
 - Árvore interativa: nova «Vista de cima», um leque zoomável com todos os antepassados (cores por ramo/geração/certeza/onde a linha pára, antepassados repetidos a dourado, rato e toque).
+- Nova referência `recursos-em-portugues.md`; corrigidas afirmações não confirmadas (redirecionamentos do DigitArq, plataformas de Porto/Braga/Coimbra, prazos de acesso).
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

@@ -7,7 +7,7 @@
 - Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos — cerca de 26 instituições.
 - A lei só incorporou batismos, casamentos e óbitos. Outros livros (róis de confessados, irmandades, processos de casamento, dispensas) podem estar na diocese ou na paróquia.
 - Os livros mais recentes (cerca dos últimos 100 anos) estão nas **conservatórias** e passam aos arquivos por lotes.
-- Quase 90% dos livros paroquiais estão online (estimativa de genealogistas, 2024).
+- Uma estimativa de genealogistas (2024) fala em quase 90% dos livros paroquiais online; o tombo.pt mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
 
 ## Datas que mudam o que um assento contém
 
@@ -28,9 +28,9 @@ Agregador independente: organiza por distrito → concelho → freguesia → liv
 
 | Onde | O quê |
 |---|---|
-| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá |
+| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) podem ainda responder: não está confirmado que redirecionem, por isso confirma no tombo.pt |
 | **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
-| **Porto, Braga, Coimbra** | Plataformas próprias (Arquivo Distrital do Porto; Arquivo Distrital de Braga / Universidade do Minho; Arquivo da Universidade de Coimbra). Confirma o endereço no tombo.pt |
+| **Porto, Braga, Coimbra** | Fontes menos fiáveis dizem que têm plataformas próprias (Porto, Braga/Universidade do Minho, Coimbra/Universidade); **não confirmado**. Confirma sempre o endereço no tombo.pt |
 | **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |
 
 Notas sobre o DigitArq:
