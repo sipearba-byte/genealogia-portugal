@@ -38,6 +38,19 @@ Fala normalmente. Alguns exemplos:
 
 Guarda os dados da tua família numa pasta tua, fora deste repositório.
 
+## Exemplo
+
+Para veres o que esperar no fim da pesquisa (ou a meio dela), há uma **família inventada** de 254 antepassados em 9 gerações, gerada à mão para este repositório. Não é ninguém real.
+
+- Abre [`exemplo/familia-inventada.html`](exemplo/familia-inventada.html) no browser (ficheiro único, funciona offline). Começa com a pessoa, os pais e os avós; carrega em «+» para abrir mais, ou escolhe «Só o lado da mãe» para ver um ramo de cada vez.
+- Cada pessoa tem ficha com datas, onde viveu, ofício, fontes e o grau de certeza da prova.
+- O que a árvore mostra: antepassados repetidos (famílias que se cruzam), linhas que páram e porquê.
+
+![Árvore a abrir](exemplo/img/1-abre-com-pais-e-avos.png)
+![Só um ramo](exemplo/img/3-so-um-ramo.png)
+
+A tua árvore fica numa pasta tua, fora deste repositório: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id>`.
+
 ## Scripts
 
 ```bash

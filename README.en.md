@@ -30,6 +30,19 @@ The skill itself is written in European Portuguese, since the records are in Por
 - **Claude app:** download `genealogia-portuguesa.skill` and add it as a skill, if your plan allows it.
 - **By hand:** copy the `genealogia-portuguesa/` folder into your agent's skills folder.
 
+## Example
+
+To see what to expect at the end of the research (or midway), there is an **invented family** of 254 ancestors across 9 generations, built by hand for this repository. Nobody in it is real.
+
+- Open [`exemplo/familia-inventada.html`](exemplo/familia-inventada.html) in a browser (single file, works offline). It opens with the person, parents and grandparents; click "+" to open more, or use "Só o lado da mãe" (mother's side only) to see one branch at a time.
+- Each person has a card with dates, where they lived, occupation, sources and how well the claim is proven.
+- It also shows repeated ancestors (cousin marriages) and where a line stops and why.
+
+![Tree on opening](exemplo/img/1-abre-com-pais-e-avos.png)
+![One branch only](exemplo/img/3-so-um-ramo.png)
+
+Your own tree stays in a folder of yours, outside this repository: `python3 genealogia-portuguesa/scripts/gerar_arvore_html.py tree.json tree.html --raiz <id>`.
+
 ## Scripts
 
 ```bash

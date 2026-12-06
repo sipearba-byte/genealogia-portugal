@@ -90,5 +90,22 @@ class TestScripts(unittest.TestCase):
         self.assertIn("erro", r.stdout.lower())
 
 
+class TestFamiliaInventada(unittest.TestCase):
+    def test_exemplo_publico_gera_e_audita_sem_avisos(self):
+        ger = os.path.join(AQUI, "..", "..", "exemplo", "gerar_familia_inventada.py")
+        pub = os.path.join(AQUI, "..", "..", "exemplo", "familia-inventada.json")
+        with tempfile.TemporaryDirectory() as d:
+            j = os.path.join(d, "f.json"); h = os.path.join(d, "f.html")
+            self.assertEqual(correr(ger, j).returncode, 0)
+            # o ficheiro publicado tem de ser o que o gerador produz hoje
+            self.assertEqual(open(j, encoding="utf-8").read(), open(pub, encoding="utf-8").read())
+            r = correr(os.path.join(S, "auditoria_arvore.py"), j)
+            self.assertEqual(r.returncode, 0, r.stdout)
+            self.assertIn("Erros: 0   Avisos: 0", r.stdout)
+            r = correr(os.path.join(S, "gerar_arvore_html.py"), j, h, "--raiz", "ines1999", "--incluir-vivos")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn("Só o lado", open(h, encoding="utf-8").read())
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.3.0 — dezembro de 2026
+- Exemplo público: `exemplo/familia-inventada.html` (+ `.json`, gerador e capturas de ecrã), uma família totalmente inventada de 254 antepassados em 9 gerações, para mostrar o resultado final sem expor ninguém real. Passa na auditoria do próprio repositório.
+- Árvore: cabeçalho mais compacto (a árvore ganha cerca de um terço mais de ecrã); notas e ajuda passam para a legenda. Teste novo que garante que o exemplo gera e audita sem avisos.
+
 ## 0.2.9 — dezembro de 2026
 - Árvore: «Abrir tudo», «+ geração» e «Só o lado…» já não encolhem tudo até ficar ilegível; a vista fica legível, centrada em ti, e podes afastar com o zoom. Com a árvore muito afastada, as etiquetas das gerações escondem-se em vez de se empilharem. Quando há muitas pessoas abertas, a página sugere ver só um lado ou um ramo.
 - A nota sobre antepassados nos dois lados passa a ter o mesmo estilo das outras dicas.

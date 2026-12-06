@@ -102,10 +102,10 @@ PAGINA = r"""<!DOCTYPE html>
 :root{--fundo:#f6f1e7;--papel:#fffdf8;--tinta:#2b2118;--suave:#7a6a58;--linha:#d9cdb8;--acento:#8a5a2b}
 *{box-sizing:border-box}
 body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--fundo);color:var(--tinta)}
-header{padding:18px 16px 8px;text-align:center}
-h1{margin:0;font-size:1.5rem;font-weight:normal;letter-spacing:.02em}
-.sub{color:var(--suave);font-size:.9rem;margin-top:4px}
-.barra{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:8px 16px}
+header{padding:10px 16px 0;text-align:center}
+h1{margin:0;font-size:1.3rem;font-weight:normal;letter-spacing:.02em}
+.sub{color:var(--suave);font-size:.85rem;margin-top:2px}
+.barra{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:6px 16px}
 input{font:inherit;padding:8px 12px;border:1px solid var(--linha);border-radius:20px;width:min(360px,90vw);background:var(--papel)}
 button{font:inherit;padding:7px 14px;border:1px solid var(--linha);border-radius:20px;background:var(--papel);cursor:pointer;color:var(--tinta)}
 button:hover{border-color:var(--acento)}
@@ -136,12 +136,13 @@ summary{cursor:pointer;color:var(--acento)}
 
 #cima{max-width:1400px;margin:0 auto;padding:0 8px 30px}
 #cima[hidden]{display:none}
-.ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:4px 0 8px}
-.ferr .dica{flex-basis:100%;text-align:center;font-size:.82rem;color:var(--suave)}
+.ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;margin:3px 0 5px}
+.ferr button{padding:5px 12px;font-size:.92rem}
+.ferr .dica{flex-basis:100%;text-align:center;font-size:.8rem;color:var(--suave);line-height:1.25}
 .barra button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
 .area{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:900px){.area.com{grid-template-columns:1fr 370px}}
-#arv{width:100%;height:min(76vh,820px);display:block;background:var(--papel);border:1px solid var(--linha);border-radius:12px;touch-action:none;cursor:grab}
+#arv{width:100%;height:clamp(420px,calc(100vh - 215px),900px);display:block;background:var(--papel);border:1px solid var(--linha);border-radius:12px;touch-action:none;cursor:grab}
 #arv:active{cursor:grabbing}
 #arv .banda{fill:#f3ecdd;opacity:.55}
 #arv .ed{fill:none;stroke:#cbbfa8;stroke-width:1.6}
@@ -280,7 +281,7 @@ const ARV = (() => {
   const NW = 186, NH = 60, GX = 18, PITCH = NH + 66, LAB = 12;
   const GL = ["Ponto de partida", "Pais", "Avós", "Bisavós", "Trisavós", "Tetravós", "Pentavós", "Hexavós", "Heptavós", "Octavós"];
   const nos = [], porId = {};
-  let vis = [], rotulos = [], maxG = 0, prof = 0, foco = null, profF = 2, sel = null, T = {x: 0, y: 0, k: 1}, arrastou = false, feito = false;
+  let notaLados = "", vis = [], rotulos = [], maxG = 0, prof = 0, foco = null, profF = 2, sel = null, T = {x: 0, y: 0, k: 1}, arrastou = false, feito = false;
   const el = (tag, at, pai) => { const e = document.createElementNS(NS, tag); for(const k in at) e.setAttribute(k, at[k]); if(pai) pai.appendChild(e); return e; };
   const linhas = nome => {  // até 2 linhas de ~24 caracteres
     const pal = String(nome || "?").split(/\s+/), out = [""]; const M = 24;
@@ -371,6 +372,8 @@ const ARV = (() => {
     l.push(`<span style="flex-basis:100%;justify-content:center">A barra colorida à esquerda de cada cartão mostra a certeza da ligação ao filho/filha por cima.</span>`);
     if(nos.some(s => s.fim)) l.push(`<span><i style="background:#d9692f;border-radius:50%"></i>aqui a linha pára (pais por descobrir)</span>`);
     if(Object.values(porId).some(a => a.length > 1)) l.push(`<span><i style="background:#b8860b;border-radius:50%"></i>2× = o mesmo antepassado por mais de um caminho</span>`);
+    if(notaLados) l.push(`<span style="flex-basis:100%;justify-content:center">${esc(notaLados)}</span>`);
+    l.push(`<span style="flex-basis:100%;justify-content:center">Carrega numa pessoa para ver os detalhes · arrasta para mover · roda ou aperta com dois dedos para ampliar.</span>`);
     document.getElementById("arvleg").innerHTML = l.join("");
   }
   function aplicar(){
@@ -502,12 +505,9 @@ const ARV = (() => {
     botLado.forEach(b => { const l = b.dataset.lado; if(!l) return; const tem = nos[0].kids.some(k => k.lado === l);
       b.hidden = !tem; b.textContent = `Só o lado ${l === "p" ? "do pai" : "da mãe"} (${conta(l)})`; });
     const t = new Set(nos.map(x => x.id)).size - 1, soma = conta("p") + conta("m");
-    if(soma > t){ const n = document.createElement("div"); n.className = "dica"; n.textContent = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso a soma passa dos ${t}.`; lados.appendChild(n); }
+    if(soma > t){ notaLados = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso ${conta("p")} + ${conta("m")} passa dos ${t}.`; }
   }
   const dica = document.createElement("div"); dica.className = "dica"; dica.id = "prof"; ferr.appendChild(dica);
-  const dica2 = document.createElement("div"); dica2.className = "dica";
-  dica2.textContent = `${Object.keys(GER).length - 1} antepassados · ${Math.max(...Object.values(GER))} gerações. Carrega numa pessoa para ver os detalhes; arrasta para mover; roda ou aperta com dois dedos para ampliar.`;
-  ferr.appendChild(dica2);
   document.getElementById("t-arv").onclick = () => mostrar("arvore");
   document.getElementById("t-fic").onclick = () => mostrar("ficha");
   window.addEventListener("resize", () => { if(feito && !document.getElementById("cima").hidden) aplicar(); });
