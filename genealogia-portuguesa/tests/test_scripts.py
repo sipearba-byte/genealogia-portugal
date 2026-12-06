@@ -67,6 +67,8 @@ class TestScripts(unittest.TestCase):
             self.assertIn('id="arv"', t)            # a tela da árvore
             self.assertIn('id="painel"', t)         # painel de detalhes ao clicar
             self.assertIn("Ver tudo", t)
+            self.assertIn("Ver só este ramo", t)    # ver um ramo de cada vez
+            self.assertIn("Só o lado", t)           # lado do pai / da mãe, com contagem
             self.assertNotIn("setPointerCapture", t)  # apanhava os cliques nos cartões
 
     def test_gedcom_omite_vivos_por_defeito(self):

@@ -121,7 +121,7 @@ Corre a auditoria depois de cada sessão grande.
 ## 9. História em prosa e árvore interativa (a entrega final)
 
 Uma família não é uma lista de nomes. No fim, entrega duas coisas:
-1. **A árvore interativa** (`scripts/gerar_arvore_html.py`): uma página que abre no telemóvel ou no computador, sem internet. Mostra a árvore de cima para baixo: a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até onde o registo chega, com a geração escrita em cada linha (pais, avós, bisavós…). Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, grau de certeza e fontes; as gerações mais distantes abrem-se com um «+». Há também uma «Ficha» para navegar pai a pai.
+1. **A árvore interativa** (`scripts/gerar_arvore_html.py`): uma página que abre no telemóvel ou no computador, sem internet. Mostra a árvore de cima para baixo: a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até onde o registo chega, com a geração escrita em cada linha (pais, avós, bisavós…). Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, grau de certeza e fontes; ao abrir só se veem pais e avós, as gerações mais distantes abrem-se com um «+», e dá para ver só um ramo («Só o lado do pai/da mãe», «Ver só este ramo»), com o número de antepassados de cada lado. Há também uma «Ficha» para navegar pai a pai.
 2. **A história da família** em capítulos (guia em `templates/historia-da-familia.md`): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
 Antes de partilhar qualquer uma: confirma que a proteção de vivos está ligada (é o padrão), e ver `privacidade-e-etica.md`.

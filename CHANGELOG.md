@@ -1,5 +1,10 @@
 # Alterações
 
+## 0.2.8 — dezembro de 2026
+- Árvore interativa: ao abrir mostra só a pessoa, os pais e os avós (antes abria tudo em árvores pequenas). O resto abre-se com «+», «+ geração» ou «Abrir tudo».
+- Ver um ramo de cada vez: botões «Só o lado do pai (N)» e «Só o lado da mãe (N)» com o número de antepassados diferentes de cada lado, e «Ver só este ramo» no painel de qualquer pessoa. «Os dois lados» volta à vista completa.
+- O painel diz «Ainda sem datas conhecidas» quando falta nascimento e óbito.
+
 ## 0.2.7 — dezembro de 2026
 - Nova referência `fontes-para-conhecer-a-pessoa.md`: onde procurar o que os livros paroquiais não dizem (prisão política e crime comum, Inquisição, serviço militar, passaportes e emigração para o Havai, jornais, água e levadas, memória oral), com o estado de cada fonte («verificado» ou «por verificar») e um método para quem morreu a trabalhar quando não há lista nominal.
 - Honestidade sobre as levadas: não se encontrou lista de trabalhadores; a skill dá caminhos indiretos (ofício, causa de morte, jornal, oral, escrituras de heréus).

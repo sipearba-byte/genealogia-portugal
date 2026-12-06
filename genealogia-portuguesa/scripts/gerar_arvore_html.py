@@ -280,7 +280,7 @@ const ARV = (() => {
   const NW = 186, NH = 60, GX = 18, PITCH = NH + 66, LAB = 12;
   const GL = ["Ponto de partida", "Pais", "Avós", "Bisavós", "Trisavós", "Tetravós", "Pentavós", "Hexavós", "Heptavós", "Octavós"];
   const nos = [], porId = {};
-  let vis = [], rotulos = [], maxG = 0, prof = 0, sel = null, T = {x: 0, y: 0, k: 1}, arrastou = false, feito = false;
+  let vis = [], rotulos = [], maxG = 0, prof = 0, foco = null, profF = 2, sel = null, T = {x: 0, y: 0, k: 1}, arrastou = false, feito = false;
   const el = (tag, at, pai) => { const e = document.createElementNS(NS, tag); for(const k in at) e.setAttribute(k, at[k]); if(pai) pai.appendChild(e); return e; };
   const linhas = nome => {  // até 2 linhas de ~24 caracteres
     const pal = String(nome || "?").split(/\s+/), out = [""]; const M = 24;
@@ -303,15 +303,17 @@ const ARV = (() => {
     }
     nos.forEach(s => { (porId[s.id] = porId[s.id] || []).push(s); maxG = Math.max(maxG, s.g); const p = P[s.id]; s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]); });
     for(let i = nos.length - 1; i >= 0; i--){ const s = nos[i]; s.total = s.kids.reduce((a, k) => a + 1 + k.total, 0); }  // nos está em pré-ordem: filhos vêm depois
-    prof = nos.length <= 80 ? maxG : Math.min(4, maxG);
+    prof = Math.min(2, maxG);  // ao abrir: a pessoa, os pais e os avós; o resto abre-se a pedido
     nos.forEach(s => s.aberto = s.g < prof);
   }
+  const filhos = s => !s.aberto ? [] : (foco && s.emCam && s !== foco ? s.kids.filter(k => k.emCam) : s.kids);  // com um ramo em foco, só se vê esse caminho
+  const sub = (n, f) => { f(n); n.kids.forEach(k => sub(k, f)); };
   function desenhar_(){
     g.textContent = ""; gl.textContent = ""; vis = []; rotulos = [];
-    (function ver(s){ vis.push(s); if(s.aberto) s.kids.forEach(ver); })(nos[0]);
+    (function ver(s){ vis.push(s); filhos(s).forEach(ver); })(nos[0]);
     let cursor = 0;
     (function lay(s){
-      const k = s.aberto ? s.kids : [];
+      const k = filhos(s);
       if(!k.length){ s.x = cursor; cursor += NW + GX; } else { k.forEach(lay); s.x = k.reduce((a, c) => a + c.x, 0) / k.length; }
       s.y = s.g * PITCH;
     })(nos[0]);
@@ -358,6 +360,8 @@ const ARV = (() => {
     aplicar();
   }
   function estado(){
+    if(foco){ const n = new Set(); sub(foco, a => { if(a !== foco) n.add(a.id); });
+      document.getElementById("prof").textContent = `A ver só o ramo de ${P[foco.id].nome} (${n.size} antepassado${n.size === 1 ? "" : "s"} conhecido${n.size === 1 ? "" : "s"}). Carrega em «Os dois lados» para voltar.`; return; }
     document.getElementById("prof").textContent = prof >= maxG ? `A mostrar todas as ${maxG} gerações.` : `A mostrar ${prof} de ${maxG} gerações (carrega em «+» por baixo de um cartão para ver os pais dessa pessoa).`;
   }
   function legenda(){
@@ -406,7 +410,17 @@ const ARV = (() => {
   }
   function abrir(s){ mudar(() => { s.aberto = true; }, s); if(sel === s) escolher(s); }
   function recolher(s){ mudar(() => { s.aberto = false; }, s); if(sel === s) escolher(s); }
-  function geracoes(d){ mudar(() => { prof = Math.max(1, Math.min(maxG, prof + d)); nos.forEach(s => s.aberto = s.g < prof); }); if(d > 0) ajustar(); }
+  function focar(n){
+    mudar(() => {
+      nos.forEach(a => a.emCam = false);
+      if(!n || n === nos[0]){ foco = null; nos.forEach(a => a.aberto = a.g < prof); return; }
+      foco = n; profF = 2; for(let a = n; a; a = a.par){ a.emCam = true; a.aberto = true; }
+      sub(n, a => { a.aberto = a.g - n.g < profF; });
+    }); ajustar();
+  }
+  function geracoes(d){
+    if(foco){ mudar(() => { profF = Math.max(1, Math.min(maxG - foco.g + 1, profF + d)); sub(foco, a => { a.aberto = a.g - foco.g < profF; }); }); if(d > 0) ajustar(); return; }
+    mudar(() => { prof = Math.max(1, Math.min(maxG, prof + d)); nos.forEach(s => s.aberto = s.g < prof); }); if(d > 0) ajustar(); }
   function marcar(s){
     nos.forEach(a => { if(a.gr) a.gr.classList.remove("sel", "cam"); if(a.ed) a.ed.classList.remove("cam"); });
     s.gr.classList.add("sel");
@@ -417,12 +431,13 @@ const ARV = (() => {
     const p = P[s.id], rep = porId[s.id].length;
     const sub = s.g === 0 ? "Ponto de partida" : (s.g < GM.length ? `${nomeGer(s.g, p.sexo)} · ${s.g}.ª geração` : `${s.g}.ª geração`);
     let h = `<button class="fecha" aria-label="Fechar" onclick="ARV.fechar()">×</button><h2>${esc(p.nome)}</h2><div class="ger">${esc(sub)}${s.cert && CERT[s.cert] ? selo(s.cert) : ""}</div>`;
-    if(datas(p)) h += `<div class="linha">${esc(datas(p))}</div>`;
+    if(datas(p)) h += `<div class="linha">${esc(datas(p))}</div>`; else if(!p.privado) h += `<div class="linha rot">Ainda sem datas conhecidas.</div>`;
     h += fichaCorpo(p);
     if(rep > 1) h += `<div class="linha" style="color:#8a5a00">Este antepassado aparece ${rep}× na árvore (famílias que se cruzam).</div>`;
     if(s.fim && s.g > 0) h += `<div class="linha" style="color:#b04a12">Aqui a linha pára: ainda não se conhecem os pais.</div>`;
     else if(s.total) h += `<div class="linha rot">${s.total} antepassado${s.total > 1 ? "s" : ""} por cima desta pessoa.</div>`;
     h += `<div class="acoes">${p.privado ? "" : `<button onclick="ARV.ficha('${s.id}')">Ver a ficha completa</button>`}` +
+      (s.kids.length && s.g > 0 && s !== foco ? `<button onclick="ARV.focarSel()">Ver só este ramo</button>` : "") +
       (s.kids.length ? (s.aberto ? `<button onclick="ARV.recolher()">Esconder os antepassados</button>` : `<button onclick="ARV.abrirSel()">Mostrar os antepassados (+${s.total})</button>`) : "") +
       `<button onclick="ARV.centrarSel()">Centrar</button></div>`;
     document.getElementById("painel").innerHTML = h; document.getElementById("painel").hidden = false;
@@ -435,6 +450,7 @@ const ARV = (() => {
   }
   function escolherId(id){
     const lista = porId[id]; if(!lista) return false; mostrar("arvore");
+    if(foco && !lista.some(a => vis.includes(a))) focar(null);  // a pessoa procurada pode estar fora do ramo em foco
     let s = lista.find(a => vis.includes(a));
     if(!s){ s = lista[0]; mudar(() => { for(let a = s.par; a; a = a.par) a.aberto = true; }); }  // abre o caminho até esta pessoa
     escolher(s, true); return true;
@@ -470,12 +486,24 @@ const ARV = (() => {
     document.getElementById("cima").hidden = !arv; document.getElementById("vista").hidden = arv;
     document.getElementById("navfic").hidden = arv;
     document.getElementById("t-arv").className = arv ? "on" : ""; document.getElementById("t-fic").className = arv ? "" : "on";
-    if(arv && !feito){ feito = true; dados(); desenhar_(); requestAnimationFrame(inicio); }
+    if(arv && !feito){ feito = true; dados(); rotularLados(); desenhar_(); requestAnimationFrame(inicio); }
   }
   const ferr = document.getElementById("ferr");
-  [["Ver tudo", () => ajustar()], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
+  [["Ver tudo", () => ajustar()], ["Início", inicio], ["+ geração", () => geracoes(1)], ["− geração", () => geracoes(-1)], ["Abrir tudo", () => geracoes(999)], ["＋", () => zoom(1.35)], ["－", () => zoom(1 / 1.35)], ["Imprimir", () => window.print()]].forEach(([n, f]) => {
     const b = document.createElement("button"); b.textContent = n; b.onclick = f; ferr.appendChild(b);
   });
+  const conta = l => new Set(nos.filter(a => a.lado === l).map(a => a.id)).size;  // pessoas diferentes (um antepassado repetido conta uma vez)
+  const lados = document.createElement("div"); lados.className = "ferr"; lados.id = "lados"; ferr.parentNode.insertBefore(lados, ferr);
+  const botLado = [["Os dois lados", null], ["", "p"], ["", "m"]].map(([n, l]) => {
+    const b = document.createElement("button"); b.textContent = n; b.dataset.lado = l || "";
+    b.onclick = () => focar(l ? nos[0].kids.find(k => k.lado === l) : null); lados.appendChild(b); return b;
+  });
+  function rotularLados(){  // depois de dados(): só então se sabe quantos antepassados tem cada lado
+    botLado.forEach(b => { const l = b.dataset.lado; if(!l) return; const tem = nos[0].kids.some(k => k.lado === l);
+      b.hidden = !tem; b.textContent = `Só o lado ${l === "p" ? "do pai" : "da mãe"} (${conta(l)})`; });
+    const t = new Set(nos.map(x => x.id)).size - 1, soma = conta("p") + conta("m");
+    if(soma > t){ const n = document.createElement("div"); n.className = "dica"; n.textContent = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso a soma passa dos ${t}.`; lados.after(n); }
+  }
   const dica = document.createElement("div"); dica.className = "dica"; dica.id = "prof"; ferr.appendChild(dica);
   const dica2 = document.createElement("div"); dica2.className = "dica";
   dica2.textContent = `${Object.keys(GER).length - 1} antepassados · ${Math.max(...Object.values(GER))} gerações. Carrega numa pessoa para ver os detalhes; arrasta para mover; roda ou aperta com dois dedos para ampliar.`;
@@ -483,7 +511,7 @@ const ARV = (() => {
   document.getElementById("t-arv").onclick = () => mostrar("arvore");
   document.getElementById("t-fic").onclick = () => mostrar("ficha");
   window.addEventListener("resize", () => { if(feito && !document.getElementById("cima").hidden) aplicar(); });
-  return {mostrar, escolherId, ficha, fechar, abrirSel: () => sel && abrir(sel), recolher: () => sel && recolher(sel), centrarSel: () => sel && centrar(sel)};
+  return {mostrar, escolherId, ficha, fechar, abrirSel: () => sel && abrir(sel), recolher: () => sel && recolher(sel), centrarSel: () => sel && centrar(sel), focarSel: () => sel && focar(sel)};
 })();
 
 desenhar();
