@@ -50,7 +50,7 @@ Por defeito, o GEDCOM e a página omitem as pessoas que possam estar vivas (`--i
 
 ## Como foi feita e o que ainda falta
 
-Escrevi-a com a ajuda do Claude, da Anthropic, a partir de um caso real, e testei-a com 16 casos em português (há um 17.º, sobre a forma como a conversa abre, ainda por correr). As respostas das outras skills e dos modelos sem a skill também foram comparadas. Algumas partes não estão verificadas (os prazos legais de acesso aos registos, as regras de muitos arquivos); isso está assinalado nos ficheiros. Se encontrares um erro, abre uma *issue*.
+Escrevi-a com a ajuda do Claude, da Anthropic, a partir de um caso real, e testei-a com 16 casos em português (há mais dois, sobre a forma como a conversa abre e sobre as fontes para conhecer cada pessoa, ainda por correr). As respostas das outras skills e dos modelos sem a skill também foram comparadas. Algumas partes não estão verificadas (os prazos legais de acesso aos registos, as regras de muitos arquivos); isso está assinalado nos ficheiros. Se encontrares um erro, abre uma *issue*.
 
 Já existem boas skills de genealogia, por exemplo [sliday/genealogy-research](https://github.com/sliday/genealogy-research), a [receita portuguesa da Kinprove](https://github.com/Kinprove/genealogy-research-recipes) e a [isaac-familysearch](https://github.com/desouzawizard/isaac-familysearch). Esta não pretende substituí-las: o foco é a leitura de assentos portugueses, a Madeira e os Açores em profundidade, e a entrega à família.
 

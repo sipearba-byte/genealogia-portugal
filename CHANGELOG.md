@@ -1,5 +1,11 @@
 # Alterações
 
+## 0.2.7 — dezembro de 2026
+- Nova referência `fontes-para-conhecer-a-pessoa.md`: onde procurar o que os livros paroquiais não dizem (prisão política e crime comum, Inquisição, serviço militar, passaportes e emigração para o Havai, jornais, água e levadas, memória oral), com o estado de cada fonte («verificado» ou «por verificar») e um método para quem morreu a trabalhar quando não há lista nominal.
+- Honestidade sobre as levadas: não se encontrou lista de trabalhadores; a skill dá caminhos indiretos (ofício, causa de morte, jornal, oral, escrituras de heréus).
+- `guiao-entrevista-familia.md`: secção «Além dos livros». `SKILL.md`, `quando-o-online-acaba.md` e `curiosidades-e-motivacao.md` apontam para a nova referência.
+- Novo caso de teste `fontes-para-conhecer-a-pessoa` e duas frases de disparo (e uma de não-disparo).
+
 ## 0.2.6 — dezembro de 2026
 - Árvore interativa refeita: em vez do leque, uma árvore clássica de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, e assim até ao fim), com a geração escrita em cada linha («Avós · 2.ª geração · 4 pessoas»).
 - Carregar numa pessoa abre um painel com datas, lugares, ofício, curiosidades, certeza e fontes (em baixo, no telemóvel); o caminho até à pessoa-raiz fica realçado.

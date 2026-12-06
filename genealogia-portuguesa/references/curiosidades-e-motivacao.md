@@ -21,6 +21,8 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 9. **Pessoas apagadas dos registos.** Expostos (sem pais), escravizados (sem apelido), filhos naturais. Registar com cuidado e respeito.
 10. **A própria técnica.** Descobrir que uma regra mudou os assentos (por exemplo a ordem episcopal de 1732 para nomear os avós), que um livro catalogado como «crismas» era o de batismos, que a leitura «Lucrécia» existia mesmo. Também é uma boa curiosidade para quem pesquisa.
 
+11. **Vidas fora do livro paroquial.** Um boletim militar da Grande Guerra, um passaporte, uma notícia de jornal, uma detenção política. Onde procurar: `fontes-para-conhecer-a-pessoa.md`. Dizer «não se encontrou» também é um resultado.
+
 ## Perguntar sem cansar
 Perguntar ajuda a afinar a pesquisa, mas perguntas a mais cansam. Regras:
 1. **No início, uma só pergunta, sobre o objetivo.** Por exemplo: «Preferes provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, pedido de nacionalidade)?». Decide quase tudo o resto. Se a pessoa disser «não sei, faz o que achares», assume o objetivo mais comum (provar a linha direta e ir contando as histórias), diz que assumiste e segue.

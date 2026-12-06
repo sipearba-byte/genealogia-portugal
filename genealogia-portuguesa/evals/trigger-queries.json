@@ -12,7 +12,9 @@
     "tenho uma árvore em GEDCOM e quero pô-la no MyHeritage sem expor pessoas vivas",
     "o tombo.pt diz onde está o livro de óbitos da minha freguesia no distrito de Viseu?",
     "pesquisa deu zero resultados para o apelido do meu avô, quer dizer que não existe?",
-    "my great-grandfather was baptised in Madeira in 1890, where do I find the record?"
+    "my great-grandfather was baptised in Madeira in 1890, where do I find the record?",
+    "o meu bisavô foi preso pela PIDE na Madeira? onde se vê isso?",
+    "será que os meus antepassados madeirenses trabalharam nas levadas ou morreram a fazê-las?"
   ],
   "should_not_trigger": [
     "escreve uma função em Python que calcule a idade a partir da data de nascimento",
@@ -22,7 +24,8 @@
     "como se pede o cartão de cidadão no Funchal?",
     "faz um orçamento mensal para um estudante em Lisboa",
     "traduz este contrato de arrendamento para inglês",
-    "explica a diferença entre AncestryDNA e um teste de saúde genético para risco de doença"
+    "explica a diferença entre AncestryDNA e um teste de saúde genético para risco de doença",
+    "qual é a melhor levada para caminhar na Madeira com crianças?"
   ],
   "quase": [
     "quero ver a árvore genealógica dos reis de Portugal da Casa de Avis (conhecimento geral, sem pesquisa de registos)",

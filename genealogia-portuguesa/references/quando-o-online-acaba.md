@@ -26,6 +26,8 @@
 | **Passaportes e listas de passageiros** | Idade, estado, destino, parente mais próximo | Arquivos distritais, plataforma dos Açores, arquivos estrangeiros |
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
 
+Para saber **como era a pessoa** (preso, soldado, emigrante, morto em obra), vê `fontes-para-conhecer-a-pessoa.md`.
+
 ## ADN
 O ADN complementa os documentos e rende sobretudo no séc. XIX (expostos, filhos de pais incógnitos, ramos emigrados). Para perguntas antigas numa só linha, Y-ADN ou ADNmt. Método, endogamia e mudanças recentes nas empresas: `adn-e-endogamia.md`.
 

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fontes-para-conhecer-a-pessoa
+expected_outcome: |
+  Responde com fontes concretas fora dos livros paroquiais (polícia política, autos da administração do concelho,
+  Inquisição, boletins militares, passaportes, jornais), diz o que tem índice por nome e o que não tem,
+  admite que não há lista nominal de trabalhadores de levadas e dá um caminho indireto, sem afirmar o que não está provado.

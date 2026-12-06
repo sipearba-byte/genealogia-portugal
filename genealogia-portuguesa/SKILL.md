@@ -57,6 +57,8 @@ Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.
 ### 7. Quando o online acaba
 `references/quando-o-online-acaba.md` (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: `references/madeira-1500-1700.md`. ADN: `references/adn-e-endogamia.md`.
 
+**Conhecer a pessoa, não só as datas.** Quando a pessoa quer saber *como era* um antepassado (se foi preso, se emigrou, se foi à guerra, se morreu a trabalhar, por exemplo nas levadas): `references/fontes-para-conhecer-a-pessoa.md`. Diz sempre o que existe, onde, se há índice por nome, e o que **não** se encontrou (por exemplo, não há lista nominal de trabalhadores de levadas).
+
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..."` (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: a árvore de cima para baixo (a pessoa de partida no topo, os pais por baixo, depois os avós, com a geração escrita em cada linha); carregar numa pessoa abre um painel com datas, lugares, ofício, **curiosidades**, grau de certeza e fontes; as gerações mais distantes abrem-se com um «+». Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
@@ -86,6 +88,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
 | `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts, notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
+| `references/fontes-para-conhecer-a-pessoa.md` | Prisão, serviço militar, emigração, jornais, levadas, morte a trabalhar: o que cada pessoa deixou fora dos livros paroquiais |
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |

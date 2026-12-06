@@ -20,6 +20,12 @@ Antes: pede autorização para gravar ou tomar notas. Leva fotografias antigas �
 - Alguém da família emigrou? Para onde, quando, e voltou?
 - Há cartas, fotografias, passaportes, papéis antigos guardados?
 
+## Além dos livros
+- Alguém foi à tropa, à guerra ou esteve preso? Alguém foi detido a tentar emigrar?
+- Alguém trabalhou em obras (levadas, estradas, pedreiras)? Houve acidentes ou mortes?
+- Que medalhas, cadernetas, bilhetes de identidade, cartas ou fotografias há em casa?
+- Quem escrevia as cartas, e quem as sabia ler?
+
 ## Histórias
 - Que histórias contavam os seus avós sobre os pais deles?
 - Há alguma coisa da família que sempre quis saber e nunca ninguém soube responder?
