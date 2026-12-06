@@ -1,0 +1,5 @@
+# Dados de famílias reais ficam fora do repositório
+dados/
+*.ged
+!exemplo/*.ged
+__pycache__/

@@ -1,0 +1,19 @@
+{
+  "id": "nomeANO",
+  "nome": "Nome Completo",
+  "sexo": "M",
+  "nascimento": {"data": "AAAA-MM-DD", "local": "Freguesia", "tipo": "batismo"},
+  "casamento": [{"data": "AAAA-MM-DD", "conjuge": "idConjuge", "local": "Freguesia"}],
+  "obito": {"data": "AAAA-MM-DD", "local": "Freguesia"},
+  "pai": "idPai",
+  "mae": "idMae",
+  "certeza_pai": "prov | prob | duv",
+  "certeza_mae": "prov | prob | duv",
+  "oficio": "",
+  "sitio": "",
+  "factos": [
+    {"tipo": "batismo | casamento | obito | outro", "data": "AAAA-MM-DD",
+     "fonte": "Freguesia, Tipo AAAA-AAAA, imagem N (ID)", "texto": "transcrição do essencial"}
+  ],
+  "notas": ""
+}

@@ -1,0 +1,22 @@
+# Privacidade e ética
+
+## Pessoas vivas
+- **Nunca publiques dados de pessoas vivas** (nomes, datas, moradas, fotos) sem autorização expressa. Na dúvida, trata como viva qualquer pessoa nascida há menos de 100 anos sem óbito conhecido.
+- Ao partilhar uma árvore (GEDCOM, site, plataforma), exporta só os falecidos ou usa a opção de privacidade da plataforma.
+- Resultados de ADN são dados de saúde e de família: não partilhes *matches* de terceiros nem tires conclusões públicas sobre a filiação de alguém.
+
+## Imagens e transcrições dos arquivos
+- Lê com o acesso de cada pessoa (conta FamilySearch, site do arquivo). **Não republiques em massa imagens** de arquivos ou do FamilySearch: os termos de uso costumam proibi-lo. Citar um assento e transcrever o essencial para uso pessoal é diferente de redistribuir o arquivo.
+- Respeita os limites de pedidos dos sites; não automatizes downloads em massa.
+
+## Temas sensíveis
+- Os registos revelam expostos, filhos ilegítimos, escravatura (donos e escravizados), pobreza extrema, mortes violentas e de crianças. São história, mas podem doer a quem está vivo. Pergunta antes de divulgar e conta com cuidado.
+- Não tires conclusões sobre etnia ou origem a partir de apelidos ou alcunhas.
+- Quando os documentos mostram antepassados que tiveram pessoas escravizadas, regista-o com rigor e sem eufemismo; é parte da história.
+
+## Honestidade
+- Distingue sempre provado de hipótese, também ao contar a história à família. Uma hipótese bonita contada como facto passa de geração em geração.
+- Indica que usaste IA para transcrever e analisar, quando publicares, e que os factos foram verificados nas fontes.
+
+## Nacionalidade e fins legais
+- Para processos de nacionalidade ou outros fins legais, a árvore serve para encontrar os documentos; o que conta são as **certidões oficiais**. As regras mudam; a fonte é o IRN (ou o consulado). Isto não é aconselhamento jurídico.
