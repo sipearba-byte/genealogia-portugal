@@ -198,6 +198,8 @@ def main():
         f.write("\n".join(out) + "\n")
     print(f"GEDCOM escrito: {args[1]} ({len(pessoas) - len(omitidos)} pessoas, "
           f"{len(familias)} famílias, {len(omitidos)} omitidas por privacidade)")
+    if omitidos:
+        print(f"{len(omitidos)} pessoa(s) possivelmente viva(s) ficaram de fora. Para uso só teu, junta --incluir-vivos.")
     print("Aviso: a proteção só omite as pessoas dadas como possivelmente vivas. Revê as notas e fontes dos falecidos (podem citar vivos) antes de partilhar.")
 
 
