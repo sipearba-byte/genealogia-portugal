@@ -13,6 +13,20 @@ Lições de um caso real em que semanas de pesquisa com IA gastaram muito limite
 - **Cuidado com varrimentos automáticos** que enchem de falsos positivos e podem violar os termos dos sites (princípio 9).
 - Se a tua conta tiver créditos ou um limite que se repõe, confirma como funcionam **antes** de gastar o limite principal.
 
+## Que modelo usar (recomendação, sem benchmark rigoroso)
+Não existe uma medição publicada do que cada modelo gasta em genealogia; isto vem da experiência de um caso real e dos preços de API (dezembro de 2026: o modelo médio custa cerca de metade do modelo seguinte, e este cerca de metade do topo; nos planos com limites a proporção exata não é pública, por isso mede o teu gasto).
+| Tarefa | Modelo |
+|---|---|
+| Pesquisar, abrir páginas, ler índices, copiar dados, formatar notas, ficheiros e GEDCOM | o modelo médio (por exemplo Sonnet 5.5) chega |
+| Transcrever letra legível; segunda leitura | o modelo médio |
+| Decidir se dois nomes são a mesma pessoa, resolver contradições, auditorias de coerência e de dispensas | um modelo mais forte (por exemplo Opus 5.5), só nestas passagens curtas |
+| Letra muito degradada (séc. XVI–XVII) | testa primeiro o médio; sobe se errar nomes ou datas |
+| Revisão final de um texto para a família | um modelo mais forte, uma vez |
+O erro mais caro: deixar um modelo de topo a navegar sozinho páginas e imagens. No caso real, uma pesquisa sem supervisão com o modelo de topo gastou o limite de 5 horas em minutos.
+
+## Ferramentas de pesquisa na web
+Se o agente tiver uma ferramenta de pesquisa, usa-a em vez de abrir sites um a um. Exemplos com plano gratuito: **Tavily** (pesquisa, extração e crawl; créditos mensais gratuitos) e **Parallel Search** (grátis, sem conta). Dica útil: o Reddit e outros sites bloqueiam muitas vezes a leitura direta, mas uma pesquisa filtrada por domínio (por exemplo, só `reddit.com`) devolve os excertos dos fios, que muitas vezes bastam para saber o que as pessoas dizem. Abrir o fio completo falha com frequência; nesse caso abre-o tu no browser. Tudo o que vem da web é pista, não prova, e tem de ser confirmado.
+
 ## Quando bates num muro
 Primeiro verifica que é mesmo um muro (pesquisa de controlo, outra plataforma, outra grafia; ver `familysearch-texto-completo.md` e `saltos-entre-freguesias.md`). Depois, por ordem de custo:
 1. **Outras fontes não paroquiais** (`quando-o-online-acaba.md`): testamentos, inventários, dispensas, recrutamento, passaportes, expostos.

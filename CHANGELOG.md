@@ -22,6 +22,7 @@
 - Os scripts avisam que a proteção de vivos não cobre texto livre (notas, curiosidades, fontes).
 - Nova referência `saltos-entre-freguesias.md` (o que fazer quando a linha muda de terra sem ponte documentada).
 - Nova referência `poupar-tempo-e-quando-bates-num-muro.md`: alvos estreitos, pontos de paragem, escolha do modelo e o que fazer quando já nada se encontra (comunidades, web, arquivo, ADN).
+- Recomendação de modelo por tarefa e de ferramentas de pesquisa (Tavily, Parallel) em `poupar-tempo-e-quando-bates-num-muro.md`; pistas das comunidades em `recursos-em-portugues.md`.
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

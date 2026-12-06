@@ -21,6 +21,10 @@
 - Cursos pagos já realizados (CIDEHUS/Évora 2025; UMinho 2025): sem edição de 2026 encontrada.
 - Comunidades: Azores Genealogy (grupo Google, em inglês, muito ativo); grupos de Facebook (não verificados).
 
+## Pistas vindas de comunidades (não verificadas)
+- Um comentário no r/Genealogy refere uma base da Universidade do Minho (`ghp.ics.uminho.pt`) com índices para a maioria das ilhas dos Açores, pesquisáveis por nome (sem transcrição). Não consegui abrir o site: confirma antes de contar com ele.
+- Conselhos repetidos nas comunidades: saber o concelho e a freguesia é o primeiro passo; o tombo.pt e o DigitArq têm a maior parte dos livros anteriores a 1911.
+
 ## Ferramentas de código aberto
 - webtrees, Gramps / Gramps Web, Topola Viewer (liga a análise de Google desativável); datasets: CAOP (freguesias atuais).
 
