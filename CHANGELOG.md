@@ -9,6 +9,7 @@
   - `quando-o-online-acaba.md`: prazos e custos de reproduções, passaportes, expostos, testamentos de mão comum.
   - Nova referência `condicao-social-e-escravatura.md`.
 - Correção apanhada pelo backtest: 4.º grau canónico = trisavós comuns (não bisavós); o ADN para escravatura tem limites e já não é apresentado como «a via que responde».
+- Removida a sugestão de varrer o FamilySearch por chamadas automáticas: os termos de uso proíbem recolha em massa. A skill recomenda uso humano normal.
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026

@@ -55,7 +55,7 @@ Para saber **que livros existem** em texto completo numa terra, não procures no
 
 - Na vista de transcrição, a caixa "Imagem N de [total]" aceita um número e salta.
 - Estima imagens por ano (ex.: 173 imagens para 15 anos ≈ 11 por ano) e salta para perto da data.
-- Cada salto devolve o texto das páginas; dá para varrer um livro **sem olhar para o manuscrito** (e, com automação de browser, por script).
+- Cada salto devolve o texto das páginas; dá para varrer um livro **sem olhar para o manuscrito** .
 - Guarda "mapas" imagem → data de cada livro, para não repetir.
 
 ## 4. Índices alfabéticos transcritos
@@ -97,7 +97,7 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 ## 7. Técnicas de escala (acrescentado na 0.2.1)
 
 - **Paginar**: junta `&offset=N` (com `count=100`) ao endereço de pesquisa; a primeira página mostra só os primeiros cem resultados. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: divide por lugar, por livro ou por par de nomes.
-- **Varrer com a chamada interna do próprio site**: a página de resultados chama um serviço de texto completo que devolve, por imagem, o texto transcrito e o identificador. Com a sessão da pessoa já iniciada, um `fetch` dentro da página permite varrer centenas de imagens e filtrar por expressão regular. Serve só para triagem: cada acerto confirma-se à vista. Pesquisa só por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos.
+- **Não automatizes o FamilySearch.** Os termos de uso (versão de 2023) proíbem descarga em massa, "scraping" e contornar controlos do site sem autorização escrita. Usa a pesquisa e a vista de transcrição normalmente, a ritmo humano, com a sessão da própria pessoa; não escrevas rotinas que percorram centenas de imagens nem chamadas diretas ao serviço interno. Para triagem em volume, usa os resultados que a pesquisa já devolve (paginados) e os índices alfabéticos. Pesquisa por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos. Confirma os termos atuais antes de afirmar.
 - **Cada imagem tem o seu ark**; mudar o parâmetro `i` não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
 - **Tabela de calibração** imagem → mês/ano por livro, guardada nas notas; relação fólio ≈ imagem + N nos livros com índice por fólio. Um livro de casamentos com índice alfabético por marido: ler primeiro o índice.
 - **Usa um separador de cada vez**; dois em simultâneo bloqueiam o visualizador. Guarda o ponto de leitura e confirma-o ao retomar.
