@@ -1,4 +1,4 @@
-# genealogia-portugal
+# genealogia-portuguesa
 
 An agent skill for Claude (and other AI agents) that helps research ancestors in Portuguese records: mainland Portugal, Madeira and the Azores.
 
@@ -25,17 +25,17 @@ The skill itself is written in European Portuguese, since the records are in Por
 
 ## Install
 
-- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portugal`, then `/plugin install genealogia-portugal@genealogia-portugal`. Update with `/plugin marketplace update`.
-- **Other agents:** `npx skills add sipearba-byte/genealogia-portugal`.
-- **Claude app:** download `genealogia-portugal.skill` and add it as a skill, if your plan allows it.
-- **By hand:** copy the `genealogia-portugal/` folder into your agent's skills folder.
+- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portuguesa`, then `/plugin install genealogia-portuguesa@genealogia-portuguesa`. Update with `/plugin marketplace update`.
+- **Other agents:** `npx skills add sipearba-byte/genealogia-portuguesa`.
+- **Claude app:** download `genealogia-portuguesa.skill` and add it as a skill, if your plan allows it.
+- **By hand:** copy the `genealogia-portuguesa/` folder into your agent's skills folder.
 
 ## Scripts
 
 ```bash
-python genealogia-portugal/scripts/auditoria_arvore.py my-tree.json
-python genealogia-portugal/scripts/json_para_gedcom.py my-tree.json tree.ged
-python genealogia-portugal/scripts/gerar_arvore_html.py my-tree.json tree.html --raiz <id>
+python genealogia-portuguesa/scripts/auditoria_arvore.py my-tree.json
+python genealogia-portuguesa/scripts/json_para_gedcom.py my-tree.json tree.ged
+python genealogia-portuguesa/scripts/gerar_arvore_html.py my-tree.json tree.html --raiz <id>
 ```
 
 By default the GEDCOM and the page leave out anyone who may be alive (`--incluir-vivos` turns this off, for private use). Try them on the invented family in `exemplo/`, which has deliberate errors for the audit to catch.

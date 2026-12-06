@@ -1,4 +1,4 @@
-# genealogia-portugal
+# genealogia-portuguesa
 
 Uma skill para o Claude (e outros agentes de IA) que ajuda a pesquisar antepassados em registos portugueses: continente, Madeira e Açores.
 
@@ -23,10 +23,10 @@ Ao fim de várias semanas, com a ajuda do Claude, a árvore já tinha mais de 70
 
 ## Instalar
 
-- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portugal` e depois `/plugin install genealogia-portugal@genealogia-portugal`. Para atualizar: `/plugin marketplace update`.
-- **Outros agentes:** `npx skills add sipearba-byte/genealogia-portugal`.
-- **App do Claude:** descarrega o ficheiro `genealogia-portugal.skill` e adiciona-o como skill, se a tua conta permitir.
-- **À mão:** copia a pasta `genealogia-portugal/` para a pasta de skills do teu agente.
+- **Claude Code (plugin):** `/plugin marketplace add sipearba-byte/genealogia-portuguesa` e depois `/plugin install genealogia-portuguesa@genealogia-portuguesa`. Para atualizar: `/plugin marketplace update`.
+- **Outros agentes:** `npx skills add sipearba-byte/genealogia-portuguesa`.
+- **App do Claude:** descarrega o ficheiro `genealogia-portuguesa.skill` e adiciona-o como skill, se a tua conta permitir.
+- **À mão:** copia a pasta `genealogia-portuguesa/` para a pasta de skills do teu agente.
 
 ## Usar
 
@@ -41,12 +41,12 @@ Guarda os dados da tua família numa pasta tua, fora deste repositório.
 ## Scripts
 
 ```bash
-python genealogia-portugal/scripts/auditoria_arvore.py a-minha-arvore.json
-python genealogia-portugal/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged
-python genealogia-portugal/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
+python genealogia-portuguesa/scripts/auditoria_arvore.py a-minha-arvore.json
+python genealogia-portuguesa/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged
+python genealogia-portuguesa/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id>
 ```
 
-Por defeito, o GEDCOM e a página omitem as pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portugal/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).
+Por defeito, o GEDCOM e a página omitem as pessoas que possam estar vivas (`--incluir-vivos` desliga isto, para uso privado). O formato do JSON está em `genealogia-portuguesa/references/provas-e-organizacao.md`. Para experimentar, usa a família inventada em `exemplo/` (tem erros de propósito para a auditoria apanhar).
 
 ## Como foi feita e o que ainda falta
 

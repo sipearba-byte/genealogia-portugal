@@ -1,9 +1,9 @@
 {
-  "name": "genealogia-portugal",
+  "name": "genealogia-portuguesa",
   "description": "Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova, leitura de assentos com IA, ADN em famílias endogâmicas e árvore interativa.",
   "version": "0.2.1",
   "author": { "name": "Simão Barros" },
-  "repository": "https://github.com/sipearba-byte/genealogia-portugal",
+  "repository": "https://github.com/sipearba-byte/genealogia-portuguesa",
   "license": "MIT",
   "keywords": ["genealogia", "portugal", "madeira", "açores", "registos paroquiais", "familysearch"],
   "skills": "./"
