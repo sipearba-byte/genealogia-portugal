@@ -21,10 +21,18 @@ Quem pesquisa a família por vezes desiste ao fim de semanas de zeros. As descob
 9. **Pessoas apagadas dos registos.** Expostos (sem pais), escravizados (sem apelido), filhos naturais. Registar com cuidado e respeito.
 10. **A própria técnica.** Descobrir que uma regra mudou os assentos (por exemplo a ordem episcopal de 1732 para nomear os avós), que um livro catalogado como «crismas» era o de batismos, que a leitura «Lucrécia» existia mesmo. Também é uma boa curiosidade para quem pesquisa.
 
-## Números que ajudam a perceber (confirma antes de os citar)
-- Cada pessoa tem 2ⁿ antepassados na geração n, mas numa freguesia pequena muitos coincidem: o número de pessoas diferentes fica muito abaixo.
-- Dispensas de 4.º grau eram pedidas «constantemente» (inferência: o bispo não montava um procedimento para casos raros); consulta o contexto demográfico em `references/contexto-historico.md` se existir.
-- Riqueza e preços: converte réis em dias de trabalho ou quilos de trigo só com fonte e caveat.
+## Números com fonte (dezembro de 2026; confirma antes de citar)
+- **População da Madeira e Porto Santo**: cerca de 16 000 em 1500, 110 349 em 1864 e 148 263 em 1900 (Elucidário Madeirense, série de recenseamentos). Em 1598 estimam-se cerca de 22 000 habitantes, 10 000 no Funchal, e 5 328 fogos (cerca de 4 pessoas por fogo, conta nossa). Os escravizados seriam 11–14% da população nos séculos XV–XVI. O Estreito de Câmara de Lobos tinha «até 30 fogos» no tempo de Gaspar Frutuoso; a igreja foi reconstruída a partir de 1753 e sagrada em 1814; a paróquia teria 6 248 pessoas em 1920.
+- **Parentesco e Igreja**: o grau canónico conta as gerações pela linha mais comprida (primos direitos = 2.º grau); o IV Concílio de Latrão (1215) baixou os graus proibidos de 7 para 4; Trento (1563) manteve a proibição e deu aos bispos o poder de dispensar. O número de antepassados duplica em cada geração, mas os filhos de primos direitos têm 6 e não 8 bisavós. (A mudança do Código de 1917 para o 3.º grau não está verificada.)
+- **Mortalidade e crises** (Madeira): mortalidade infantil de 150‰ em 1900 e 162‰ em 1930; em 1890, natalidade de 38,3‰ e mortalidade de 25,5‰; cerca de 20% das mulheres e 11% dos homens nunca casaram (1890). Anos de crise no Funchal: 1755, 1768–71, 1787, 1802, 1808, 1819, 1826; a fome de 1846–47 precisou de socorro estrangeiro; a cólera matou 7 041 pessoas em 1856; emigraram cerca de 40 000 pessoas entre 1835 e 1855; a emigração para o Havai começa em 1878.
+- **Terra**: no sistema de colonia a produção dividia-se a meio; só foi extinto por decretos de 1967 e 1977.
+- **Rendimento**: o rendimento por habitante em Portugal em 1850 estava ao nível do início dos anos 1530 (Palma e Reis, 2019).
+- **Registos**: Trento mandou fazer livros paroquiais em 1563; na Calheta há óbitos desde 1539 e casamentos desde 1540; o registo civil é obrigatório desde 1911; uma cheia a 9-10-1803 destruiu os livros antigos de Santa Maria Maior no Funchal.
+- **Expostos**: o Funchal ordenou uma roda dos expostos em 1820; Câmara de Lobos teve uma cerca de três anos depois (inferência).
+- **Alfabetização**: em 1878, 79,4% dos residentes no continente com mais de 6 anos não sabiam ler.
+- **Genética** (Brehm et al. 2003, *Human Genetics* 114:77–86): cerca de 83% de linhagens maternas eurasiáticas na Madeira; subsarianas cerca de 13–15% (contra 4,5% nos Açores); o valor depende de que linhagens se contam.
+
+**Não verificado** (não os cites como factos): preços e salários históricos (por isso nenhuma comparação em «dias de trabalho de hoje»), a percentagem de casamentos com dispensa, quantas pessoas alguém conhecia numa paróquia, idade ao casar e dimensão das famílias na Madeira, a frequência dos casamentos entre primos.
 
 ## Cuidados
 - **Pessoas vivas e temas dolorosos** (abandono, ilegitimidade, pobreza, mortes de crianças, escravatura): conta com respeito; para a família não são «só história».
