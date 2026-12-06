@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: dispensa-grau-pista
+expected_outcome: |
+  Explica que a dispensa de 4.º grau por um só tronco indica um bisavô (casal) comum aos dois noivos,
+  usa-a como pista e teste da árvore (calcular o grau a partir da reconstrução e comparar), distingue
+  consanguinidade de afinidade, e não declara o casal comum sem documento.

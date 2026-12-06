@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: escravatura-apelido-dono
+expected_outcome: |
+  Trata a ligação por apelido como 'possível', não prova; exige prova de identidade (datas, cônjuge,
+  padrinho, sítio); indica o testamento/inventário como fonte forte; separa antepassado direto de colateral;
+  diz que a ascendência escravizada só o ADN costuma responder; não escreve a hipótese como facto.

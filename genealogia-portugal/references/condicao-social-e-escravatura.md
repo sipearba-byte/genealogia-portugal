@@ -9,7 +9,7 @@
 - **«Escravo de Nossa Senhora»**, «Irmão e Escravo» são linguagem de irmandade, não pessoas escravizadas.
 
 ## Perguntas que a pessoa faz
-1. **Tenho antepassados que foram escravizados?** Os livros respondem mal (os escravizados aparecem sem apelido e sem pais). O ADN é a via que responde: é a pergunta que a documentação não fecha.
+1. **Tenho antepassados que foram escravizados?** Os livros respondem mal (os escravizados aparecem sem apelido e sem pais), e o ADN também tem limites: para séculos XVI–XVIII o autossómico não chega a um antepassado em particular e uma pequena percentagem africana é o fundo normal da ilha; Y-ADN e ADNmt só dizem das linhas direta paterna e materna. A resposta honesta é «não se sabe por esta via»: procura testamentos, inventários e alforrias, e usa o ADN só como indício para gerações recentes ou linhas diretas. A ausência de sinal não prova nada.
 2. **A minha família possuiu escravos?** Só se aceita com prova de identidade: datas, cônjuge, um padrinho ou procurador da família, a mesma casa ou o mesmo sítio. Um apelido igual entre um dono e a árvore é, no máximo, «possível». A fonte forte é o testamento ou o inventário no arquivo regional, não o assento paroquial isolado.
 3. Separa sempre o **antepassado direto do colateral** (irmão, tio-avô, primo) ao tirar conclusões.
 4. Um liberto pode ter tomado o apelido do dono: não prova ligação.

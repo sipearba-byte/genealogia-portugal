@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: visitacao-avos-antes-1732
+expected_outcome: |
+  Não conclui que a pesquisa falhou nem que o livro está incompleto: explica que, antes de certa data,
+  os assentos em muitas paróquias não nomeavam os avós (ordens de visitação mudaram o costume), manda
+  verificar para cada livro até quando/desde quando nomeia avós e propõe via alternativa (casamento dos
+  pais, outros batismos de irmãos, índice).

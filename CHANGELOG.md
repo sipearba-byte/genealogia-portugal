@@ -8,6 +8,8 @@
   - `provas-e-organizacao.md`: auditoria de dispensas, backups, ids únicos antes do GEDCOM, registo de negativos firmes e não firmes.
   - `quando-o-online-acaba.md`: prazos e custos de reproduções, passaportes, expostos, testamentos de mão comum.
   - Nova referência `condicao-social-e-escravatura.md`.
+- Correção apanhada pelo backtest: 4.º grau canónico = trisavós comuns (não bisavós); o ADN para escravatura tem limites e já não é apresentado como «a via que responde».
+- 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026
 - Graus de prova novos (`orig`, `indice`, `prob`, `hip`, `duv`, `refut`), níveis por facto e grupos de independência; o padrão de prova (GPS) e a análise de fontes de Mills.
