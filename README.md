@@ -14,13 +14,20 @@ Não deixes o passado da tua família morrer: as pessoas morrem, e a memória mo
 
 ## O que a skill faz
 
-- Diz **onde estão os livros** da tua freguesia (tombo.pt, DigitArq, Torre do Tombo, Madeira, Açores, FamilySearch).
-- Ensina o agente a usar a **pesquisa de texto completo do FamilySearch** como um especialista: filtros de lugar, fórmulas por época, porque é que uma pesquisa dá zero.
-- Ajuda a **ler assentos**: o que cada tipo dá, fórmulas, abreviaturas, nomes religiosos, alcunhas.
-- Impõe um **método de prova**: cada ligação com fonte e grau de certeza (provada / provável / em dúvida). Nada inventado passa por facto.
-- Passa cada ligação por uma **lista de armadilhas** antes de a aceitar.
-- Diz o que fazer **quando o online acaba**: sala de leitura, dispensas matrimoniais, testamentos, expostos, fontes fiscais, ADN, memória oral.
-- Traz **scripts** para auditar a árvore (erros de cronologia, gerações em falta, duplicados, colapso de árvore) e exportar para **GEDCOM** (MyHeritage, FamilySearch, Ancestry), com opção de omitir pessoas possivelmente vivas.
+- Diz **onde estão os livros** da tua freguesia (tombo.pt, DigitArq, Porto/Braga/Coimbra, ABM na Madeira, Açores, FamilySearch) e as datas que mudam o que um assento contém.
+- Ensina o agente a usar a **pesquisa de texto completo do FamilySearch** como um especialista: filtros de lugar, a invocação da igreja como filtro de freguesia, fórmulas por época, pesquisas de controlo, porque é que uma pesquisa dá zero.
+- Um **protocolo de leitura com IA**: transcrição diplomática, segunda leitura cega por outro modelo, revisão de nomes e datas, extração para um esquema fixo.
+- **Graus de prova a sério**: visto no original, só em índice, provável, hipótese, em dúvida, refutado — e grupos de independência (três cópias do mesmo assento contam uma vez).
+- Uma **lista de armadilhas** reais (homónimos, a criança que morre e cujo nome passa ao irmão, alcunhas, apelidos que vêm da mãe ou do padrinho).
+- **Quando o online acaba**: sala de leitura, dispensas, testamentos, inventários, róis de confessados, fontes fiscais, habilitações — com um guia próprio para a **Madeira de 1500–1700**.
+- **ADN em famílias endogâmicas** (ilhas e aldeias): o que ajustar, o que não funciona, como usar os pais testados, e as mudanças recentes nas empresas.
+- **Scripts** (Python, sem dependências): auditoria da árvore, exportação GEDCOM e uma **árvore interativa** em HTML — carregas num antepassado e sobes uma geração; cada pessoa tem um cartão com datas, ofício, curiosidades, grau de certeza e fontes.
+- Um guia para escrever a **história da família** em capítulos.
+- **8 casos de teste** em português (`genealogia-portugal/evals/`), focados no erro mais caro: afirmar mais do que as provas permitem.
+
+## Porque é diferente
+
+Já existem boas skills genéricas de genealogia (por exemplo [sliday/genealogy-research](https://github.com/sliday/genealogy-research), com o padrão de prova e avaliações), e recursos com conteúdo português, como a [receita portuguesa da Kinprove](https://github.com/Kinprove/genealogy-research-recipes) (acervos e escolha do registo) e a [isaac-familysearch](https://github.com/desouzawizard/isaac-familysearch) (percurso tombo.pt → DigitArq, pesquisas de controlo). Esta skill complementa-as em vez de as copiar: o foco é a leitura de assentos portugueses, as armadilhas reais de um caso com centenas de pessoas, a Madeira e os Açores em profundidade, as séries não paroquiais e a entrega à família.
 
 ## Instalar
 
@@ -47,17 +54,21 @@ Mantém os dados da tua família **numa pasta tua, fora deste repositório**.
 ```bash
 python genealogia-portugal/scripts/auditoria_arvore.py a-minha-arvore.json
 python genealogia-portugal/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged --so-falecidos
+python genealogia-portugal/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id> --titulo "A nossa família" --so-falecidos
 ```
-Formato do JSON em `genealogia-portugal/references/provas-e-organizacao.md`. Experimenta com a família inventada em `exemplo/arvore-exemplo.json` (tem erros de propósito para a auditoria apanhar).
+Formato do JSON em `genealogia-portugal/references/provas-e-organizacao.md`. Experimenta com a família inventada em `exemplo/arvore-exemplo.json` (tem erros de propósito para a auditoria apanhar). Abre `exemplo/arvore-exemplo.html` no browser para ver a árvore interativa.
 
 ## Estrutura
 
 ```
 genealogia-portugal/          ← a skill
   SKILL.md                     instruções principais
-  references/                  arquivos, FamilySearch, ler assentos, armadilhas, provas, quando o online acaba, privacidade
-  scripts/                     auditoria e exportação GEDCOM (Python, sem dependências)
-  templates/                   entrevista à família, nota de sessão, lista da sala de leitura, ficha de pessoa
+  references/                  arquivos, FamilySearch, ler assentos, leitura com IA, armadilhas, provas,
+                               quando o online acaba, Madeira 1500–1700, ADN, privacidade
+  scripts/                     auditoria, GEDCOM e árvore interativa (Python, sem dependências)
+  templates/                   entrevista, registo de pesquisas, nota de sessão, sala de leitura,
+                               pessoa, assento, história da família
+  evals/                       casos de teste
 exemplo/                      família inventada para testar
 LICOES-NOVAS.md               o que se vai aprendendo (contribuições bem-vindas)
 ```
@@ -66,6 +77,7 @@ LICOES-NOVAS.md               o que se vai aprendendo (contribuições bem-vinda
 
 - Nunca publiques dados de pessoas vivas.
 - Não republiques em massa imagens de arquivos ou do FamilySearch: lê-as com o teu acesso.
+- Diz que usaste IA e que verificaste (princípios CRAIGEN; frase sugerida na skill).
 - Os registos revelam expostos, ilegitimidade, escravatura e pobreza. São história, mas podem doer a quem está vivo.
 - Isto não é aconselhamento jurídico. Para nacionalidade, o que conta são as certidões oficiais (IRN).
 

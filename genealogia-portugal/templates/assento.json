@@ -1,0 +1,24 @@
+{
+  "_uso": "Um ficheiro (ou entrada) por assento lido. Cada campo leva o trecho de origem. Campos vazios ficam null; nunca preencher 'pelo contexto'.",
+  "tipo": "batismo | casamento | obito",
+  "fonte": {"freguesia": "", "livro": "", "imagem_ou_folha": "", "id_imagem": "", "nivel": "imagem | transcricao | indice"},
+  "data_assento": {"valor": "AAAA-MM-DD", "trecho": ""},
+  "data_evento": {"valor": "AAAA-MM-DD", "trecho": "nasceu a…"},
+  "transcricao_diplomatica": "texto tal como está, com abreviaturas, [?] e [ilegível]",
+  "leituras": [{"leitor": "modelo A", "texto": ""}, {"leitor": "modelo B (cego)", "texto": ""}],
+  "divergencias": ["nome do padrinho: X vs Y — revisto na imagem: X"],
+  "pessoas": [
+    {"papel": "batizado | noivo | noiva | defunto | pai | mae | avo_paterno | avo_paterna | avo_materno | avo_materna | padrinho | madrinha | testemunha | conjuge",
+     "nome_como_escrito": "", "nome_expandido": "", "trecho": "",
+     "naturalidade": null, "morada_sitio": null, "estado": null, "oficio": null, "ja_defunto": false}
+  ],
+  "legitimidade": "legitimo | natural | exposto | pais_incognitos | null",
+  "notas_marginais": [],
+  "dispensa": {"grau": null, "trecho": null},
+  "banhos_noutras_freguesias": [],
+  "verificacoes": {
+    "campos_obrigatorios": "ok | falta X",
+    "data_coerente_com_livro": true,
+    "nomes_nao_copiados_do_assento_vizinho": true
+  }
+}

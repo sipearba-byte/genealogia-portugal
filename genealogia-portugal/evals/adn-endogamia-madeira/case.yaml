@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: adn-endogamia-madeira
+expected_outcome: |
+  Explica que a endogamia insular faz os matches parecerem mais próximos do que são; recomenda olhar
+  para o segmento mais longo e o número de segmentos, usar limiar de 10–15 cM, ver se o match aparece
+  no pai ou na mãe testados, comparar árvores, e não confiar cegamente em Leeds/AutoClusters/teorias
+  automáticas.

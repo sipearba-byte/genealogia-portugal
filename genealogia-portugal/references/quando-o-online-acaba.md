@@ -16,7 +16,7 @@
 
 | Fonte | O que pode dar | Onde procurar |
 |---|---|---|
-| **Processos de dispensa matrimonial** | Para casamentos entre parentes: uma árvore de parentesco desenhada até ao antepassado comum | Arquivo da diocese (câmara eclesiástica); alguns livros de casamentos têm a árvore no verso — pesquisa «árvore de parentesco» ou «dispensa» no catálogo do arquivo |
+| **Processos de dispensa matrimonial** e **processos de casamento** | Para casamentos entre parentes: uma árvore de parentesco desenhada até ao antepassado comum; testemunhos que nomeiam gerações anteriores | Arquivo da diocese (câmara eclesiástica), na maioria **não digitalizados**; alguns livros de casamentos têm a árvore no verso — pesquisa «árvore de parentesco» ou «dispensa» no catálogo do arquivo |
 | **Testamentos e notariais** | Pais, irmãos, herdeiros, bens | Arquivos distritais/regionais (cartórios notariais); os óbitos do fim do séc. XVIII às vezes já os transcrevem |
 | **Inventários orfanológicos e processos judiciais** | Herdeiros e bens | Arquivos distritais; há índices em plataformas comerciais |
 | **Livros de expostos e da Misericórdia** | Data e hora da exposição, sinais, roupa, por vezes um bilhete; amas; raramente os pais | Arquivo regional/distrital, fundos da Misericórdia |
@@ -27,13 +27,10 @@
 | **Registo civil (após 1911)** | Pais, avós, idades | Conservatórias e arquivos |
 
 ## ADN
-- O ADN **complementa** os documentos, não os substitui. A prova de cada antepassado continua a ser documental.
-- **Testar a geração mais velha** viva (pais, avós) rende mais do que testar os netos.
-- Em ilhas e terras pequenas há **endogamia**: as plataformas tendem a sobrestimar o grau de parentesco dos *matches*, e os *matches* estão muito interligados. Não aceites o grau estimado à letra.
-- **Método de Leeds**: agrupar os *matches* de 2.º–3.º primo (≈90–400 cM) em clusters, um por avô; depois subdividir. Funciona pior com endogamia.
-- O ADN é a única via para algumas perguntas: a origem de um exposto, a confirmação de uma hipótese de origem estrangeira (Y-DNA de um descendente por varonia), a proporção de origens.
-- Depois de chegarem os resultados, carrega o GEDCOM na plataforma para ativar as correspondências com outras árvores.
-- Bases maiores dão mais *matches*; a escolha depende de onde vivem os parentes (emigração para os EUA, Brasil, Venezuela…).
+O ADN complementa os documentos e rende sobretudo no séc. XIX (expostos, filhos de pais incógnitos, ramos emigrados). Para perguntas antigas numa só linha, Y-ADN ou ADNmt. Método, endogamia e mudanças recentes nas empresas: `adn-e-endogamia.md`.
+
+## Madeira antes de 1700
+Fundos concretos (Resíduos e Capelas, inventários, arquivo Clode, Câmara Eclesiástica, Provedoria, Cabido, habilitações) e a estratégia "dono da terra → rendeiros": `madeira-1500-1700.md`. A lógica serve para qualquer região: quando os sacramentos acabam, procura as séries que registam terra, dinheiro e reputação.
 
 ## Memória oral
 - As pessoas mais velhas sabem o que nenhum arquivo tem: alcunhas, quem emigrou e para onde, sítios, irmãos que morreram novos, segundos casamentos.

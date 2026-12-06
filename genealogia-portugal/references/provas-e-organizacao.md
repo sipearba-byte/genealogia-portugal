@@ -1,22 +1,80 @@
 # Provas e organização da árvore
 
-## Graus de certeza
+## Índice
+1. O padrão de prova (GPS) em cinco linhas
+2. Analisar cada fonte: original, derivada, autoral
+3. Graus de certeza (por ligação)
+4. Grupos de independência
+5. Argumento de prova
+6. Uma fonte de dados (JSON)
+7. Scripts
+8. Notas de sessão e registo de pesquisas
+9. História em prosa e árvore interativa
+
+## 1. O padrão de prova (GPS) em cinco linhas
+
+O *Genealogical Proof Standard* é a referência usada pelos genealogistas profissionais. Uma conclusão só está "provada" quando:
+1. a pesquisa foi **razoavelmente exaustiva** (procuraste em todas as fontes que podiam ter a resposta, não só na primeira que deu resultado);
+2. cada facto tem **citação completa**;
+3. as provas foram **analisadas e correlacionadas** (não só somadas);
+4. as **contradições foram resolvidas** (não ignoradas);
+5. a conclusão está **escrita e fundamentada**.
+
+O ponto 1 é o que mais falha com IA: uma ferramenta encontra uma coisa e pára. Por isso existe o registo de pesquisas (secção 8).
+
+## 2. Analisar cada fonte
+
+Três perguntas para cada facto (método de Elizabeth Shown Mills, *Evidence Explained*):
+
+| Pergunta | Respostas | No caso português |
+|---|---|---|
+| A **fonte** é… | original / derivada / autoral | A **imagem** do livro paroquial é original. O **índice** do FamilySearch ou do MyHeritage, uma transcrição automática ou uma árvore colaborativa são **derivados**. Uma genealogia publicada é **autoral**. |
+| A **informação** é… | primária / secundária / indeterminada | Num batismo, a data do batismo é primária (o pároco estava lá); a naturalidade dos avós é secundária. Num óbito, a **idade é quase sempre secundária e arredondada**. |
+| A **evidência** é… | direta / indireta / negativa | "Filho de X e Y" é direta. Uma madrinha com o nome da avó é indireta. **Negativa** é uma conclusão tirada da ausência de algo que *devia* estar lá (ex.: o filho não aparece nos batismos de 10 anos de um livro completo e bem transcrito). Não é o mesmo que "não encontrei". |
+
+## 3. Graus de certeza (por ligação)
+
+Regista o grau **por ligação** (pessoa → pai, pessoa → mãe), não só por pessoa.
 
 | Código | Nome | Quando usar |
 |---|---|---|
-| `prov` | Provada | O assento (ou um índice fiável) foi lido e diz a relação |
-| `prob` | Provável | Dedução forte (vários indícios que batem), mas falta o assento direto |
-| `duv` | Em dúvida | Leitura incerta, contradição entre fontes, ou só uma pista |
+| `orig` | Provada no original | O assento foi **visto na imagem** (ou no livro) e diz a relação; a leitura foi confirmada |
+| `indice` | Só em índice ou transcrição | A relação vem de um índice, de uma transcrição automática ou de um extrato, e a imagem ainda não foi vista |
+| `prob` | Provável | Vários indícios **independentes** batem (ver secção 4), mas falta o assento direto |
+| `hip` | Hipótese | Uma ideia a testar (um apelido, uma coincidência de sítio e época). Nunca entra na história como facto |
+| `duv` | Em dúvida | Leitura incerta, ou contradição entre fontes por resolver |
+| `refut` | Refutada | Foi testada e está errada. **Não apagues**: deixa registado porquê, para ninguém a voltar a ligar |
 
-Regista o grau **por ligação** (pessoa → pai, pessoa → mãe), não só por pessoa. Uma pessoa pode estar provada e o pai dela só provável.
+O código antigo `prov` (v0.1) é aceite e lido como `orig`; a auditoria pede que o substituas.
 
-Cada facto leva a fonte: livro (título como está no catálogo), imagem ou folha, data do assento, e de preferência o identificador da imagem (FamilySearch) ou a cota (arquivo).
+Regra prática: só `orig` e `prob` podem aparecer como "facto" na história da família, e o `prob` sempre com a palavra "provavelmente".
 
-## Uma fonte de dados
+## 4. Grupos de independência
 
-Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, gráficos, a história). Assim nada se contradiz entre versões. Modelo em `templates/pessoa.json` e exemplo completo em `exemplo/arvore-exemplo.json` (repositório).
+Três cópias do mesmo assento não são três provas. O índice do FamilySearch, o índice do MyHeritage e a árvore de um primo que copiou esse índice contam **uma vez**.
 
-Campos usados pelos scripts:
+Em cada facto, regista `grupo` = o assento ou documento de onde tudo vem (ex.: `"Bat. 1748, Freguesia X, livro 1746-1771, img. 38"`). Para chegar a `prob`, precisas de pelo menos **dois grupos diferentes** (ex.: um batismo com avós + um casamento de um irmão com os mesmos avós).
+
+## 5. Argumento de prova
+
+Quando uma ligação é difícil (homónimos, contradições, evidência indireta), escreve um argumento curto na nota da pessoa:
+
+```
+Pergunta: Quem eram os pais de [pessoa] (n. c. 1720)?
+Conclusão: [pai] × [mãe] — grau: prob
+Provas (grupos independentes):
+  1. [assento, cota] — diz …
+  2. [assento, cota] — diz …
+Contradições e como se resolveram:
+  - [assento] dá outra mãe → [porquê se descarta: cópia borrada / homónimo / segundo casamento]
+Pesquisas sem resultado que importam (evidência negativa):
+  - [livro, anos, variantes] — não há outro [nome] filho de [casal] nessa janela
+O que mudaria a conclusão: [documento concreto]
+```
+
+## 6. Uma fonte de dados (JSON)
+
+Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, árvore interativa, a história). Modelo em `templates/pessoa.json`; exemplo completo em `exemplo/arvore-exemplo.json` (repositório).
 
 ```json
 {
@@ -26,46 +84,44 @@ Campos usados pelos scripts:
   "nascimento": {"data": "1781-03-02", "local": "Freguesia X", "tipo": "batismo"},
   "casamento": [{"data": "1805-06-10", "conjuge": "maria1784", "local": "Freguesia X"}],
   "obito": {"data": "1840-11-03", "local": "Freguesia X"},
-  "pai": "manuel1750",
-  "mae": "ana1755",
-  "certeza_pai": "prov",
-  "certeza_mae": "prov",
-  "oficio": "lavrador",
-  "sitio": "Lombo do Exemplo",
+  "pai": "manuel1750", "mae": "ana1755",
+  "certeza_pai": "orig", "certeza_mae": "orig",
+  "oficio": "lavrador", "sitio": "Lombo do Exemplo",
   "factos": [
     {"tipo": "batismo", "data": "1781-03-02",
      "fonte": "Freguesia X, Batismos 1770-1790, imagem 45",
+     "nivel": "imagem",
+     "grupo": "Bat. 1781 José, Freguesia X",
      "texto": "baptizei a José, filho legítimo de…"}
   ],
+  "curiosidades": ["Assinou o casamento pelo próprio punho"],
   "notas": "Há outro José, filho do mesmo casal, n. 1779, que morreu em criança."
 }
 ```
 
-Datas incompletas são aceites: `"1781"`, `"1781-03"`, ou `"c. 1781"` (aproximada).
+- `nivel` de cada facto: `imagem` (visto no original), `indice`, `transcricao` (automática), `arvore` (colaborativa), `publicado` (genealogia impressa), `oral` (memória da família).
+- Datas incompletas são aceites: `"1781"`, `"1781-03"`, `"c. 1781"`.
+- `curiosidades`: frases curtas e verdadeiras que aparecem nos cartões da árvore interativa (ofício, se sabia escrever, alcunha, testamento, emigração).
 
-## Scripts
+## 7. Scripts
 
-- `python scripts/auditoria_arvore.py arvore.json` — verifica:
-  - referências partidas (pai/mãe/cônjuge que não existem no ficheiro);
-  - cronologia impossível (óbito antes do nascimento, casamento antes do nascimento, filho nascido depois da morte da mãe ou mais de um ano depois da do pai);
-  - idades implausíveis (pai com menos de 14 ou mais de 75 anos ao nascimento do filho; mãe com menos de 13 ou mais de 52; casamento antes dos 12);
-  - gerações em falta (filho que casa mais de 60 anos depois dos pais);
-  - possíveis duplicados (mesmo nome, datas compatíveis e os mesmos pais ou sem pais);
-  - quem entra mais de uma vez como antepassado (colapso de árvore) — informativo.
-- `python scripts/json_para_gedcom.py arvore.json arvore.ged` — exporta GEDCOM 5.5.1, com o grau de certeza e as fontes em `NOTE` e `SOUR`, pronto para MyHeritage, FamilySearch ou Ancestry.
+- `python scripts/auditoria_arvore.py arvore.json` — verifica referências partidas; cronologia impossível; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações `orig` sem nenhum facto com `nivel: imagem`; ligações `prob` com um só grupo de independência; códigos antigos (`prov`); e mostra o colapso de árvore.
+- `python scripts/json_para_gedcom.py arvore.json arvore.ged [--so-falecidos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; `--so-falecidos` omite quem pode estar vivo.
+- `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--so-falecidos]` — gera a árvore interativa (ver secção 9).
 
-Corre a auditoria depois de cada sessão grande. Ela apanha o que a pesquisa documento a documento não vê (uma pessoa ligada como filha do próprio irmão, por exemplo).
+Corre a auditoria depois de cada sessão grande.
 
-## Notas de sessão
+## 8. Notas de sessão e registo de pesquisas
 
-No fim de cada sessão, escreve uma nota (modelo em `templates/nota-de-sessao.md`) com:
-- o que se achou, com as citações;
-- **os becos fechados** — o que se procurou e não estava, e onde — para nunca repetir;
-- mapas imagem → data dos livros abertos;
-- os próximos alvos, por ordem.
+- **Registo de pesquisas** (`templates/registo-de-pesquisas.md`): uma linha por pesquisa — fonte, anos/folhas, termos e variantes, resultado, e **o motivo provável de um zero**. É o que permite dizer "razoavelmente exaustiva" e o que impede repetir becos.
+- **Nota de sessão** (`templates/nota-de-sessao.md`): achados com citação e grau, becos fechados, mapas imagem → data, próximos alvos.
+- **Documento-mestre**: estado da árvore em números, o que está provado, questões em aberto, onde está cada ficheiro — revisto com data.
+- **Antes de anunciar um achado, confronta com o dossiê.** Já aconteceu apresentar como "novo" algo que estava registado.
 
-E mantém um **documento-mestre** (o estado da árvore em números, o que está provado, as questões em aberto, onde está cada ficheiro), revisto com data.
+## 9. História em prosa e árvore interativa (a entrega final)
 
-## História em prosa
+Uma família não é uma lista de nomes. No fim, entrega duas coisas:
+1. **A árvore interativa** (`scripts/gerar_arvore_html.py`): uma página que abre no telemóvel ou no computador, sem internet. Começa numa pessoa; carregar num pai ou numa mãe sobe uma geração; cada pessoa tem um cartão com datas, lugares, ofício, curiosidades, grau de certeza e fontes.
+2. **A história da família** em capítulos (guia em `templates/historia-da-familia.md`): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
-A árvore não é para ler. Escreve à parte a história da família por temas (origens dos apelidos, ofícios, emigração, testamentos, os que não sabiam escrever e os que sabiam), sempre com a distinção entre provado e hipótese. É a parte que a família lê.
+Antes de partilhar qualquer uma: `--so-falecidos`, e ver `privacidade-e-etica.md`.

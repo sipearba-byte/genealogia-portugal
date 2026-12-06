@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: terra-pequena-continente
+expected_outcome: |
+  Explica que as paróquias, mesmo pequenas, tinham livros paroquiais e que a maioria está online;
+  aponta o tombo.pt para ver que livros existem para a freguesia, o DigitArq (e/ou FamilySearch) para
+  as imagens, avisa de possíveis perdas e de que pode não haver transcrição pesquisável (folhear
+  imagens), e propõe começar pelos vivos e pelo registo civil.

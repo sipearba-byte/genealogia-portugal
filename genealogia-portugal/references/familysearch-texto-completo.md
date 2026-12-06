@@ -1,5 +1,7 @@
 # FamilySearch: pesquisa de texto completo
 
+*Verificado em dezembro de 2026.*
+
 O FamilySearch transcreveu automaticamente (com IA) milhões de imagens de livros paroquiais que **não têm índice**. A pesquisa de texto completo procura palavras dentro dessas transcrições e devolve o assento com o texto. Para regiões com boa cobertura (a Madeira, por exemplo, desde o século XVI em vários livros), é o motor mais rápido que existe.
 
 Exige conta gratuita no FamilySearch.
@@ -21,6 +23,8 @@ Exige conta gratuita no FamilySearch.
 - **Os acentos contam**: «Quitéria» e «Quiteria» dão resultados diferentes. Pesquisa as duas formas.
 - Usa a **grafia antiga**: «Joze», «Manoel», «Anna», «Roza», «Ignacia», «Izabel», «Glz» (Gonçalves).
 - Junta o **sítio** (lugar dentro da freguesia) para filtrar.
+- **Usa a invocação da igreja como filtro de freguesia**: o nome completo da paróquia («Graça do Estreito», «Senhora da Conceição de…») aparece em quase todos os assentos e separa a tua freguesia de homónimas noutras terras e no Brasil.
+- **Pesquisa por frases que o pároco escrevia**, não só por nomes: «sua mulher Maria Roza», «viuvo que ficou de…», «filho de Manoel» — devolvem poucos assentos e certeiros.
 - **Nomes raros de mulheres** são a melhor chave: os homens repetem-se às dezenas, as mulheres têm nomes mais distintivos e aparecem como madrinhas, o que as liga a outras famílias.
 - Não reconstruas frases de memória: parte de um resultado real e navega a partir dele.
 - Do resultado tira o identificador da imagem e abre a vista de transcrição; confirma sempre no texto (e, se possível, na imagem) antes de aceitar.
@@ -44,6 +48,7 @@ Para saber **que livros existem** em texto completo numa terra, não procures no
 - **As fórmulas são datadas**: as do séc. XVII dão zero em livros do séc. XVI. Faz o levantamento por época, não só por tipo.
 - Percorre páginas de resultados espaçadas e extrai **a lista de livros únicos** (título + filme), não os assentos.
 - **Concelho pequeno → fórmula. Cidade → apelido raro.** Numa cidade, a fórmula devolve milhares de páginas.
+- Outra forma rápida: pesquisa um **nome muito comum** da freguesia e olha só para a lista de livros que aparece nos resultados. Normalmente há muito mais transcrito do que parece — e isso muda o plano.
 - Mantém um ficheiro com o catálogo descoberto: ele cresce à medida que as pesquisas revelam livros novos.
 
 ## 3. Navegar um livro pela transcrição
@@ -74,8 +79,17 @@ Antes de concluir que um assento ou um livro não existe, verifica cada uma dest
 
 Quando nada disto explica o zero, a conclusão honesta é "não encontrado por esta via", não "não existe".
 
+### Pesquisa de controlo
+Antes de aceitar um zero, faz uma **pesquisa de controlo**: procura no mesmo livro e com o mesmo filtro algo que **tem** de lá estar (a fórmula «baptizei», o nome do pároco, a invocação da igreja). Se o controlo também der zero, o problema é a pesquisa ou a cobertura, não o teu antepassado. Regista o zero e o controlo no registo de pesquisas (`templates/registo-de-pesquisas.md`).
+
+### Monocultura de corpus
+Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, não do arquivo. Antes de declarar uma linha esgotada, confirma que passaste por pelo menos duas vias diferentes (texto completo, imagens folheadas, índice do arquivo, catálogo do DigitArq/Archeevo, sala de leitura).
+
 ## 6. Limites conhecidos
 
 - A cobertura é desigual: há regiões transcritas desde o séc. XVI e outras (ex.: Açores antigos) quase só no séc. XX.
 - A transcrição tem erros de leitura (anos trocados — um "mil oitocentos" num livro que acaba em 1727 —, nomes deformados). Cada facto importante deve ser confirmado no texto completo do assento e, de preferência, na imagem.
 - A pesquisa não é uma prova de ausência.
+- Na pesquisa de registos indexados (não a de texto completo), um parâmetro de coleção vazio no endereço pode dar erro: tira-o em vez de o deixar em branco.
+- A sessão do FamilySearch expira (por exemplo, de um dia para o outro). Se a página mostrar "Entrar", pede à pessoa para iniciar sessão — o agente não escreve palavras-passe.
+- Perfis da árvore colaborativa com **muitas fontes anexadas** podem dar pistas de uma geração — mas continuam a ser derivados: segue as fontes até à imagem.

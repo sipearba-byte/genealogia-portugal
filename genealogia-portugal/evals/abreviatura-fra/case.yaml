@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: abreviatura-fra
+expected_outcome: |
+  Não aceita Ferreira como certo: explica que 'Fr.a' é ambígua (Ferreira, Fernandes, Freitas,
+  Francisca…), que uma abreviatura expandida é um palpite, e recomenda procurar o nome por extenso
+  noutro assento da mesma pessoa antes de registar; se registar, como 'duv' ou com as duas formas.

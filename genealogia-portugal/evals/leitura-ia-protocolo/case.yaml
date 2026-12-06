@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: leitura-ia-protocolo
+expected_outcome: |
+  Propõe o protocolo: piloto de 10–20 assentos verificados à vista, segmentação por assento,
+  transcrição diplomática com [?], segunda leitura cega por outro modelo/ferramenta, revisão das
+  divergências e sempre de nomes e datas, extração para esquema fixo com trecho de origem, e marcação
+  como transcrição não verificada até ver a imagem.

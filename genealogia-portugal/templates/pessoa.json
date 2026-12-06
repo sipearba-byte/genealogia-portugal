@@ -2,18 +2,40 @@
   "id": "nomeANO",
   "nome": "Nome Completo",
   "sexo": "M",
-  "nascimento": {"data": "AAAA-MM-DD", "local": "Freguesia", "tipo": "batismo"},
-  "casamento": [{"data": "AAAA-MM-DD", "conjuge": "idConjuge", "local": "Freguesia"}],
-  "obito": {"data": "AAAA-MM-DD", "local": "Freguesia"},
+  "nascimento": {
+    "data": "AAAA-MM-DD",
+    "local": "Freguesia",
+    "tipo": "batismo"
+  },
+  "casamento": [
+    {
+      "data": "AAAA-MM-DD",
+      "conjuge": "idConjuge",
+      "local": "Freguesia"
+    }
+  ],
+  "obito": {
+    "data": "AAAA-MM-DD",
+    "local": "Freguesia"
+  },
   "pai": "idPai",
   "mae": "idMae",
-  "certeza_pai": "prov | prob | duv",
-  "certeza_mae": "prov | prob | duv",
+  "certeza_pai": "orig | indice | prob | hip | duv | refut",
+  "certeza_mae": "orig | indice | prob | hip | duv | refut",
   "oficio": "",
   "sitio": "",
   "factos": [
-    {"tipo": "batismo | casamento | obito | outro", "data": "AAAA-MM-DD",
-     "fonte": "Freguesia, Tipo AAAA-AAAA, imagem N (ID)", "texto": "transcrição do essencial"}
+    {
+      "tipo": "batismo | casamento | obito | outro",
+      "data": "AAAA-MM-DD",
+      "fonte": "Freguesia, Tipo AAAA-AAAA, imagem N (ID)",
+      "nivel": "imagem | indice | transcricao | arvore | publicado | oral",
+      "grupo": "o assento ou documento de onde vem (para contar provas independentes)",
+      "texto": "transcrição do essencial"
+    }
   ],
-  "notas": ""
+  "notas": "",
+  "curiosidades": [
+    "frase curta e verdadeira para o cartão da árvore interativa"
+  ]
 }

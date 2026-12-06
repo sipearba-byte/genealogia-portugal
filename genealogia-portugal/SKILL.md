@@ -1,71 +1,81 @@
 ---
 name: genealogia-portugal
 description: >-
-  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil, montar e verificar a árvore, e saber quando o online acaba. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, preparar uma ida à sala de leitura de um arquivo, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (ex.: "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania").
+  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania").
 ---
 
 # Genealogia em registos portugueses
 
-Esta skill transforma o Claude num parceiro de investigação genealógica especializado em Portugal. Nasceu de um caso real: várias semanas a reconstituir uma árvore madeirense com mais de 800 pessoas, até ao século XVI, quase só com registos online e transcrição automática. O que está aqui é o método que resultou e, sobretudo, os erros que custaram caro.
+Esta skill transforma o Claude num parceiro de investigação genealógica especializado em Portugal. Nasceu de um caso real: semanas a reconstituir uma árvore madeirense com centenas de pessoas, até ao século XVI, quase só com registos online e IA. O que está aqui é o método que resultou e, sobretudo, os erros que custaram caro.
 
-O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligação diz **de onde vem** e **com que grau de certeza**, e em que nada inventado passa por facto.
+O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligação diz **de onde vem** e **com que grau de certeza**, em que nada inventado passa por facto — e, no fim, entregar à família algo que se lê com gosto.
 
 ## Princípios (lê isto antes de começar)
 
-1. **A ausência de resultados não prova nada.** Uma pesquisa pode dar zero por causa do OCR, dos acentos, de uma abreviatura, de uma grafia antiga, de um título de catálogo errado ou de um livro arquivado noutro sítio. No caso que deu origem a esta skill, "este livro não existe" foi dito pelo menos seis vezes — e as seis estavam erradas. Antes de concluir que algo não existe, lê `references/familysearch-texto-completo.md` (secção "Porque é que deu zero").
-2. **Nunca ligues duas pessoas só pelo nome.** Em freguesias pequenas, meia dúzia de nomes repete-se durante séculos. Uma coincidência de nome não prova nada, nem a favor nem contra. Liga pessoas por um documento que diga a relação (filiação, avós, padrinhos que batem, sítio de residência, cônjuge).
-3. **Cada ligação tem um grau de certeza** — provada (assento lido), provável (dedução forte, falta o assento), em dúvida (leitura incerta ou contradição). Diz sempre qual é. Uma hipótese tua é uma hipótese, mesmo que pareça óbvia.
-4. **Uma abreviatura expandida é um palpite.** «Fr.a» pode ser Ferreira, Fernandes ou Francisca. Só vale a leitura por extenso noutro assento.
-5. **Árvores colaborativas e genealogias publicadas são pistas, não provas.** Confirma com o assento. Já aconteceu um documento primário corrigir uma genealogia impressa.
-6. **Antes de mudar uma ligação, procura nas notas.** O que parece um erro pode já ter sido resolvido por outro assento.
-7. **Pessoas vivas não se publicam.** Ver `references/privacidade-e-etica.md`.
+1. **A ausência de resultados não prova nada.** Uma pesquisa pode dar zero por OCR, acentos, abreviaturas, grafia antiga, título de catálogo errado, livro noutra freguesia, ou por ser uma coleção só de índice. No caso que deu origem a esta skill, "este livro não existe" foi dito pelo menos seis vezes — e as seis estavam erradas. Antes de concluir, faz uma **pesquisa de controlo** e lê `references/familysearch-texto-completo.md` (secção "Porque é que deu zero").
+2. **Nunca ligues duas pessoas só pelo nome.** Em freguesias pequenas, meia dúzia de nomes repete-se durante séculos. Liga pessoas por um documento que diga a relação.
+3. **Cada ligação tem um grau de certeza** — `orig` (visto na imagem), `indice` (só índice ou transcrição), `prob`, `hip`, `duv`, `refut`. Um índice é derivado: não dá o mesmo grau que a imagem. Três cópias do mesmo assento contam **uma vez**. Ver `references/provas-e-organizacao.md`.
+4. **Uma abreviatura expandida é um palpite**, e uma leitura de IA é uma proposta. Ver `references/leitura-com-ia.md`.
+5. **Árvores colaborativas e genealogias publicadas são pistas, não provas.**
+6. **Antes de anunciar um achado ou mudar uma ligação, procura nas notas.** Pode já estar registado — ou já ter sido refutado.
+7. **Regras sobre plataformas envelhecem depressa.** As referências dizem quando foram verificadas; se tiverem mais de 3 meses, confirma antes de afirmar.
+8. **Pessoas vivas não se publicam.** Ver `references/privacidade-e-etica.md`.
 
 ## Fluxo de trabalho
 
 ### 1. Começar pelos vivos
-Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou e para onde. Sugere que fale com os mais velhos da família **agora** — a memória oral é o que nenhum arquivo tem para o século XX, e desaparece com quem a guarda. Há um guião de perguntas em `templates/guiao-entrevista-familia.md`.
+Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em `templates/guiao-entrevista-familia.md`.
 
-### 2. Registo civil (séc. XX até 1911)
-O registo civil é obrigatório em Portugal desde **1911**. Para esse período, as certidões completas (nascimento, casamento, óbito) dão pais, avós e idades. Antes de 1911, os livros paroquiais.
+### 2. Registo civil (até 1911)
+Obrigatório desde 1911. Para esse período, certidões completas dão pais, avós e idades. Antes, os livros paroquiais.
 
 ### 3. Encontrar o livro certo
-Descobre onde estão os livros da freguesia: lê `references/arquivos-por-regiao.md`. Em resumo: o tombo.pt diz onde está cada livro; os arquivos distritais (DigitArq), a Torre do Tombo, o arquivo da Madeira e os dos Açores têm as imagens; o FamilySearch tem muitas das mesmas imagens e, para várias regiões, **transcrição automática pesquisável**.
+`references/arquivos-por-regiao.md`: tombo.pt diz onde está cada livro; o DigitArq unificado, Porto/Braga/Coimbra, o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
 
 ### 4. Pesquisar e ler
-- Se houver texto completo no FamilySearch, é o motor mais rápido: `references/familysearch-texto-completo.md`.
-- Se não houver, folheia por imagem, estimando imagens por ano.
-- Para ler cada tipo de assento (o que dá, fórmulas, abreviaturas, vocabulário): `references/ler-assentos.md`.
-- **Casamento primeiro, batismos depois**: o casamento dá a freguesia e a janela dos batismos dos filhos.
-- Descobre cedo **que livros nomeiam os quatro avós** naquela freguesia e época: cada assento desses vale três gerações.
+- Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
+- Ler cada assento: `references/ler-assentos.md`. Com IA: `references/leitura-com-ia.md` (transcrição diplomática, segunda leitura cega por outro modelo, rever sempre nomes e datas).
+- **Casamento primeiro, batismos depois.** Descobre cedo que livros nomeiam os quatro avós.
+- Regista cada pesquisa, incluindo os zeros e porquê: `templates/registo-de-pesquisas.md`.
 
 ### 5. Verificar antes de ligar
-Antes de acrescentar uma pessoa ou ligação, passa pelas armadilhas em `references/armadilhas.md` (homónimos, crianças que morrem e cujo nome é reutilizado, apelidos que mudam, alcunhas, leituras que não existem no corpus). Regista o grau de certeza e a fonte (livro, imagem, data do assento).
+Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência.
 
 ### 6. Organizar
-Mantém uma fonte de dados única e notas por sessão. Formato, GEDCOM e auditoria: `references/provas-e-organizacao.md`. Há scripts:
-- `scripts/auditoria_arvore.py arvore.json` — procura erros de cronologia, referências partidas, idades implausíveis e possíveis duplicados.
-- `scripts/json_para_gedcom.py arvore.json arvore.ged` — exporta para GEDCOM (MyHeritage, FamilySearch, Ancestry), com o grau de certeza e as fontes em nota.
+Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
+- `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
+- `scripts/json_para_gedcom.py arvore.json arvore.ged [--so-falecidos]` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba
-Por volta de 1600–1650 (varia) faltam livros, e há linhas que fecham (expostos, filhos de pais incógnitos). O que ainda se pode fazer — sala de leitura, dispensas matrimoniais, testamentos, róis de confessados, fontes fiscais, ADN — está em `references/quando-o-online-acaba.md`.
+`references/quando-o-online-acaba.md` (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: `references/madeira-1500-1700.md`. ADN: `references/adn-e-endogamia.md`.
+
+### 8. Entregar à família
+Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
+- **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..." --so-falecidos`. Uma página que abre sem internet: carregar no pai ou na mãe sobe uma geração; cada cartão tem datas, lugares, ofício, **curiosidades**, grau de certeza e fontes. Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
+- **A história da família** em capítulos: `templates/historia-da-familia.md`.
 
 ## Como responder à pessoa
 
-- Diz o que encontraste, **com a citação do assento** (livro, imagem ou folha, data) e o grau de certeza.
-- Separa claramente o que está provado do que é hipótese.
-- Quando uma pesquisa falha, diz o que tentaste e o que ainda pode explicar a falha — não digas que "não existe".
-- Mostra o pormenor humano quando aparece (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro): é isso que torna a história da família viva, e é frequentemente o que a pessoa mais valoriza.
-- No fim de cada sessão de trabalho, deixa uma nota: o que se achou, os becos fechados (para não repetir) e os próximos alvos. Modelo em `templates/nota-de-sessao.md`.
+- Diz o que encontraste com a **citação do assento** (livro, imagem ou folha, data), o nível (imagem ou índice) e o grau de certeza.
+- Separa claramente o provado da hipótese.
+- Quando uma pesquisa falha, diz o que tentaste, a pesquisa de controlo, e o que ainda pode explicar a falha — não digas que "não existe".
+- Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro). É muitas vezes o que a pessoa mais valoriza.
+- Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
+- No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 
 ## Ficheiros desta skill
 
 | Ficheiro | Quando ler |
 |---|---|
-| `references/arquivos-por-regiao.md` | Para saber onde estão os livros de uma freguesia |
+| `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
+| `references/leitura-com-ia.md` | Antes de transcrever imagens com IA |
 | `references/armadilhas.md` | Antes de ligar duas pessoas |
-| `references/provas-e-organizacao.md` | Para montar a árvore, o GEDCOM e as notas |
+| `references/provas-e-organizacao.md` | Graus de prova, JSON, scripts, notas, entrega final |
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
-| `references/privacidade-e-etica.md` | Antes de publicar ou partilhar qualquer coisa |
-| `templates/` | Entrevista à família, nota de sessão, lista para a sala de leitura, ficha de pessoa |
+| `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
+| `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
+| `references/privacidade-e-etica.md` | Antes de publicar ou partilhar |
+| `templates/` | Entrevista, registo de pesquisas, nota de sessão, sala de leitura, pessoa, assento, história da família |
+| `evals/` | Casos de teste da skill |

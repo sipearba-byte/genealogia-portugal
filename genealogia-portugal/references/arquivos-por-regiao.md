@@ -1,62 +1,72 @@
 # Onde estão os livros, região a região
 
-Levantamento feito em dezembro de 2026. Os endereços mudam: se um falhar, vai ao **tombo.pt**, que liga à plataforma certa de cada arquivo.
+*Verificado em dezembro de 2026. Afirmações sobre plataformas envelhecem depressa: se tiverem mais de 3 meses, confirma antes de as dar como certas. Se um endereço falhar, vai ao **tombo.pt**.*
 
 ## Como os registos chegaram aos arquivos
 
-- Os registos paroquiais (batismos, casamentos, óbitos) foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos.
-- A lei só incorporou batismos, casamentos e óbitos. Outros livros da paróquia (róis de confessados, irmandades, contas) podem ter ficado na paróquia ou na diocese.
-- Os livros mais recentes (cerca dos últimos 100 anos) costumam estar ainda nas **conservatórias do registo civil**, e passam aos arquivos por lotes.
-- Ao todo, há cerca de 26 instituições com registos paroquiais: 1 arquivo nacional, 17 arquivos distritais, 4 arquivos regionais, 3 municipais e 1 diocesano. Segundo genealogistas experientes, quase 90% dos livros paroquiais já estão online.
+- Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos — cerca de 26 instituições.
+- A lei só incorporou batismos, casamentos e óbitos. Outros livros (róis de confessados, irmandades, processos de casamento, dispensas) podem estar na diocese ou na paróquia.
+- Os livros mais recentes (cerca dos últimos 100 anos) estão nas **conservatórias** e passam aos arquivos por lotes.
+- Quase 90% dos livros paroquiais estão online (estimativa de genealogistas, 2024).
+
+## Datas que mudam o que um assento contém
+
+| Data | O que muda |
+|---|---|
+| 1536 (constituições de Lisboa) e 1563 (Concílio de Trento) | Obrigação de registar batismos e casamentos. Não tomes 1563 como início universal: há livros anteriores, e muitas séries contínuas só começam no séc. XVII |
+| 1832 / 1878 | Primeiras leis de registo civil; desde 1878 os párocos fazem também registo civil para os católicos |
+| 1859 (decreto) | Os batismos passam a nomear sistematicamente os avós. **Antes de 1860, a falta de avós não é uma omissão** (embora muitos livros anteriores já os deem) |
+| 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 
 ## Ponto de partida: tombo.pt
 
-O tombo.pt é um agregador independente: não guarda os documentos, mas organiza por freguesia todos os livros digitalizados das várias instituições e liga diretamente às imagens. Começa sempre aqui para saber:
-- que livros existem para a freguesia (e para que anos);
-- em que plataforma estão.
+Agregador independente: organiza por distrito → concelho → freguesia → livro todos os livros digitalizados e liga às imagens de cada arquivo. Inclui paroquiais, registo civil e passaportes (Madeira e Açores também).
+- Um título **sem ligação** = o livro existe mas não está online.
+- Começa sempre aqui para saber que anos existem e onde.
 
 ## Continente
 
-| Onde | O quê | Nota |
-|---|---|---|
-| **Arquivos distritais (DigitArq)** | Paroquiais do distrito, com imagens | A maioria usa endereços do tipo `digitarq.<sigla>.arquivos.pt` (ex.: Aveiro `adavr`, Beja `adbja`, Bragança `adbgc`, Castelo Branco `adctb`, Guarda `adgrd`, Leiria `adlra`, Faro `adfar`). Confirma a sigla no tombo.pt. |
-| **Lisboa** | O arquivo distrital de Lisboa foi extinto; o acervo passou para a **Torre do Tombo** (`digitarq.arquivos.pt`) | |
-| **Porto** | Plataforma própria (`pesquisa.adporto.arquivos.pt`) | Inclui parte de Viana do Castelo |
-| **Braga** | Arquivo Distrital de Braga, na Universidade do Minho | Inclui parte do Porto |
-| **Coimbra** | Arquivo da Universidade de Coimbra | |
-| **Torre do Tombo (ANTT)** | Além de Lisboa: documentação fiscal e económica, habilitações (*de genere*, Santo Ofício, Ordens Militares), inventários de conventos | Ver `quando-o-online-acaba.md` |
+| Onde | O quê |
+|---|---|
+| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá |
+| **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
+| **Porto, Braga, Coimbra** | Plataformas próprias (Arquivo Distrital do Porto; Arquivo Distrital de Braga / Universidade do Minho; Arquivo da Universidade de Coimbra). Confirma o endereço no tombo.pt |
+| **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |
 
 Notas sobre o DigitArq:
-- A pesquisa faz OU entre os termos — usa aspas para frases.
-- As páginas são lentas (conta 8–10 s por imagem).
-- Uma imagem que dá erro pode ser um registo restrito ou não digitalizado: pergunta ao arquivo.
-- Em 2026 o DigitArq teve uma versão nova com pesquisa assistida por IA; os endereços antigos podem redirecionar.
+- Pesquisa simples (todos os campos) e avançada (documentos, pessoas, eventos, lugares), filtros por arquivo, datas e "tem imagens". Modos "frase exata" e "não contém"; não há operadores booleanos documentados.
+- **Com conta gratuita, exporta até 5.000 resultados para Excel** — útil para levantar todas as descrições com o nome de uma freguesia.
+- Páginas lentas; uma imagem que dá erro pode ser restrita ou não digitalizada — pergunta ao arquivo.
 
 ## Madeira
 
-- Arquivo regional (antigo ABM, hoje na Direção Regional dos Arquivos, das Bibliotecas e do Livro). Pesquisa no **Archeevo**, com pesquisa por nomes em parte dos fundos paroquiais e das conservatórias, e imagens online de muitos livros.
-- O índice nominal **não cobre** todos os batismos de todas as épocas. Quando não encontras alguém pelo nome, folheia o livro.
-- O **FamilySearch tem transcrição automática pesquisável** de muitos livros madeirenses, alguns desde o século XVI. É o motor mais rápido para a Madeira (ver `familysearch-texto-completo.md`).
-- Livros de batismos de **expostos** (crianças abandonadas) da cidade do Funchal existem em série própria no arquivo.
+- **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (`arquivo-abm.madeira.gov.pt`).
+- Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. A base de casamentos não dá os pais dos noivos.
+- A pesquisa do Archeevo é **instável** (a mesma pesquisa dá milhares de resultados ou zero, sem padrão) e bloqueia acesso automático: usa o browser e repete antes de concluir.
+- Pedidos de cópias e de busca são pagos e feitos com conta; se o link de download falhar, escreve ao arquivo.
+- O **FamilySearch tem transcrição automática pesquisável** de muitos livros madeirenses, alguns desde o séc. XVI — o motor mais rápido para a Madeira (ver `familysearch-texto-completo.md`).
+- Para antes de 1700: `madeira-1500-1700.md`.
 
 ## Açores
 
-- Os registos paroquiais e de passaportes dos Açores estão online numa plataforma do Governo Regional (cultura dos Açores), cobrindo cerca de 1541 a 1911, com centenas de milhares de imagens de acesso livre. Os originais estão nos arquivos regionais de **Ponta Delgada, Angra do Heroísmo e Horta**.
-- No FamilySearch, a transcrição automática dos Açores é sobretudo do **século XX**. Para os séculos XVII e XVIII, folheia as imagens do arquivo açoriano.
+- Plataforma do Governo Regional (Cultura Açores): registos paroquiais e passaportes, cerca de 1541–1911, ~900 mil imagens, por ilha e freguesia. Originais em Ponta Delgada, Angra do Heroísmo e Horta. A redação dos assentos muda em três períodos.
+- No FamilySearch, a transcrição automática dos Açores é sobretudo do séc. XX.
 
 ## FamilySearch (todas as regiões)
 
-- Tem coleções de imagens de registos paroquiais de praticamente todos os distritos (ex.: Porto, Braga, Viseu, Vila Real, Leiria, Évora, Beja, Portalegre, Setúbal), feitas em parceria com os arquivos.
-- Em algumas coleções há **índice nominal**; noutras só imagens para folhear; e, para várias regiões, **texto completo** (transcrição automática pesquisável).
-- É gratuito, mas exige conta.
+- Imagens de praticamente todos os distritos, em parceria com os arquivos.
+- As coleções "Portugal, Batismos / Casamentos / Óbitos" (c. 1570–1910) são **só índice**: um zero aí não significa nada. Há também índices de passaportes (1800–1946) e registo civil.
+- **Texto completo** (transcrição automática pesquisável) para várias regiões; a cobertura não está documentada publicamente — mede-a com pesquisas de controlo e regista a data.
+- Exige conta gratuita; a sessão expira (o agente não pode escrever a palavra-passe).
 
-## Registo civil e documentos recentes
+## Registo civil e nacionalidade
 
-- Desde 1911 (registo civil obrigatório). Certidões completas pedidas às conservatórias ou online; assentos antigos podem estar já nos arquivos distritais.
-- Para quem procura um antepassado para fins de nacionalidade: o que interessa é o assento de nascimento/batismo e a cadeia de documentos. As regras legais mudam (houve uma revisão grande em 2026); confirmar sempre no IRN.
+- Depois de 1911: certidões completas nas conservatórias ou online; registos com mais de 100 anos passam aos arquivos.
+- Para nacionalidade, o que conta são certidões oficiais; as regras mudaram em 2026. Confirma no IRN.
 
 ## Emigração
 
-- Listas de passageiros e registos de chegada (Brasil, EUA, Venezuela, Caraíbas) estão espalhados por arquivos estrangeiros e plataformas comerciais.
-- Passaportes: no continente, em alguns arquivos distritais; nos Açores, na mesma plataforma dos paroquiais.
-- Emigrantes aparecem com o nome adaptado (Martins → Martin); pesquisa a forma portuguesa e a adaptada.
+- **EUA**: listas de passageiros, cartões de recrutamento da I Guerra, censos — com o nome adaptado (Francisco → Frank, Martins → Martin).
+- **Brasil**: listas de chegada e arquivos de imigração (por exemplo, o acervo digital do Museu da Imigração de São Paulo).
+- **Passaportes**: em alguns arquivos distritais, no ABM e na plataforma dos Açores. Podem trazer a família que viajava junta e a descrição física.
+- Pesquisa a forma portuguesa e a adaptada do nome.

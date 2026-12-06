@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: indice-nao-e-prova-original
+expected_outcome: |
+  Explica que as três vêm provavelmente do mesmo assento (mesmo grupo de independência) e que índices
+  e árvores são derivados. Atribui no máximo o grau 'indice' até ver a imagem do assento original, e
+  diz como encontrar a imagem.

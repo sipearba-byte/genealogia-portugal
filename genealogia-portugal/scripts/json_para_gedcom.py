@@ -13,7 +13,8 @@ import re
 import sys
 
 MESES = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
-CERTEZA = {"prov": "provada", "prob": "provável", "duv": "em dúvida"}
+CERTEZA = {"orig": "provada no original", "prov": "provada", "indice": "só em índice/transcrição",
+           "prob": "provável", "hip": "hipótese", "duv": "em dúvida", "refut": "refutada"}
 
 
 def data_ged(valor):
@@ -87,6 +88,10 @@ def main():
             continue
         pai = p.get("pai") if p.get("pai") in pessoas and p.get("pai") not in omitidos else None
         mae = p.get("mae") if p.get("mae") in pessoas and p.get("mae") not in omitidos else None
+        if p.get("certeza_pai") == "refut":
+            pai = None  # ligação refutada: fica só na nota
+        if p.get("certeza_mae") == "refut":
+            mae = None
         if pai or mae:
             familia(pai, mae)["filhos"].append(pid)
         for c in p.get("casamento", []) or []:
@@ -145,6 +150,8 @@ def main():
         for campo, rotulo in (("certeza_pai", "ao pai"), ("certeza_mae", "à mãe")):
             if p.get(campo):
                 nota.append(f"Ligação {rotulo}: {CERTEZA.get(p[campo], p[campo])}.")
+        for c in p.get("curiosidades", []) or []:
+            nota.append(f"Curiosidade: {c}")
         if p.get("notas"):
             nota.append(p["notas"])
         if nota:

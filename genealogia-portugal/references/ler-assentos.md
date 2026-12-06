@@ -8,6 +8,8 @@
 | **Casamento** | Data, noivos, pais dos noivos, testemunhas | Avós dos noivos, naturalidades, estado (viúvo de…), dispensas de parentesco, freguesias onde correram os banhos |
 | **Óbito** | Data, nome, estado (casado/viúvo de…), sepultura | Idade (sistemático só no séc. XIX), testamento ou "disposição pia" transcritos, causa da morte (morte súbita, apoplexia), pobreza ("não fez testamento por ser pobre") |
 
+**Para ler com IA, segue o protocolo em `leitura-com-ia.md`** (transcrição diplomática, segunda leitura cega, rever nomes e datas).
+
 **Descobre cedo que livros nomeiam os quatro avós.** Varia por freguesia e por época (ex.: numa mesma terra, os batismos de 1728–1771 nomeiam avós e os de 1699–1728 só os pais). Cada assento com avós vale três gerações, e os batismos são muito mais numerosos que os casamentos.
 
 ## Fórmulas típicas (ajudam a ler e a pesquisar)
@@ -31,6 +33,8 @@
 | afinidade | Parentesco por casamento |
 | corridos os banhos nesta freguesia e em… | Um dos noivos viveu antes na outra freguesia |
 | morador no sítio de… | Lugar dentro da freguesia — ajuda a separar homónimos |
+| vulgo… | Alcunha ou nome por que a pessoa era conhecida |
+| livro duplicado / traslado | Cópia de um livro; o mesmo assento pode estar melhor numa das cópias |
 | disposição pia / testamento | Vontades para o funeral e missas; nomeia pais, irmãos, cônjuges, genros |
 | trintário | 30 missas |
 | cova da fábrica / grátis por ser pobre | Sepultura paga pela igreja; sinal de pobreza |
@@ -65,6 +69,7 @@ Para leitura de letra antiga há glossários de paleografia portuguesa online (e
 - **O mesmo homem pode usar dois apelidos** ao longo da vida.
 - **As mulheres aparecem com o apelido de solteira** quando agem sozinhas (por exemplo, como madrinhas) e com o do marido nos atos dele.
 - **Alcunhas**: um "apelido" com artigo («o Ruivo», «o Velho») é alcunha. Um apelido que sugere origem estrangeira («Francês», «Inglês») pode ser só alcunha — lê a naturalidade no assento.
+- **O casamento faz-se em geral na freguesia da noiva**: procura lá primeiro.
 - **Grafias variam** (Rosa/Roza, Diogo/Diago, Simão/Simam): pesquisa variantes.
 
 ## Datas

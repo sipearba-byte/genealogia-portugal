@@ -17,6 +17,8 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 8. **Anos errados na transcrição automática**: confirma pelo intervalo do livro e pelos assentos vizinhos.
 9. **Duas leituras do mesmo facto que se contradizem** (um assento diz "pais já defuntos", outro diz que só a mãe tinha morrido): uma está errada — normalmente a de uma cópia borrada.
 
+10a. **José e João confundem-se** na letra antiga (e Manuel/Miguel, Ana/Anna/Joana). Nunca descartes uma pista só porque um nome próprio, lido numa única fonte, não bate: confirma noutra fonte.
+
 ## Fontes secundárias
 
 10. **Árvores colaborativas** (FamilySearch, Geni, MyHeritage): úteis como pista, mas sem fonte não são prova. Um nome extra que aparece só na árvore colaborativa e em nenhum documento (ex.: um segundo apelido) deve ficar de fora até haver assento.
@@ -29,6 +31,9 @@ Cada uma destas aconteceu num caso real. Passa por esta lista antes de acrescent
 14. **Apelidos parecidos com figuras históricas** (um apelido igual ao de um mercador estrangeiro que viveu na terra) são hipóteses bonitas, não ligações. Mantém-nas marcadas como hipótese até haver documento (testamento, habilitação) ou ADN.
 
 ## Processo
+
+15a. **Distingue descoberta de confirmação.** Um assento novo que repete uma ligação já conhecida não é um antepassado novo — mas é uma confirmação independente, e isso tem valor de prova. Diz qual das duas é.
+15b. **Prioriza o que sobe gerações.** Primos colaterais e levantamentos de apelidos sem ponte enchem a árvore mas não recuam. O que recua: o casamento que dá os pais dos dois noivos, batismos com avós, dispensas com árvore de parentesco. Os colaterais servem para o ADN e para encontrar parentes vivos.
 
 15. **Antes de mudar uma ligação, procura nas tuas notas.** É fácil "corrigir" algo que outro assento já resolveu.
 16. **Não generalizes a partir de uma pesquisa**: "os batismos desta freguesia não nomeiam avós" pode ser verdade para um livro e falso para o seguinte.

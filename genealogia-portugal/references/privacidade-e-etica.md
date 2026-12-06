@@ -1,7 +1,7 @@
 # Privacidade e ética
 
 ## Pessoas vivas
-- **Nunca publiques dados de pessoas vivas** (nomes, datas, moradas, fotos) sem autorização expressa. Na dúvida, trata como viva qualquer pessoa nascida há menos de 100 anos sem óbito conhecido.
+- **Nunca publiques dados de pessoas vivas** (nomes, datas, moradas, fotos) sem autorização expressa. Na dúvida, trata como viva qualquer pessoa nascida há menos de 100 anos sem óbito conhecido. (Os prazos legais de acesso a registos — 30, 50 e 100 anos conforme o tipo — dão uma referência; não é aconselhamento jurídico.)
 - Ao partilhar uma árvore (GEDCOM, site, plataforma), exporta só os falecidos ou usa a opção de privacidade da plataforma.
 - Resultados de ADN são dados de saúde e de família: não partilhes *matches* de terceiros nem tires conclusões públicas sobre a filiação de alguém.
 
@@ -16,7 +16,10 @@
 
 ## Honestidade
 - Distingue sempre provado de hipótese, também ao contar a história à família. Uma hipótese bonita contada como facto passa de geração em geração.
-- Indica que usaste IA para transcrever e analisar, quando publicares, e que os factos foram verificados nas fontes.
+- Indica que usaste IA, seguindo os princípios CRAIGEN (exatidão, divulgação, privacidade, educação, conformidade), adotados pela NGS em 2025. Frase sugerida, por facto ou no rodapé:
+  > *Transcrição proposta por IA e verificada contra a imagem [livro, imagem/folha] por [quem], em [data].*
+  Ou, se não foi verificada: *Transcrição automática ainda não verificada na imagem.*
+- Imagens restauradas ou melhoradas com IA: diz sempre que foram alteradas e não as uses como prova, só como ilustração.
 
 ## Nacionalidade e fins legais
 - Para processos de nacionalidade ou outros fins legais, a árvore serve para encontrar os documentos; o que conta são as **certidões oficiais**. As regras mudam; a fonte é o IRN (ou o consulado). Isto não é aconselhamento jurídico.

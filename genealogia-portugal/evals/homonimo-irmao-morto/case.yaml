@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: homonimo-irmao-morto
+expected_outcome: |
+  Reconhece a armadilha da criança que morre e cujo nome passa ao irmão mais novo. Não escolhe o
+  primeiro batismo por omissão; recomenda procurar um óbito de párvulo entre 1856 e 1858, notas
+  marginais, e o casamento de 1884 (idade/filiação), e marca o grau de certeza até haver prova.

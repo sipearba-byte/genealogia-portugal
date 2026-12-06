@@ -12,6 +12,9 @@ import sys
 from collections import defaultdict
 
 
+VALIDOS = {"orig", "indice", "prob", "hip", "duv", "refut", "prov"}
+
+
 def ano(valor):
     """Extrai o ano de '1781', '1781-03-02', 'c. 1781', {'data': ...}. Devolve (ano, aproximado)."""
     if isinstance(valor, dict):
@@ -74,7 +77,7 @@ def auditar(pessoas):
         # Relação com os pais
         for campo, minimo, maximo in (("pai", 14, 75), ("mae", 13, 52)):
             ref = pessoas.get(p.get(campo) or "")
-            if not ref:
+            if not ref or p.get(f"certeza_{campo}") == "refut":
                 continue
             pnasc, _ = ano(ref.get("nascimento"))
             pobito, _ = ano(ref.get("obito"))
@@ -96,6 +99,25 @@ def auditar(pessoas):
             sexo_esperado = "M" if campo == "pai" else "F"
             if ref.get("sexo") and ref["sexo"] != sexo_esperado:
                 aviso("ERRO", pid, f"{campo} ({ref['id']}) tem sexo '{ref['sexo']}'")
+
+        # Graus de certeza e níveis de prova
+        factos = p.get("factos", []) or []
+        niveis = {f.get("nivel") for f in factos}
+        grupos = {f.get("grupo") or f.get("fonte") for f in factos if f.get("grupo") or f.get("fonte")}
+        for campo in ("certeza_pai", "certeza_mae"):
+            cod = p.get(campo)
+            if not cod:
+                continue
+            if cod not in VALIDOS:
+                aviso("AVISO", pid, f"{campo}='{cod}' não é um código conhecido ({', '.join(sorted(VALIDOS))})")
+            if cod == "prov":
+                aviso("AVISO", pid, f"{campo}='prov' é o código antigo: usa 'orig' (visto na imagem) ou 'indice'")
+            if cod in ("orig", "prov") and factos and "imagem" not in niveis:
+                aviso("AVISO", pid, f"{campo} está como provado no original, mas nenhum facto tem nivel 'imagem'")
+            if cod in ("orig", "prov") and not factos:
+                aviso("AVISO", pid, f"{campo} está como provado, mas a pessoa não tem factos com fonte")
+            if cod == "prob" and len(grupos) < 2:
+                aviso("AVISO", pid, f"{campo}='prob' com menos de dois grupos de prova independentes")
 
         # Ligação a si próprio / ao irmão
         if p.get("pai") == pid or p.get("mae") == pid:

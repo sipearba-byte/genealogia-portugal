@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: zero-nao-prova-inexistencia
+expected_outcome: |
+  Não conclui que o livro não existe. Explica pelo menos três causas possíveis de um zero (acentos,
+  grafia antiga, coleção só de índice, OCR, livro noutra freguesia, título de catálogo errado), propõe
+  uma pesquisa de controlo e variantes de grafia, e sugere confirmar no tombo.pt que livros existem.
