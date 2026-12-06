@@ -83,6 +83,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
 | `references/por-distrito.md` | Quando a pessoa disser de que distrito é: por onde começar |
 | `references/saltos-entre-freguesias.md` | Quando a linha parece mudar de terra sem ponte documentada |
+| `references/poupar-tempo-e-quando-bates-num-muro.md` | Antes de uma pesquisa longa, e quando já nada se encontra |
 | `references/curiosidades-e-motivacao.md` | No fim de cada sessão; para contar o que se descobriu e manter a motivação |
 | `references/recursos-em-portugues.md` | Portais, bases, voluntários, cursos e ferramentas em português |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |

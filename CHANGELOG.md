@@ -21,6 +21,7 @@
 - 5 casos de teste novos (FamilySearch sem automatizar, por distrito, curiosidades, melhorar a skill, árvore grande). Com a skill passam todos os critérios; sem a skill, o caso «melhorar a skill» falha por completo e os de Viseu, curiosidades e árvore grande falham em pontos específicos.
 - Os scripts avisam que a proteção de vivos não cobre texto livre (notas, curiosidades, fontes).
 - Nova referência `saltos-entre-freguesias.md` (o que fazer quando a linha muda de terra sem ponte documentada).
+- Nova referência `poupar-tempo-e-quando-bates-num-muro.md`: alvos estreitos, pontos de paragem, escolha do modelo e o que fazer quando já nada se encontra (comunidades, web, arquivo, ADN).
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026
