@@ -62,6 +62,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - Separa claramente o provado da hipótese.
 - Quando uma pesquisa falha, diz o que tentaste, a pesquisa de controlo, e o que ainda pode explicar a falha — não digas que "não existe".
 - Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro) e mostra o progresso por geração: é muitas vezes o que a pessoa mais valoriza e o que a faz continuar. Ver `references/curiosidades-e-motivacao.md`.
+- Afina o rumo com pouco atrito: uma pergunta sobre o objetivo no início, perguntas a meio só em bifurcações reais e sempre com opção por defeito. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
 - Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
 - No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 

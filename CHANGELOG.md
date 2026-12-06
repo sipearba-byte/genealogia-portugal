@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.2.4 — dezembro de 2026
+- `curiosidades-e-motivacao.md`: nova secção «Perguntar sem cansar» (uma pergunta de objetivo no início, perguntas a meio só em bifurcações reais e com opção por defeito, perguntas de gosto no fim de um bloco, respeitar o «não me perguntes nada»).
+- `SKILL.md`: uma linha a apontar para essa secção.
+
 ## 0.2.3 — dezembro de 2026
 - `armadilhas.md` (39-43): leituras diferentes da data de um batismo (assento vizinho), o mesmo nome com grafias diferentes, testar crenças da família com tabela «contra / a favor», apelidos de aparência estrangeira, a árvore de um parente como confirmação independente.
 - `condicao-social-e-escravatura.md`: sinais de estatuto num assento e que fontes esperar.
