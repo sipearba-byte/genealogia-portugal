@@ -10,7 +10,7 @@
    },
    "pai": "joao1960",
    "mae": "ana1962",
-   "notas": "Pessoa viva: o exportador omite-a com --so-falecidos."
+   "notas": "Pessoa viva: os scripts omitem-na por defeito."
   },
   {
    "id": "joao1960",
