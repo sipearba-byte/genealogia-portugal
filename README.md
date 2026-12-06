@@ -56,7 +56,7 @@ python genealogia-portugal/scripts/auditoria_arvore.py a-minha-arvore.json
 python genealogia-portugal/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged --so-falecidos
 python genealogia-portugal/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id> --titulo "A nossa família" --so-falecidos
 ```
-Formato do JSON em `genealogia-portugal/references/provas-e-organizacao.md`. Experimenta com a família inventada em `exemplo/arvore-exemplo.json` (tem erros de propósito para a auditoria apanhar). Abre `exemplo/arvore-exemplo.html` no browser para ver a árvore interativa.
+Formato do JSON em `genealogia-portugal/references/provas-e-organizacao.md`. Experimenta com a família inventada em `exemplo/arvore-exemplo.json` (tem erros de propósito para a auditoria apanhar). Abre `exemplo/arvore-exemplo.html` no browser para ver a árvore interativa; o botão «🌳 Vista de cima» mostra o leque de todos os antepassados (zoom, cores por ramo, geração, certeza ou «onde a linha pára», e os antepassados repetidos assinalados a dourado).
 
 ## Estrutura
 

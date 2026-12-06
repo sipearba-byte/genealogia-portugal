@@ -44,6 +44,7 @@ cp -r genealogia-portugal/genealogia-portugal ~/.claude/skills/
 python genealogia-portugal/scripts/auditoria_arvore.py my-tree.json
 python genealogia-portugal/scripts/json_para_gedcom.py my-tree.json tree.ged --so-falecidos
 python genealogia-portugal/scripts/gerar_arvore_html.py my-tree.json tree.html --raiz <id> --so-falecidos
+# The page has a "Vista de cima" button: a zoomable fan chart of every ancestor, coloured by branch, generation, certainty or where the line stops; repeated ancestors are outlined.
 ```
 Try them on the invented family in `exemplo/arvore-exemplo.json` (it contains deliberate errors).
 

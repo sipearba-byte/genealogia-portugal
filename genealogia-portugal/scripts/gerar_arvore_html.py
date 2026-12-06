@@ -102,6 +102,19 @@ details{margin-top:12px}
 summary{cursor:pointer;color:var(--acento)}
 .fonte{font-size:.85rem;margin:6px 0;padding:6px 8px;background:var(--fundo);border-radius:6px}
 .fonte i{color:var(--suave)}
+
+#leque{max-width:1100px;margin:0 auto;padding:0 8px 30px}
+#leque[hidden]{display:none}
+.ferr{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:4px 0 8px}
+.ferr button.on{background:var(--acento);color:#fff;border-color:var(--acento)}
+#lq{width:100%;height:min(78vh,820px);background:var(--papel);border:1px solid var(--linha);border-radius:12px;touch-action:none;cursor:grab}
+#lq text{pointer-events:none;font-family:Georgia,serif;fill:#2b2118}
+#lq path{stroke:#fffdf8;stroke-width:.6;vector-effect:non-scaling-stroke}
+#lq path.dup{stroke:#b8860b;stroke-width:.9}
+#lq path.sel{stroke:#000;stroke-width:2.4}
+#lq path.hl{stroke:#b8860b;stroke-width:2.6}
+#lqinfo{margin:8px auto;max-width:640px;background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:10px 14px;min-height:48px;font-size:.95rem}
+#leg{font-size:.8rem;color:var(--suave);text-align:center;margin-top:4px}
 footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
 </style>
 </head>
@@ -114,9 +127,16 @@ footer{text-align:center;color:var(--suave);font-size:.8rem;padding:20px}
   <input id="procura" placeholder="Procurar um nome…" autocomplete="off">
   <button id="voltar">← Voltar</button>
   <button id="inicio">Início</button>
+  <button id="alterna">🌳 Vista de cima</button>
 </div>
 <div id="resultados"></div>
 <main id="vista"></main>
+<section id="leque" hidden>
+  <div class="ferr" id="ferr"></div>
+  <svg id="lq" xmlns="http://www.w3.org/2000/svg"><g id="lqg"></g></svg>
+  <div id="lqinfo">Carrega numa pessoa para a ver. Roda para ampliar, arrasta para mover. Contorno dourado = o mesmo antepassado aparece por mais de um caminho.</div>
+  <div id="leg"></div>
+</section>
 <footer>Carrega no pai ou na mãe para subir uma geração. Cada facto indica a fonte e o grau de certeza.<br>Gerado com a skill genealogia-portugal.</footer>
 <script>
 const P = __DADOS__;
@@ -189,6 +209,140 @@ document.getElementById("procura").oninput = e => {
   const ach = Object.values(P).filter(p => !p.privado && sem(p.nome||"").includes(q)).slice(0, 12);
   r.innerHTML = ach.map(p => `<div onclick="ir('${p.id}');document.getElementById('resultados').innerHTML='';document.getElementById('procura').value=''">${esc(p.nome)} <span style="color:var(--suave)">${esc(datas(p))}</span></div>`).join("") || "<div>Sem resultados</div>";
 };
+
+/* ===== Vista de cima (leque de todos os antepassados) ===== */
+const LQ = (() => {
+  const svg = document.getElementById("lq"), g = document.getElementById("lqg");
+  const NS = "http://www.w3.org/2000/svg";
+  const R0 = 60, W = 86, TAU = Math.PI * 2;
+  const slots = [], porId = {};
+  let modo = "ramo", construido = false, sel = null;
+  let T = {x: 0, y: 0, k: 1};
+  const pt = (r, a) => [r * Math.sin(a), -r * Math.cos(a)];
+  function setor(r1, r2, a0, a1){
+    const [x1, y1] = pt(r2, a0), [x2, y2] = pt(r2, a1), [x3, y3] = pt(r1, a1), [x4, y4] = pt(r1, a0);
+    const grande = (a1 - a0) > Math.PI ? 1 : 0;
+    return `M${x1} ${y1}A${r2} ${r2} 0 ${grande} 1 ${x2} ${y2}L${x3} ${y3}A${r1} ${r1} 0 ${grande} 0 ${x4} ${y4}Z`;
+  }
+  function construir(){
+    const fila = [{id: RAIZ, g: 0, a0: 0, a1: TAU, cert: null, ramo: 0}];
+    while(fila.length){
+      const s = fila.shift(), p = P[s.id]; if(!p) continue;
+      slots.push(s); (porId[s.id] = porId[s.id] || []).push(s);
+      const meio = (s.a0 + s.a1) / 2;
+      [["pai", s.a0, meio, "certeza_pai"], ["mae", meio, s.a1, "certeza_mae"]].forEach(([c, a0, a1, cc], i) => {
+        if(p[c] && P[p[c]]){
+          const ng = s.g + 1;
+          const ramo = ng === 1 ? i : (ng === 2 ? s.ramo * 2 + i : (ng === 3 ? s.ramo * 2 + i : s.ramo));
+          fila.push({id: p[c], g: ng, a0, a1, cert: p[cc] || null, ramo});
+        }
+      });
+    }
+    slots.forEach(s => {
+      const p = P[s.id];
+      s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]);
+      s.r1 = s.g === 0 ? 0 : R0 + (s.g - 1) * W; s.r2 = R0 + s.g * W;
+      s.dup = porId[s.id].length > 1;
+      const el = document.createElementNS(NS, "path");
+      el.setAttribute("d", s.g === 0 ? `M${-R0} 0A${R0} ${R0} 0 1 1 ${R0} 0A${R0} ${R0} 0 1 1 ${-R0} 0Z` : setor(s.r1, s.r2, s.a0, s.a1));
+      if(s.dup) el.setAttribute("class", "dup");
+      el.onclick = ev => { ev.stopPropagation(); escolher(s); };
+      el.onmouseenter = () => realcar(s.id, true); el.onmouseleave = () => realcar(s.id, false);
+      s.el = el; g.appendChild(el);
+    });
+    slots.forEach(s => {
+      const t = document.createElementNS(NS, "text");
+      t.setAttribute("text-anchor", "middle"); t.style.display = "none";
+      const nome = P[s.id].nome || "?";
+      t.textContent = nome; s.tx = t; s.nome = nome; g.appendChild(t);
+    });
+    construido = true;
+  }
+  const cor = s => {
+    if(modo === "ger") return `hsl(${(30 + s.g * 24) % 360},48%,${86 - Math.min(s.g, 10) * 2}%)`;
+    if(modo === "cert") return s.g === 0 ? "#e8dcc4" : (s.cert && CERT[s.cert] ? CERT[s.cert][1] : "#2e7d32");
+    if(modo === "pontas") return s.fim ? "#d9692f" : "#e6dfd0";
+    const h = (s.ramo * 47 + 15) % 360, l = Math.max(52, 84 - s.g * 2.2);
+    return s.g === 0 ? "#e8dcc4" : `hsl(${h},50%,${l}%)`;
+  };
+  function pintar(){ slots.forEach(s => s.el.setAttribute("fill", cor(s))); legenda(); }
+  function legenda(){
+    const m = {ramo: "Cada cor é um ramo (os 8 bisavós); quanto mais longe, mais escura.",
+               ger: "Cor por geração, do centro para fora.",
+               cert: "Verde: provada · amarelo: provável · roxo: hipótese · laranja: em dúvida.",
+               pontas: "Laranja: onde a linha pára (sem pais conhecidos). O espaço em branco é o que falta descobrir."};
+    document.getElementById("leg").textContent = m[modo] + ` ${slots.length} lugares no leque; ${Object.keys(porId).length} pessoas diferentes.`;
+  }
+  function aplicar(){
+    g.setAttribute("transform", `translate(${T.x} ${T.y}) scale(${T.k})`);
+    if(!construido) return;
+    slots.forEach(s => {
+      const arco = ((s.a1 - s.a0) * (s.r1 + s.r2) / 2);
+      const fs = Math.min(arco * 0.62, W * 0.2, (W - 6) / (s.nome.length * 0.52));
+      const ver = s.g > 0 && fs * T.k >= 6.5;
+      if(!ver){ s.tx.style.display = "none"; return; }
+      const ang = (s.a0 + s.a1) / 2, rm = (s.r1 + s.r2) / 2, [cx, cy] = pt(rm, ang);
+      let rot = ang * 180 / Math.PI - 90; if(Math.cos(ang - Math.PI / 2) < 0 && Math.sin(ang) < 0) rot += 180;
+      if(Math.sin(ang) < 0) rot += 180;
+      s.tx.setAttribute("font-size", fs); s.tx.setAttribute("transform", `translate(${cx} ${cy}) rotate(${rot}) translate(0 ${fs * 0.35})`);
+      s.tx.style.display = "";
+    });
+  }
+  let pend = false; const agendar = () => { if(!pend){ pend = true; requestAnimationFrame(() => { pend = false; aplicar(); }); } };
+  function ajustar(){
+    const b = svg.getBoundingClientRect(); const maxR = R0 + (Math.max(...slots.map(s => s.g))) * W + 10;
+    T.k = Math.min(b.width, b.height) / (2 * maxR); T.x = b.width / 2; T.y = b.height / 2; aplicar();
+  }
+  function realcar(id, on){ (porId[id] || []).forEach(s => s.el.classList.toggle("hl", on)); }
+  function escolher(s){
+    if(sel) sel.el.classList.remove("sel");
+    sel = s; s.el.classList.add("sel");
+    const p = P[s.id], gg = GER[s.id];
+    const rep = s.dup ? ` · aparece ${porId[s.id].length}× na árvore (mesmo antepassado por vários caminhos)` : "";
+    document.getElementById("lqinfo").innerHTML = `<b>${esc(p.nome)}</b> <span style="color:var(--suave)">${esc(datas(p))}</span><br>` +
+      `${s.g === 0 ? "Ponto de partida" : nomeGer(s.g, p.sexo) + " · geração " + s.g}${rep}${s.fim && s.g > 0 ? " · aqui a linha pára" : ""}` +
+      `<br><button onclick="LQ.abrir('${s.id}')">Abrir a ficha</button>`;
+  }
+  function abrir(id){ mostrar(false); if(id !== atual){ hist.push(atual); atual = id; desenhar(); } window.scrollTo({top: 0}); }
+  // zoom e arrastar (rato e toque)
+  const ptrs = new Map(); let ult = null;
+  svg.addEventListener("wheel", e => {
+    e.preventDefault(); const b = svg.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+    const f = Math.exp(-e.deltaY * 0.0015), k = Math.min(60, Math.max(0.05, T.k * f));
+    T.x = mx - (mx - T.x) * (k / T.k); T.y = my - (my - T.y) * (k / T.k); T.k = k; agendar();
+  }, {passive: false});
+  svg.addEventListener("pointerdown", e => { svg.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]); ult = null; });
+  svg.addEventListener("pointermove", e => {
+    if(!ptrs.has(e.pointerId)) return;
+    const antes = ptrs.get(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+    if(ptrs.size === 1){ T.x += e.clientX - antes[0]; T.y += e.clientY - antes[1]; agendar(); }
+    else if(ptrs.size === 2){
+      const [a, b2] = [...ptrs.values()], d = Math.hypot(a[0] - b2[0], a[1] - b2[1]), cx = (a[0] + b2[0]) / 2, cy = (a[1] + b2[1]) / 2;
+      if(ult){ const bb = svg.getBoundingClientRect(), mx = cx - bb.left, my = cy - bb.top, k = Math.min(60, Math.max(0.05, T.k * d / ult.d));
+        T.x = mx - (mx - T.x) * (k / T.k) + (cx - ult.cx); T.y = my - (my - T.y) * (k / T.k) + (cy - ult.cy); T.k = k; agendar(); }
+      ult = {d, cx, cy};
+    }
+  });
+  const fim = e => { ptrs.delete(e.pointerId); ult = null; };
+  svg.addEventListener("pointerup", fim); svg.addEventListener("pointercancel", fim);
+  function mostrar(sim){
+    document.getElementById("leque").hidden = !sim; document.getElementById("vista").hidden = sim;
+    document.getElementById("alterna").textContent = sim ? "← Voltar à ficha" : "🌳 Vista de cima";
+    if(sim){ if(!construido){ construir(); pintar(); } setTimeout(ajustar, 30); }
+  }
+  const ferr = document.getElementById("ferr");
+  [["ramo", "Ramos"], ["ger", "Gerações"], ["cert", "Certeza"], ["pontas", "Onde pára"]].forEach(([k, n]) => {
+    const b = document.createElement("button"); b.textContent = n; if(k === modo) b.className = "on";
+    b.onclick = () => { modo = k; [...ferr.children].forEach(x => x.className = ""); b.className = "on"; if(construido) pintar(); };
+    ferr.appendChild(b);
+  });
+  const rb = document.createElement("button"); rb.textContent = "Ver tudo"; rb.onclick = ajustar; ferr.appendChild(rb);
+  const zm = document.createElement("button"); zm.textContent = "Imprimir"; zm.onclick = () => window.print(); ferr.appendChild(zm);
+  document.getElementById("alterna").onclick = () => mostrar(document.getElementById("leque").hidden);
+  window.addEventListener("resize", () => { if(!document.getElementById("leque").hidden) ajustar(); });
+  return {abrir, mostrar};
+})();
+
 desenhar();
 </script>
 </body>
