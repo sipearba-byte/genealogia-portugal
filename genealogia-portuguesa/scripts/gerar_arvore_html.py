@@ -362,7 +362,7 @@ const ARV = (() => {
   function estado(){
     if(foco){ const n = new Set(); sub(foco, a => { if(a !== foco) n.add(a.id); });
       document.getElementById("prof").textContent = `A ver só o ramo de ${P[foco.id].nome} (${n.size} antepassado${n.size === 1 ? "" : "s"} conhecido${n.size === 1 ? "" : "s"}). Carrega em «Os dois lados» para voltar.`; return; }
-    document.getElementById("prof").textContent = prof >= maxG ? `A mostrar todas as ${maxG} gerações.` : `A mostrar ${prof} de ${maxG} gerações (carrega em «+» por baixo de um cartão para ver os pais dessa pessoa).`;
+    document.getElementById("prof").textContent = prof >= maxG ? `A mostrar todas as ${maxG} gerações.${nos.length > 150 ? " São muitas pessoas de uma vez: usa «Só o lado…» ou «Ver só este ramo», ou «Início» para voltar." : ""}` : `A mostrar ${prof} de ${maxG} gerações (carrega em «+» por baixo de um cartão para ver os pais dessa pessoa).`;
   }
   function legenda(){
     const v = new Set(nos.map(s => s.cert).filter(Boolean)), l = [];
@@ -376,7 +376,7 @@ const ARV = (() => {
   function aplicar(){
     g.setAttribute("transform", `translate(${T.x} ${T.y}) scale(${T.k})`);
     const h = svg.getBoundingClientRect().height;
-    rotulos.forEach((t, i) => { const y = T.y + i * PITCH * T.k - 7; t.style.display = (y < -20 || y > h + 20) ? "none" : ""; t.setAttribute("transform", `translate(0 ${y})`); });
+    rotulos.forEach((t, i) => { const y = T.y + i * PITCH * T.k - 7; t.style.display = (y < -20 || y > h + 20 || T.k < 0.3) ? "none" : ""; /* muito afastado: as etiquetas empilham-se */ t.setAttribute("transform", `translate(0 ${y})`); });
   }
   let pend = false; const agendar = () => { if(!pend){ pend = true; requestAnimationFrame(() => { pend = false; aplicar(); }); } };
   function ajustar(ate, minK){
@@ -416,11 +416,11 @@ const ARV = (() => {
       if(!n || n === nos[0]){ foco = null; nos.forEach(a => a.aberto = a.g < prof); return; }
       foco = n; profF = 2; for(let a = n; a; a = a.par){ a.emCam = true; a.aberto = true; }
       sub(n, a => { a.aberto = a.g - n.g < profF; });
-    }); ajustar();
+    }); inicio();
   }
   function geracoes(d){
-    if(foco){ mudar(() => { profF = Math.max(1, Math.min(maxG - foco.g + 1, profF + d)); sub(foco, a => { a.aberto = a.g - foco.g < profF; }); }); if(d > 0) ajustar(); return; }
-    mudar(() => { prof = Math.max(1, Math.min(maxG, prof + d)); nos.forEach(s => s.aberto = s.g < prof); }); if(d > 0) ajustar(); }
+    if(foco){ mudar(() => { profF = Math.max(1, Math.min(maxG - foco.g + 1, profF + d)); sub(foco, a => { a.aberto = a.g - foco.g < profF; }); }); if(d > 0) inicio(); return; }
+    mudar(() => { prof = Math.max(1, Math.min(maxG, prof + d)); nos.forEach(s => s.aberto = s.g < prof); }); if(d > 0) inicio(); }
   function marcar(s){
     nos.forEach(a => { if(a.gr) a.gr.classList.remove("sel", "cam"); if(a.ed) a.ed.classList.remove("cam"); });
     s.gr.classList.add("sel");
@@ -502,7 +502,7 @@ const ARV = (() => {
     botLado.forEach(b => { const l = b.dataset.lado; if(!l) return; const tem = nos[0].kids.some(k => k.lado === l);
       b.hidden = !tem; b.textContent = `Só o lado ${l === "p" ? "do pai" : "da mãe"} (${conta(l)})`; });
     const t = new Set(nos.map(x => x.id)).size - 1, soma = conta("p") + conta("m");
-    if(soma > t){ const n = document.createElement("div"); n.className = "dica"; n.textContent = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso a soma passa dos ${t}.`; lados.after(n); }
+    if(soma > t){ const n = document.createElement("div"); n.className = "dica"; n.textContent = `Alguns antepassados estão nos dois lados (famílias que se cruzam), por isso a soma passa dos ${t}.`; lados.appendChild(n); }
   }
   const dica = document.createElement("div"); dica.className = "dica"; dica.id = "prof"; ferr.appendChild(dica);
   const dica2 = document.createElement("div"); dica2.className = "dica";

@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.2.9 — dezembro de 2026
+- Árvore: «Abrir tudo», «+ geração» e «Só o lado…» já não encolhem tudo até ficar ilegível; a vista fica legível, centrada em ti, e podes afastar com o zoom. Com a árvore muito afastada, as etiquetas das gerações escondem-se em vez de se empilharem. Quando há muitas pessoas abertas, a página sugere ver só um lado ou um ramo.
+- A nota sobre antepassados nos dois lados passa a ter o mesmo estilo das outras dicas.
+
 ## 0.2.8 — dezembro de 2026
 - Árvore interativa: ao abrir mostra só a pessoa, os pais e os avós (antes abria tudo em árvores pequenas). O resto abre-se com «+», «+ geração» ou «Abrir tudo».
 - Ver um ramo de cada vez: botões «Só o lado do pai (N)» e «Só o lado da mãe (N)» com o número de antepassados diferentes de cada lado, e «Ver só este ramo» no painel de qualquer pessoa. «Os dois lados» volta à vista completa.
