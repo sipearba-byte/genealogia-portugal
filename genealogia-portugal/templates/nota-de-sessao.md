@@ -29,3 +29,6 @@ O que muda na árvore: [pessoa/ligação acrescentada ou corrigida]
 1. 
 2. 
 3. 
+
+## Curiosidades e progresso
+- (1–3 curiosidades desta sessão, com a fonte; tabela de progresso por geração: conhecidos / possíveis)

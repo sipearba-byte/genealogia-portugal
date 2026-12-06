@@ -60,7 +60,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 - Diz o que encontraste com a **citação do assento** (livro, imagem ou folha, data), o nível (imagem ou índice) e o grau de certeza.
 - Separa claramente o provado da hipótese.
 - Quando uma pesquisa falha, diz o que tentaste, a pesquisa de controlo, e o que ainda pode explicar a falha — não digas que "não existe".
-- Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro). É muitas vezes o que a pessoa mais valoriza.
+- Partilha os pormenores humanos que aparecem pelo caminho (ofícios, testamentos, alcunhas, quem não pôde pagar o enterro) e mostra o progresso por geração: é muitas vezes o que a pessoa mais valoriza e o que a faz continuar. Ver `references/curiosidades-e-motivacao.md`.
 - Se o browser não tiver sessão iniciada num site, pede à pessoa para entrar; não escrevas palavras-passe.
 - No fim de cada sessão, deixa uma nota: achados, becos fechados, próximos alvos (`templates/nota-de-sessao.md`).
 
@@ -77,6 +77,7 @@ Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
 | `references/quando-o-online-acaba.md` | Quando a pesquisa online esgota |
 | `references/madeira-1500-1700.md` | Madeira antes de 1700 (e a lógica para qualquer região) |
 | `references/adn-e-endogamia.md` | Testes de ADN, matches, endogamia |
+| `references/curiosidades-e-motivacao.md` | No fim de cada sessão; para contar o que se descobriu e manter a motivação |
 | `references/recursos-em-portugues.md` | Portais, bases, voluntários, cursos e ferramentas em português |
 | `references/condicao-social-e-escravatura.md` | Escravatura nos livros, estatuto social, perguntas sensíveis |
 | `references/privacidade-e-etica.md` | Antes de publicar ou partilhar |
