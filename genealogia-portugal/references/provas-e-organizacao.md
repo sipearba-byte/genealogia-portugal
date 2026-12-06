@@ -74,7 +74,7 @@ O que mudaria a conclusão: [documento concreto]
 
 ## 6. Uma fonte de dados (JSON)
 
-Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, árvore interativa, a história). Modelo em `templates/pessoa.json`; exemplo completo em `exemplo/arvore-exemplo.json` (repositório).
+Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o resto a partir dele (GEDCOM, árvore interativa, a história). Modelo em `templates/pessoa.json`; exemplo completo em `exemplo/arvore-exemplo.json` (na raiz do repositório, fora da pasta da skill).
 
 ```json
 {
@@ -106,8 +106,8 @@ Mantém a árvore num ficheiro JSON — uma pessoa por entrada — e gera tudo o
 ## 7. Scripts
 
 - `python scripts/auditoria_arvore.py arvore.json` — verifica referências partidas; cronologia impossível; idades implausíveis; gerações em falta; possíveis duplicados (incluindo o irmão que morreu em criança); ligações `orig` sem nenhum facto com `nivel: imagem`; ligações `prob` com um só grupo de independência; códigos antigos (`prov`); e mostra o colapso de árvore.
-- `python scripts/json_para_gedcom.py arvore.json arvore.ged [--so-falecidos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; `--so-falecidos` omite quem pode estar vivo.
-- `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--so-falecidos]` — gera a árvore interativa (ver secção 9).
+- `python scripts/json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]` — exporta GEDCOM 5.5.1 com grau de certeza e fontes em nota; por defeito omite quem pode estar vivo (na dúvida, trata como vivo).
+- `python scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--incluir-vivos]` — gera a árvore interativa (ver secção 9).
 
 Corre a auditoria depois de cada sessão grande.
 
@@ -124,13 +124,13 @@ Uma família não é uma lista de nomes. No fim, entrega duas coisas:
 1. **A árvore interativa** (`scripts/gerar_arvore_html.py`): uma página que abre no telemóvel ou no computador, sem internet. Começa numa pessoa; carregar num pai ou numa mãe sobe uma geração; cada pessoa tem um cartão com datas, lugares, ofício, curiosidades, grau de certeza e fontes.
 2. **A história da família** em capítulos (guia em `templates/historia-da-familia.md`): origens dos apelidos, onde viviam, ofícios, emigração, testamentos, as vidas difíceis. Sempre com a distinção entre provado e hipótese.
 
-Antes de partilhar qualquer uma: `--so-falecidos`, e ver `privacidade-e-etica.md`.
+Antes de partilhar qualquer uma: confirma que a proteção de vivos está ligada (é o padrão), e ver `privacidade-e-etica.md`.
 
 ## Acrescentado na versão 0.2.1
 
 ### Auditorias que valem a pena
 - **Auditoria de coerência** (`scripts/auditoria_arvore.py`): datas impossíveis, intervalos de geração > 60–70 anos, filho casado antes de nascer, duplicados, ids repetidos. Corre-a sempre que a árvore crescer muito: apanha o que a leitura documento a documento não vê (no caso real, um salto de 73 anos entre pai e filho). Quando um elo falha, baixa o grau e anota; não apagues.
-- **Auditoria das dispensas**: para cada casamento entre parentes calcula, a partir da árvore, o grau canónico e compara com o grau escrito no assento; faz também o teste negativo (sem dispensa não pode haver antepassado comum até ao 4.º grau). É um teste independente da árvore: três acertos exatos valem mais do que mil nomes concordantes. Se o resultado depende de um elo em dúvida, diz-o.
+- **Auditoria das dispensas**: para cada casamento entre parentes calcula, a partir da árvore, o grau canónico e compara com o grau escrito no assento; faz também o teste negativo para casamentos até 1917 (sem dispensa não pode haver antepassado comum até ao 4.º grau; o limite do impedimento antes do Código de 1917 não está verificado). É um teste independente da árvore: três acertos exatos valem mais do que mil nomes concordantes. Se o resultado depende de um elo em dúvida, diz-o.
 - **Antes de exportar o GEDCOM**: ids únicos (ids repetidos fazem os sites fundir pessoas) e os nomes compostos separados do apelido, com lugares completos.
 - **Backups numerados** da árvore no fim de cada livro ou bloco de trabalho, com contagens por grau de prova e por geração.
 
@@ -141,4 +141,4 @@ Antes de partilhar qualquer uma: `--so-falecidos`, e ver `privacidade-e-etica.md
 - Um colapso de linhagem (o mesmo casal por dois caminhos) marca-se, não se duplica.
 
 ### Estados de conclusão (por pergunta, não por facto)
-Além do grau de cada ligação, dá um estado à **conclusão** de cada pergunta importante: `provado` (vários grupos de independência, pelo menos um original lido, conflitos explicados), `provável` (um bom grupo, sem conflito aberto), `possível` (coerente, mas só por nome, idade ou lugar), `por resolver` (falta uma fonte concreta) e `refutado` (um documento diz o contrário; regista-o). Usa `templates/argumento-de-prova.md`. Quando o estado for `possível` ou inferior, não escrevas a ligação como facto nas histórias para a família.
+Além do grau de cada ligação, dá um estado à **conclusão** de cada pergunta importante: `provado` (vários grupos de independência, pelo menos um original lido, conflitos explicados), `provável` (pelo menos dois grupos de independência, sem conflito aberto; um só grupo fica `possível`), `possível` (coerente, mas só por nome, idade ou lugar), `por resolver` (falta uma fonte concreta) e `refutado` (um documento diz o contrário; regista-o). Usa `templates/argumento-de-prova.md`. Quando o estado for `possível` ou inferior, não escrevas a ligação como facto nas histórias para a família.

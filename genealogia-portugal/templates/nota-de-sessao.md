@@ -6,7 +6,7 @@
 ## Achados
 Para cada um: o que diz, a citação, o grau de certeza.
 
-### [Título curto do achado] — [prov / prob / duv]
+### [Título curto do achado] — [orig / prob / duv]
 Livro: [título como no catálogo] · Imagem/folha: [n.º] · Data do assento: [data] · ID: [identificador, se houver]
 > [transcrição do essencial do assento]
 

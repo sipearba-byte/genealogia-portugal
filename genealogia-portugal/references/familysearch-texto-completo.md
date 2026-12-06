@@ -46,7 +46,7 @@ Para saber **que livros existem** em texto completo numa terra, não procures no
 | Assentos com avós | «netto paterno», «neto paterno», «pella parte paterna», «neta materna» | variável |
 
 - **As fórmulas são datadas**: as do séc. XVII dão zero em livros do séc. XVI. Faz o levantamento por época, não só por tipo.
-- Percorre páginas de resultados espaçadas e extrai **a lista de livros únicos** (título + filme), não os assentos.
+- Olha para algumas páginas de resultados, a ritmo humano, e anota **a lista de livros únicos** (título + filme), não os assentos.
 - **Concelho pequeno → fórmula. Cidade → apelido raro.** Numa cidade, a fórmula devolve milhares de páginas.
 - Outra forma rápida: pesquisa um **nome muito comum** da freguesia e olha só para a lista de livros que aparece nos resultados. Normalmente há muito mais transcrito do que parece — e isso muda o plano.
 - Mantém um ficheiro com o catálogo descoberto: ele cresce à medida que as pesquisas revelam livros novos.
@@ -55,7 +55,7 @@ Para saber **que livros existem** em texto completo numa terra, não procures no
 
 - Na vista de transcrição, a caixa "Imagem N de [total]" aceita um número e salta.
 - Estima imagens por ano (ex.: 173 imagens para 15 anos ≈ 11 por ano) e salta para perto da data.
-- Cada salto devolve o texto das páginas; dá para varrer um livro **sem olhar para o manuscrito** .
+- Cada salto devolve o texto das páginas; dá para ler um livro pela transcrição, uma imagem de cada vez, sem olhar para o manuscrito.
 - Guarda "mapas" imagem → data de cada livro, para não repetir.
 
 ## 4. Índices alfabéticos transcritos
@@ -96,7 +96,7 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 
 ## 7. Técnicas de escala (acrescentado na 0.2.1)
 
-- **Paginar**: junta `&offset=N` (com `count=100`) ao endereço de pesquisa; a primeira página mostra só os primeiros cem resultados. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: divide por lugar, por livro ou por par de nomes.
+- **Paginar**: junta `&offset=N` (com `count=100`) ao endereço de pesquisa; a primeira página mostra só os primeiros cem resultados. Regista os lotes já lidos. A pesquisa devolve no máximo cerca de 1100 entradas: torna a pesquisa mais específica (lugar, livro, par de nomes) em vez de tentares recolher tudo.
 - **Não automatizes o FamilySearch.** Os termos de uso (versão de 2023) proíbem descarga em massa, "scraping" e contornar controlos do site sem autorização escrita. Usa a pesquisa e a vista de transcrição normalmente, a ritmo humano, com a sessão da própria pessoa; não escrevas rotinas que percorram centenas de imagens nem chamadas diretas ao serviço interno. Para triagem em volume, usa os resultados que a pesquisa já devolve (paginados) e os índices alfabéticos. Pesquisa por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos. Confirma os termos atuais antes de afirmar.
 - **Cada imagem tem o seu ark**; mudar o parâmetro `i` não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
 - **Tabela de calibração** imagem → mês/ano por livro, guardada nas notas; relação fólio ≈ imagem + N nos livros com índice por fólio. Um livro de casamentos com índice alfabético por marido: ler primeiro o índice.

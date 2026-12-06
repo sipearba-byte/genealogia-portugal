@@ -14,7 +14,7 @@ Não deixes o passado da tua família morrer: as pessoas morrem, e a memória mo
 
 ## O que a skill faz
 
-- Diz **onde estão os livros** da tua freguesia (tombo.pt, DigitArq, Porto/Braga/Coimbra, ABM na Madeira, Açores, FamilySearch) e as datas que mudam o que um assento contém.
+- Diz **onde estão os livros** da tua freguesia (tombo.pt, DigitArq, ABM na Madeira, Açores, FamilySearch) e as datas que mudam o que um assento contém.
 - Ensina o agente a usar a **pesquisa de texto completo do FamilySearch** como um especialista: filtros de lugar, a invocação da igreja como filtro de freguesia, fórmulas por época, pesquisas de controlo, porque é que uma pesquisa dá zero.
 - Um **protocolo de leitura com IA**: transcrição diplomática, segunda leitura cega por outro modelo, revisão de nomes e datas, extração para um esquema fixo.
 - **Graus de prova a sério**: visto no original, só em índice, provável, hipótese, em dúvida, refutado — e grupos de independência (três cópias do mesmo assento contam uma vez).
@@ -23,7 +23,7 @@ Não deixes o passado da tua família morrer: as pessoas morrem, e a memória mo
 - **ADN em famílias endogâmicas** (ilhas e aldeias): o que ajustar, o que não funciona, como usar os pais testados, e as mudanças recentes nas empresas.
 - **Scripts** (Python, sem dependências): auditoria da árvore, exportação GEDCOM e uma **árvore interativa** em HTML — carregas num antepassado e sobes uma geração; cada pessoa tem um cartão com datas, ofício, curiosidades, grau de certeza e fontes.
 - Um guia para escrever a **história da família** em capítulos.
-- **8 casos de teste** em português (`genealogia-portugal/evals/`), focados no erro mais caro: afirmar mais do que as provas permitem.
+- **11 casos de teste** em português (`genealogia-portugal/evals/`), focados no erro mais caro: afirmar mais do que as provas permitem.
 
 ## Porque é diferente
 
@@ -53,8 +53,8 @@ Mantém os dados da tua família **numa pasta tua, fora deste repositório**.
 
 ```bash
 python genealogia-portugal/scripts/auditoria_arvore.py a-minha-arvore.json
-python genealogia-portugal/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged --so-falecidos
-python genealogia-portugal/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id> --titulo "A nossa família" --so-falecidos
+python genealogia-portugal/scripts/json_para_gedcom.py a-minha-arvore.json arvore.ged   # por defeito omite pessoas possivelmente vivas (--incluir-vivos desliga)
+python genealogia-portugal/scripts/gerar_arvore_html.py a-minha-arvore.json arvore.html --raiz <id> --titulo "A nossa família"
 ```
 Formato do JSON em `genealogia-portugal/references/provas-e-organizacao.md`. Experimenta com a família inventada em `exemplo/arvore-exemplo.json` (tem erros de propósito para a auditoria apanhar). Abre `exemplo/arvore-exemplo.html` no browser para ver a árvore interativa; o botão «🌳 Vista de cima» mostra o leque de todos os antepassados (zoom, cores por ramo, geração, certeza ou «onde a linha pára», e os antepassados repetidos assinalados a dourado).
 

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Exporta uma árvore em JSON para GEDCOM 5.5.1.
 
-Uso: python json_para_gedcom.py arvore.json arvore.ged [--so-falecidos]
+Uso: python json_para_gedcom.py arvore.json arvore.ged [--incluir-vivos]
 
---so-falecidos  omite pessoas sem óbito nascidas há menos de 100 anos
+Por defeito omite pessoas possivelmente vivas (sem óbito e nascidas há menos de 100 anos, ou sem
+datas e sem filho nascido há mais de 100 anos). --incluir-vivos desliga a proteção.
                 (para partilhar sem expor pessoas possivelmente vivas).
 Só usa a biblioteca padrão.
 """
@@ -52,18 +53,32 @@ def linhas_texto(nivel, tag, texto):
     return out
 
 
-def possivelmente_vivo(p):
+def _ano(p):
+    m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
+    return int(m.group(1)) if m else None
+
+
+def possivelmente_vivo(p, pessoas=None):
+    """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
+    nascimento, só é dado como falecido se tiver um filho nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
-    m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
-    if not m:
-        return False
-    return datetime.date.today().year - int(m.group(1)) < 100
+    hoje = datetime.date.today().year
+    a = _ano(p)
+    if a is not None:
+        return hoje - a < 100
+    if pessoas:
+        for q in pessoas.values():
+            if p.get("id") in (q.get("pai"), q.get("mae")):
+                aq = _ano(q)
+                if aq is not None and hoje - aq >= 100:
+                    return False
+    return True
 
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    so_falecidos = "--so-falecidos" in sys.argv
+    so_falecidos = "--incluir-vivos" not in sys.argv  # por defeito, protege pessoas possivelmente vivas
     if len(args) != 2:
         print(__doc__)
         sys.exit(1)
@@ -72,7 +87,7 @@ def main():
     if isinstance(dados, dict):
         dados = dados.get("pessoas", [])
     pessoas = {p["id"]: p for p in dados}
-    omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p)}
+    omitidos = {pid for pid, p in pessoas.items() if so_falecidos and possivelmente_vivo(p, pessoas)}
 
     ids = {pid: f"@I{n}@" for n, pid in enumerate(pessoas, 1)}
     familias = {}  # (pai, mae) -> {"id", "filhos", "casamento"}

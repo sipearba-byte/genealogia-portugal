@@ -1,7 +1,7 @@
 # Privacidade e ética
 
 ## Pessoas vivas
-- **Nunca publiques dados de pessoas vivas** (nomes, datas, moradas, fotos) sem autorização expressa. Na dúvida, trata como viva qualquer pessoa nascida há menos de 100 anos sem óbito conhecido. (Os prazos legais de acesso a documentos nominativos em arquivo (a lei de 2016 fala em 30 anos após a morte, ou 40 anos após o documento se a data de morte for desconhecida; o ABM indica 50/75 anos para processos judiciais) e os do registo civil variam conforme o tipo: dão uma referência, **não verificados em texto consolidado**; não é aconselhamento jurídico. Confirma no site do arquivo.)
+- **Nunca publiques dados de pessoas vivas** (nomes, datas, moradas, fotos) sem autorização expressa. Na dúvida, trata como viva qualquer pessoa nascida há menos de 100 anos sem óbito conhecido, ou sem datas e sem um filho nascido há mais de 100 anos (é o que os scripts fazem por defeito). (Os prazos legais de acesso a documentos nominativos em arquivo (a lei de 2016 fala em 30 anos após a morte, ou 40 anos após o documento se a data de morte for desconhecida; o ABM indica 50/75 anos para processos judiciais) e os do registo civil variam conforme o tipo: dão uma referência, **não verificados em texto consolidado**; não é aconselhamento jurídico. Confirma no site do arquivo.)
 - Ao partilhar uma árvore (GEDCOM, site, plataforma), exporta só os falecidos ou usa a opção de privacidade da plataforma.
 - Resultados de ADN são dados de saúde e de família: não partilhes *matches* de terceiros nem tires conclusões públicas sobre a filiação de alguém.
 

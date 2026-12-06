@@ -15,7 +15,7 @@
 |---|---|
 | 1536 (constituições de Lisboa) e 1563 (Concílio de Trento) | Obrigação de registar batismos e casamentos. Não tomes 1563 como início universal: há livros anteriores, e muitas séries contínuas só começam no séc. XVII |
 | 1832 / 1878 | Primeiras leis de registo civil; desde 1878 os párocos fazem também registo civil para os católicos |
-| 1859 (decreto) | Os batismos passam a nomear sistematicamente os avós. **Antes de 1860, a falta de avós não é uma omissão** (embora muitos livros anteriores já os deem) |
+| 1859 (decreto; fonte e número não verificados) | Os batismos passam a nomear sistematicamente os avós. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver `ler-assentos.md`. **Verifica cada livro** |
 | 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 
 ## Ponto de partida: tombo.pt
@@ -30,7 +30,7 @@ Agregador independente: organiza por distrito → concelho → freguesia → liv
 |---|---|
 | **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado em vários distritos; ver `por-distrito.md`), mas muitos links antigos para livros deixaram de funcionar |
 | **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
-| **Porto, Braga, Coimbra** | Fontes menos fiáveis dizem que têm plataformas próprias (Porto, Braga/Universidade do Minho, Coimbra/Universidade); **não confirmado**. Confirma sempre o endereço no tombo.pt |
+| **Porto** | Parte da rede DGLAB: o catálogo antigo redireciona para o DigitArq. **Braga** (Universidade do Minho) e **Coimbra** (Arquivo da Universidade) ficam fora da rede e têm arquivo próprio. Ver `por-distrito.md` |
 | **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |
 
 Notas sobre o DigitArq:
@@ -42,7 +42,7 @@ Notas sobre o DigitArq:
 
 - **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (`arquivo-abm.madeira.gov.pt`).
 - Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. A base de casamentos não dá os pais dos noivos.
-- A pesquisa do Archeevo é **instável** (a mesma pesquisa dá milhares de resultados ou zero, sem padrão) e bloqueia acesso automático: usa o browser e repete antes de concluir.
+- A pesquisa do Archeevo é **instável** (a mesma pesquisa dá milhares de resultados ou zero, sem padrão) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.
 - Pedidos de cópias e de busca são pagos e feitos com conta; se o link de download falhar, escreve ao arquivo.
 - O **FamilySearch tem transcrição automática pesquisável** de muitos livros madeirenses, alguns desde o séc. XVI — o motor mais rápido para a Madeira (ver `familysearch-texto-completo.md`).
 - Para antes de 1700: `madeira-1500-1700.md`.

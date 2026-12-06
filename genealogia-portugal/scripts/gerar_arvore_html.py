@@ -2,14 +2,15 @@
 """Gera uma árvore genealógica interativa (uma página HTML, funciona sem internet).
 
 Uso:
-  python gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--titulo "..."] [--so-falecidos]
+  python gerar_arvore_html.py arvore.json arvore.html --raiz <id> [--titulo "..."] [--incluir-vivos]
 
 Na página: começa na pessoa-raiz; carregar no pai ou na mãe sobe uma geração;
 carregar num filho desce; cada pessoa tem um cartão com datas, lugares, ofício,
 curiosidades, grau de certeza de cada ligação e as fontes. Há pesquisa por nome.
 
---so-falecidos  esconde os dados de quem pode estar vivo (sem óbito e nascido
-                há menos de 100 anos): aparece só "Pessoa viva".
+Por defeito esconde os dados de quem pode estar vivo (sem óbito e nascido há menos de 100 anos, ou
+sem datas e sem filho nascido há mais de 100 anos): aparece só "Pessoa viva". Os identificadores
+são substituídos por códigos neutros. --incluir-vivos desliga a proteção.
 Ligações com certeza 'refut' (refutadas) não são desenhadas.
 Só usa a biblioteca padrão.
 """
@@ -29,17 +30,33 @@ CERTEZA = {
 }
 
 
-def possivelmente_vivo(p):
+def _ano(p):
+    m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
+    return int(m.group(1)) if m else None
+
+
+def possivelmente_vivo(p, pessoas=None):
+    """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
+    nascimento, só é dado como falecido se tiver um filho nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
-    m = re.search(r"(\d{4})", str((p.get("nascimento") or {}).get("data", "")))
-    return bool(m) and datetime.date.today().year - int(m.group(1)) < 100
+    hoje = datetime.date.today().year
+    a = _ano(p)
+    if a is not None:
+        return hoje - a < 100
+    if pessoas:
+        for q in pessoas.values():
+            if p.get("id") in (q.get("pai"), q.get("mae")):
+                aq = _ano(q)
+                if aq is not None and hoje - aq >= 100:
+                    return False
+    return True
 
 
 def preparar(pessoas, so_falecidos):
     out = {}
     for pid, p in pessoas.items():
-        vivo = so_falecidos and possivelmente_vivo(p)
+        vivo = so_falecidos and possivelmente_vivo(p, pessoas)
         q = {"id": pid}
         if vivo:
             q.update({"nome": "Pessoa viva", "privado": True, "sexo": p.get("sexo")})
@@ -58,9 +75,22 @@ def preparar(pessoas, so_falecidos):
         for campo in ("pai", "mae"):
             if q.get(campo):
                 out[q[campo]].setdefault("filhos", []).append(pid)
-    return out
+    # ids neutros: os identificadores do ficheiro podem conter nomes ou anos de nascimento
+    novo = {pid: f"p{n}" for n, pid in enumerate(out, 1)}
+    res = {}
+    for pid, q in out.items():
+        q = dict(q); q["id"] = novo[pid]
+        for c in ("pai", "mae"):
+            if q.get(c): q[c] = novo[q[c]]
+        if q.get("filhos"): q["filhos"] = [novo[f] for f in q["filhos"]]
+        if q.get("casamento"):
+            q["casamento"] = [dict(c, conjuge=novo.get(c.get("conjuge"), c.get("conjuge"))) for c in q["casamento"]]
+        res[novo[pid]] = q
+    PREP_IDS.update(novo)
+    return res
 
 
+PREP_IDS = {}
 PAGINA = r"""<!DOCTYPE html>
 <html lang="pt">
 <head>
@@ -356,7 +386,8 @@ def main():
     ap.add_argument("saida")
     ap.add_argument("--raiz", required=True, help="id da pessoa onde a árvore começa")
     ap.add_argument("--titulo", default="A nossa família")
-    ap.add_argument("--so-falecidos", action="store_true")
+    ap.add_argument("--incluir-vivos", action="store_true", help="desliga a proteção de pessoas possivelmente vivas")
+    ap.add_argument("--so-falecidos", action="store_true", help=argparse.SUPPRESS)  # compatibilidade; é o comportamento por defeito
     a = ap.parse_args()
     with open(a.json, encoding="utf-8") as f:
         dados = json.load(f)
@@ -365,10 +396,10 @@ def main():
     pessoas = {p["id"]: p for p in dados}
     if a.raiz not in pessoas:
         raise SystemExit(f"A raiz '{a.raiz}' não existe no ficheiro.")
-    prep = preparar(pessoas, a.so_falecidos)
+    prep = preparar(pessoas, not a.incluir_vivos)
     js = json.dumps(prep, ensure_ascii=False).replace("</", "<\\/")
     pagina = (PAGINA.replace("__DADOS__", js)
-              .replace("__RAIZ__", a.raiz)
+              .replace("__RAIZ__", PREP_IDS[a.raiz])
               .replace("__CERTEZA__", json.dumps(CERTEZA, ensure_ascii=False))
               .replace("__TITULO__", html.escape(a.titulo)))
     with open(a.saida, "w", encoding="utf-8") as f:

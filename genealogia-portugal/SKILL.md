@@ -20,17 +20,18 @@ O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligaç
 6. **Antes de anunciar um achado ou mudar uma ligação, procura nas notas.** Pode já estar registado — ou já ter sido refutado.
 7. **Regras sobre plataformas envelhecem depressa.** As referências dizem quando foram verificadas; se tiverem mais de 3 meses, confirma antes de afirmar.
 8. **Pessoas vivas não se publicam.** Ver `references/privacidade-e-etica.md`.
+9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). Ver `references/familysearch-texto-completo.md`.
 
 ## Fluxo de trabalho
 
 ### 1. Começar pelos vivos
 Pede o que a pessoa já sabe: nomes completos, datas e freguesias de pais, avós e bisavós; alcunhas; quem emigrou. Sugere que fale com os mais velhos **agora** — a memória oral é o que nenhum arquivo tem para o século XX. Guião em `templates/guiao-entrevista-familia.md`.
 
-### 2. Registo civil (até 1911)
-Obrigatório desde 1911. Para esse período, certidões completas dão pais, avós e idades. Antes, os livros paroquiais.
+### 2. Registo civil (desde 1911)
+Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, avós e idades. Antes de 1911, os livros paroquiais.
 
 ### 3. Encontrar o livro certo
-`references/arquivos-por-regiao.md` e, por distrito, `references/por-distrito.md`: tombo.pt diz onde está cada livro; o DigitArq unificado, Porto/Braga/Coimbra, o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
+`references/arquivos-por-regiao.md` e, por distrito, `references/por-distrito.md`: tombo.pt diz onde está cada livro; o DigitArq unificado (Braga e Coimbra têm arquivo próprio), o ABM (Madeira) e a plataforma dos Açores têm as imagens; o FamilySearch tem muitas das mesmas e, para várias regiões, **transcrição automática pesquisável**.
 
 ### 4. Pesquisar e ler
 - Texto completo do FamilySearch: `references/familysearch-texto-completo.md`. Começa pelo que é barato (pesquisas por frase) e só depois vai às imagens.
@@ -45,14 +46,14 @@ Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que
 ### 6. Organizar
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
-- `scripts/json_para_gedcom.py arvore.json arvore.ged [--so-falecidos]` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
+- `scripts/json_para_gedcom.py arvore.json arvore.ged (por defeito omite pessoas possivelmente vivas; `--incluir-vivos` desliga)` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
 
 ### 7. Quando o online acaba
 `references/quando-o-online-acaba.md` (sala de leitura, dispensas, testamentos, inventários, róis, fontes fiscais, habilitações, memória oral). Para a Madeira antes de 1700: `references/madeira-1500-1700.md`. ADN: `references/adn-e-endogamia.md`.
 
 ### 8. Entregar à família
 Uma árvore não é para ler. No fim (ou sempre que a pessoa pedir), entrega:
-- **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..." --so-falecidos`. Uma página que abre sem internet: carregar no pai ou na mãe sobe uma geração; cada cartão tem datas, lugares, ofício, **curiosidades**, grau de certeza e fontes. Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
+- **A árvore interativa**: `scripts/gerar_arvore_html.py arvore.json arvore.html --raiz <id> --titulo "..."` (protege pessoas possivelmente vivas por defeito). Uma página que abre sem internet: carregar no pai ou na mãe sobe uma geração; cada cartão tem datas, lugares, ofício, **curiosidades**, grau de certeza e fontes. Preenche o campo `curiosidades` de cada pessoa com frases curtas e verdadeiras (ofício, se sabia escrever, o testamento, a emigração).
 - **A história da família** em capítulos: `templates/historia-da-familia.md`.
 
 ## Como responder à pessoa

@@ -17,11 +17,13 @@
 Em ilhas e aldeias pequenas, os casais tinham muitas vezes antepassados em comum. Consequência: os *matches* parecem mais próximos do que são.
 - **Ordena pelo segmento mais longo**, não pelo total de cM.
 - Usa um **limiar mínimo de 10–15 cM** por segmento.
-- Desconfia de médias por segmento baixas (cerca de 8–14 cM num "4.º primo" sugere endogamia).
+- Desconfia de médias por segmento baixas (cerca de 8–14 cM num "4.º primo" sugere endogamia; atenção: o «4.º primo» dos sites de ADN não é o 4.º grau canónico da Igreja, que corresponde a 3.º primo).
 - O método de Leeds, os AutoClusters e o WATO **funcionam mal com endogamia forte**. Prefere grafos de *matches* partilhados, o navegador de cromossomas e o DNA Painter.
 - Um lado endogâmico pode "abafar" o outro (há exemplos com 9 vezes mais *matches* de um lado).
 
 ## Testar a família: por onde começar
+*Antes de testar alguém vivo: o consentimento é pessoal e informado (um teste pode revelar filiações inesperadas, parentes desconhecidos e riscos de privacidade). Ninguém deve ser testado por pressão.*
+
 1. **A geração mais velha viva** (avós, pais) rende mais do que netos e irmãos.
 2. Com os **dois pais testados**:
    - *match* do filho que aparece no pai → lado paterno; na mãe → materno;
