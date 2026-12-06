@@ -20,6 +20,7 @@
 - READMEs reescritos em tom mais direto, com a nota de uso de IA; CONTRIBUTING.md e modelo de *issue* «Lição nova»; secção «Melhorar a skill» (o agente propõe partilhar lições, só com autorização do utilizador).
 - 5 casos de teste novos (FamilySearch sem automatizar, por distrito, curiosidades, melhorar a skill, árvore grande). Com a skill passam todos os critérios; sem a skill, o caso «melhorar a skill» falha por completo e os de Viseu, curiosidades e árvore grande falham em pontos específicos.
 - Os scripts avisam que a proteção de vivos não cobre texto livre (notas, curiosidades, fontes).
+- Nova referência `saltos-entre-freguesias.md` (o que fazer quando a linha muda de terra sem ponte documentada).
 - 3 casos de teste novos: dispensa-grau-pista, visitacao-avos-antes-1732, escravatura-apelido-dono.
 
 ## 0.2.0 — dezembro de 2026
