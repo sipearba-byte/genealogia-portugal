@@ -4,18 +4,18 @@
 
 ## Como os registos chegaram aos arquivos
 
-- Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos — cerca de 26 instituições.
+- Os registos paroquiais foram retirados às paróquias no início do séc. XX e entregues ao Estado. Hoje estão nos arquivos distritais, na Torre do Tombo, nos arquivos regionais das ilhas e em alguns municipais e diocesanos.
 - A lei só incorporou batismos, casamentos e óbitos. Outros livros (róis de confessados, irmandades, processos de casamento, dispensas) podem estar na diocese ou na paróquia.
 - Os livros mais recentes (cerca dos últimos 100 anos) estão nas **conservatórias** e passam aos arquivos por lotes.
-- Uma estimativa de genealogistas (2024) fala em quase 90% dos livros paroquiais online; o tombo.pt mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
+- O tombo.pt contava 93,6% dos livros paroquiais online em junho de 2026 (https://tombo.pt/conteudo/13-anos-de-tombopt; Vila Real, Viana e Bragança abaixo da média); o tombo.pt mostra dois números por distrito sem os explicar (por exemplo Porto 41684/42081), o que sugere cobertura ainda maior, mas isso é inferência.
 
 ## Datas que mudam o que um assento contém
 
 | Data | O que muda |
 |---|---|
 | 1536 (constituições de Lisboa) e 1563 (Concílio de Trento) | Obrigação de registar batismos e casamentos. Não tomes 1563 como início universal: há livros anteriores, e muitas séries contínuas só começam no séc. XVII |
-| 1832 / 1878 | Primeiras leis de registo civil; desde 1878 os párocos fazem também registo civil para os católicos |
-| 1859 (decreto; fonte e número não verificados) | Os batismos passam a nomear sistematicamente os avós. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver `ler-assentos.md`. **Verifica cada livro** |
+| 1832 / 1878 | Primeiras leis de registo civil; de aplicação limitada: para os católicos continua a contar o registo paroquial |
+| 1859 (Decreto de 19 de agosto de 1859, regulamentado pelo Decreto de 2 de abril de 1862) | O decreto uniformiza os assentos: a partir de 1860 os livros passam a ter formulário fixo e os batismos nomeiam normalmente os avós paternos e maternos. Que o decreto exija os avós pelo nome **não está confirmado no texto legal**: o que está documentado é a prática dos livros uniformizados de 1860 a 1911. Na Madeira, muitos livros já os nomeiam desde cerca de 1728 (ordem de visitação de 1732) e o costume relaxou nas décadas seguintes: ver `ler-assentos.md`. **Verifica cada livro** |
 | 1911 | Registo civil obrigatório para toda a gente. Há duas datas citadas: o código (fevereiro de 1911) e a aplicação a toda a população (1 de abril de 1911). Diz as duas |
 
 ## Ponto de partida: tombo.pt
@@ -28,7 +28,7 @@ Agregador independente: organiza por distrito → concelho → freguesia → liv
 
 | Onde | O quê |
 |---|---|
-| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado em vários distritos; ver `por-distrito.md`), mas muitos links antigos para livros deixaram de funcionar |
+| **DigitArq (digitarq.arquivos.pt)** | Desde abril de 2025, uma **plataforma única** para a Torre do Tombo e os arquivos distritais da DGLAB: milhões de descrições e dezenas de milhões de imagens, grátis. A plataforma única abrange a Torre do Tombo, 15 arquivos distritais, o Arquivo Histórico Ultramarino e o Centro Português de Fotografia (aviso oficial de 7 abril 2025). Os antigos endereços distritais (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado em vários distritos; ver `por-distrito.md`), mas muitos links antigos para livros deixaram de funcionar (experimenta trocar `.pt` por `.eu` no link antigo, ver arquivos.eu) |
 | **Lisboa** | O arquivo distrital foi extinto; o acervo está na Torre do Tombo (DigitArq) |
 | **Porto** | Parte da rede DGLAB: o catálogo antigo redireciona para o DigitArq. **Braga** (Universidade do Minho) e **Coimbra** (Arquivo da Universidade) ficam fora da rede e têm arquivo próprio. Ver `por-distrito.md` |
 | **Torre do Tombo** | Além de Lisboa: notariais de Lisboa desde o séc. XVI, fontes fiscais, habilitações (Santo Ofício, Ordens Militares, *de genere*), Chancelarias, conventos. Alguns distritos têm livros **também** na Torre do Tombo: pesquisa os dois |

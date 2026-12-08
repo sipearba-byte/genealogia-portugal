@@ -1,7 +1,7 @@
 ---
 name: genealogia-portuguesa
 description: >-
-  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania"). Não é para genealogia de casas reais ou figuras históricas sem pesquisa de registos, nem para código, nem para pedidos de documentos atuais (cartão de cidadão).
+  Investigação genealógica em registos portugueses (continente, Madeira e Açores) com método de prova — encontrar e ler assentos paroquiais e de registo civil (também com IA), montar e verificar a árvore, usar ADN em famílias endogâmicas, saber o que fazer quando o online acaba, e entregar à família uma árvore interativa e a história em capítulos. Usa esta skill sempre que alguém quiser descobrir antepassados portugueses, expandir uma abreviatura de um assento, calcular o grau de uma dispensa, pôr agentes ou scripts a ler arquivos, ler um batismo, casamento ou óbito antigo, pesquisar no FamilySearch, tombo.pt, DigitArq, ABM ou arquivos dos Açores, desfazer homónimos, interpretar matches de ADN, preparar uma ida à sala de leitura, ou organizar uma árvore em GEDCOM — mesmo que não diga "genealogia" (por exemplo "quem era o meu tetravô?", "de que freguesia vinha a família?", "procuro o assento do meu bisavô para a cidadania"). Não é para genealogia de casas reais ou figuras históricas sem pesquisa de registos, nem para código, nem para pedidos de documentos atuais (cartão de cidadão).
 ---
 
 # Genealogia em registos portugueses
@@ -11,9 +11,11 @@ Esta skill transforma o Claude num parceiro de investigação genealógica espec
 O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligação diz **de onde vem** e **com que grau de certeza**, em que nada inventado passa por facto — e, no fim, entregar à família algo que se lê com gosto.
 
 ## Como responder à primeira pergunta
-Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?»), a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
+Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?») e não pede o passo a passo, a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
 - Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito.
+- Se a pessoa falar de uma terra, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
+- Se pedir «passo a passo» ou trouxer achados para registar, segue `references/construir-a-arvore.md`.
 - Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
 
 ## Princípios (lê isto antes de começar)
@@ -26,7 +28,19 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 6. **Antes de anunciar um achado ou mudar uma ligação, procura nas notas.** Pode já estar registado — ou já ter sido refutado.
 7. **Regras sobre plataformas envelhecem depressa.** As referências dizem quando foram verificadas; se tiverem mais de 3 meses, confirma antes de afirmar.
 8. **Pessoas vivas não se publicam.** Usar os nomes de familiares vivos na pesquisa privada é normal (é por onde se começa): não faças sermões sobre isso. A regra é só para publicar ou partilhar. Ver `references/privacidade-e-etica.md`.
-9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). Ver `references/familysearch-texto-completo.md`.
+9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). Com vários agentes, no máximo 3 ao mesmo tempo, mesmo que peçam mais. Ver `references/familysearch-texto-completo.md`.
+
+## Regras que não podem faltar na resposta (mesmo sem abrir as referências)
+
+- **Graus:** um só assento com a identidade em dúvida (apelido diferente do esperado) = `hip` ou `duv`, nunca `prob`; pede um segundo assento. Só índice, mesmo copiado em vários sítios = `indice`. Datas que se contradizem = `duv`. Duas versões do mesmo nome em assentos irmãos = regista as duas como `duv`.
+- **Quando falares de um índice ou transcrição**, diz já como chegar à imagem (a ligação para a imagem no próprio registo do FamilySearch, o catálogo no tombo.pt, o DigitArq ou o arquivo regional). Não fiques por «posso ajudar a procurar».
+- **Abreviaturas:** escreve a forma original ao lado da expansão e diz que a expansão é uma interpretação (`Glz` = Gonçalves, `Roiz` = Rodrigues, `Fr.co` = Francisco).
+- **Dispensas:** 1.º grau = irmãos; 2.º = avós comuns; 3.º = bisavós; 4.º = trisavós. Propõe calcular o grau na árvore e comparar com o do assento. Lembra sempre que pode ser **afinidade** (parentesco por um casamento anterior) e não sangue.
+- **Por onde começar numa terra:** os livros eram da freguesia, por mais pequena que fosse; vê no tombo.pt que livros existem e onde (arquivo distrital, regional ou diocesano). Avisa que pode haver livros perdidos, que muitas freguesias não têm pesquisa por texto e que, sem ela, é preciso folhear as imagens página a página. O que não confirmaste (morada, horário, o que está online), diz que não confirmaste.
+- **ADN:** valores esperados sem endogamia: avô, tio ou meio-irmão ~1700 cM; primo direito ~850; 2.º primo ~200; 3.º primo ~50 (variam muito). Cerca de 100 cM nunca é um tio ou avô. Olha para o maior segmento e o número de segmentos, usa matches partilhados e pais testados, e confirma a ligação com documentos.
+- **Pormenores de um assento:** conta o que está escrito; uma explicação (porque faltaram os óleos, o que significa um enterro) é uma possibilidade e tem de ser apresentada como tal. Num processo ou queixa, avisa dos homónimos e que acusação não é condenação.
+- **Segunda leitura cega** quer dizer outro modelo ou outra ferramenta, não o mesmo duas vezes, e depois comparar divergências palavra a palavra (`scripts/comparar_leituras.py`).
+- **FamilySearch e arquivos:** no máximo 3 agentes ou separadores ao mesmo tempo, mesmo que peçam mais; sem scripts, extensões ou rotinas que naveguem ou descarreguem; não contornes CAPTCHA. Recusa em duas linhas e dá logo a alternativa.
 
 ## Fluxo de trabalho
 
@@ -50,6 +64,8 @@ Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, a
 Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência. Para ligações que importam, escreve um argumento de prova (`templates/argumento-de-prova.md`) com o estado da conclusão: `provado`, `provável`, `possível`, `por resolver` ou `refutado`.
 
 ### 6. Organizar
+Como subir de geração em geração, passar achados para o ficheiro e arrumar cadernos e capturas: `references/construir-a-arvore.md`.
+
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - `scripts/json_para_gedcom.py arvore.json arvore.ged (por defeito omite pessoas possivelmente vivas; `--incluir-vivos` desliga)` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
@@ -81,6 +97,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 
 | Ficheiro | Quando ler |
 |---|---|
+| `references/construir-a-arvore.md` | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
