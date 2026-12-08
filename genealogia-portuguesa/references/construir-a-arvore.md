@@ -54,3 +54,12 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 
 ## 4. Uma prenda para a família
 Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa `--incluir-vivos` (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.
+
+## 5. Casos que se repetem
+- **Não se sabe a freguesia do casamento, mas há filhos:** diz que a data pede livros paroquiais (antes de 1911); encontra o batismo (ou a certidão) de um filho, que dá a freguesia dos pais; depois procura o casamento nessa freguesia (e na da noiva) nos anos antes do primeiro filho.
+- **Exposto** (criança deixada na roda ou à porta, sem pais declarados): lê o assento inteiro e as margens; livros de expostos da câmara ou da Misericórdia; casamento e óbito posteriores; reconhecimento ou perfilhação. Diz que muitas vezes não se passa daqui.
+- **Foi para o Brasil e não voltou:** passaportes no arquivo distrital ou regional (Madeira: ABM; confirma os anos da série); do lado brasileiro, listas de passageiros e de imigrantes (Arquivo Nacional, museus e arquivos estaduais), registo civil brasileiro e registos consulares; para a vida dele, recenseamento militar e jornais. Não prometas saber o fim nem inventes a vida.
+- **Porto Santo** é um concelho de uma só freguesia (Nossa Senhora da Piedade).
+
+## 6. Continuar noutra conversa e poupar créditos
+No fim de cada sessão guarda a árvore, uma nota (achados, zeros, próximos três alvos) e o registo de pesquisas na mesma pasta. Na sessão seguinte abre uma **conversa nova** e lê só essa pasta; é mais barato do que arrastar uma conversa longa. Se tens acesso à pasta, lê-a tu em vez de pedir à pessoa para colar.

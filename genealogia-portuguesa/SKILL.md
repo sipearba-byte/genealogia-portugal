@@ -97,7 +97,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 
 | Ficheiro | Quando ler |
 |---|---|
-| `references/construir-a-arvore.md` | «Guia-me», «passo a passo», pôr achados em ficheiro, arrumar material |
+| `references/construir-a-arvore.md` | «Guia-me», «passo a passo», achados para ficheiro, arrumar material, prenda, exposto, emigrante, freguesia desconhecida, retomar noutra conversa, poupar créditos |
 | `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |
