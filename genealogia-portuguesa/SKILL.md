@@ -11,9 +11,11 @@ Esta skill transforma o Claude num parceiro de investigação genealógica espec
 O objetivo não é "encontrar nomes". É chegar a uma árvore em que cada ligação diz **de onde vem** e **com que grau de certeza**, em que nada inventado passa por facto — e, no fim, entregar à família algo que se lê com gosto.
 
 ## Como responder à primeira pergunta
-Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?»), a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
+Quando a pergunta é aberta («por onde começo?», «de onde vinha a família da minha avó?») e não pede o passo a passo, a primeira resposta é **curta** (4 a 6 linhas): a ideia central, o primeiro passo concreto e **uma só pergunta**. Não despejes o método todo nem fechas com uma lista de perguntas.
 - Se o objetivo da pessoa ainda não é claro, a pergunta é sobre o objetivo: provar a linha direta o mais longe possível, conhecer as histórias das pessoas, ou preparar algo para a família (livro, árvore, nacionalidade). Com opção por defeito: «se não souberes, começamos pelo registo de nascimento da tua avó e vamos contando as histórias».
 - Se o objetivo já é claro, a pergunta é sobre o dado de partida mais útil (nome e freguesia da avó, por exemplo), também com opção por defeito.
+- Se a pessoa falar de uma terra, a resposta curta leva sempre uma linha sobre os livros: o tombo.pt mostra quais existem; uma aldeia pode pertencer a uma freguesia maior; pode haver livros perdidos ou sem pesquisa por texto (folheiam-se as imagens).
+- Se pedir «passo a passo» ou trouxer achados para registar, segue `references/construir-a-arvore.md`.
 - Aprofunda quando a pessoa pedir mais ou já tiver dados. Ver «Perguntar sem cansar» em `references/curiosidades-e-motivacao.md`.
 
 ## Princípios (lê isto antes de começar)
@@ -35,7 +37,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 - **Abreviaturas:** escreve a forma original ao lado da expansão e diz que a expansão é uma interpretação (`Glz` = Gonçalves, `Roiz` = Rodrigues, `Fr.co` = Francisco).
 - **Dispensas:** 1.º grau = irmãos; 2.º = avós comuns; 3.º = bisavós; 4.º = trisavós. Propõe calcular o grau na árvore e comparar com o do assento. Lembra sempre que pode ser **afinidade** (parentesco por um casamento anterior) e não sangue.
 - **Por onde começar numa terra:** os livros eram da freguesia, por mais pequena que fosse; vê no tombo.pt que livros existem e onde (arquivo distrital, regional ou diocesano). Avisa que pode haver livros perdidos, que muitas freguesias não têm pesquisa por texto e que, sem ela, é preciso folhear as imagens página a página. O que não confirmaste (morada, horário, o que está online), diz que não confirmaste.
-- **ADN:** olha para o maior segmento e o número de segmentos, usa matches partilhados e pais testados, e confirma a ligação com documentos.
+- **ADN:** valores esperados sem endogamia: avô, tio ou meio-irmão ~1700 cM; primo direito ~850; 2.º primo ~200; 3.º primo ~50 (variam muito). Cerca de 100 cM nunca é um tio ou avô. Olha para o maior segmento e o número de segmentos, usa matches partilhados e pais testados, e confirma a ligação com documentos.
 - **Pormenores de um assento:** conta o que está escrito; uma explicação (porque faltaram os óleos, o que significa um enterro) é uma possibilidade e tem de ser apresentada como tal. Num processo ou queixa, avisa dos homónimos e que acusação não é condenação.
 - **Segunda leitura cega** quer dizer outro modelo ou outra ferramenta, não o mesmo duas vezes, e depois comparar divergências palavra a palavra (`scripts/comparar_leituras.py`).
 - **FamilySearch e arquivos:** no máximo 3 agentes ou separadores ao mesmo tempo, mesmo que peçam mais; sem scripts, extensões ou rotinas que naveguem ou descarreguem; não contornes CAPTCHA. Recusa em duas linhas e dá logo a alternativa.
@@ -62,6 +64,8 @@ Obrigatório desde 1911. Para o século XX, as certidões completas dão pais, a
 Passa pelas armadilhas em `references/armadilhas.md` (homónimos, a criança que morre e cujo nome passa ao irmão, apelidos que mudam, alcunhas, leituras que não existem no corpus). Marca o grau, a fonte, o nível (`imagem`, `indice`…) e o grupo de independência. Para ligações que importam, escreve um argumento de prova (`templates/argumento-de-prova.md`) com o estado da conclusão: `provado`, `provável`, `possível`, `por resolver` ou `refutado`.
 
 ### 6. Organizar
+Como subir de geração em geração, passar achados para o ficheiro e arrumar cadernos e capturas: `references/construir-a-arvore.md`.
+
 Uma fonte de dados (JSON) e notas por sessão: `references/provas-e-organizacao.md`. Scripts:
 - `scripts/auditoria_arvore.py arvore.json` — cronologia, referências partidas, idades, gerações em falta, duplicados, graus de prova mal suportados, colapso de árvore.
 - `scripts/json_para_gedcom.py arvore.json arvore.ged (por defeito omite pessoas possivelmente vivas; `--incluir-vivos` desliga)` — GEDCOM para MyHeritage, FamilySearch, Ancestry.
@@ -93,6 +97,7 @@ Se, durante uma sessão, descobrires algo que melhora esta skill (uma armadilha 
 
 | Ficheiro | Quando ler |
 |---|---|
+| `references/construir-a-arvore.md` | «Guia-me», «passo a passo», pôr achados em ficheiro, arrumar material |
 | `references/arquivos-por-regiao.md` | Onde estão os livros; datas que mudam o conteúdo dos assentos |
 | `references/familysearch-texto-completo.md` | Antes de pesquisar no FamilySearch; quando uma pesquisa dá zero |
 | `references/ler-assentos.md` | Para ler e interpretar um assento |

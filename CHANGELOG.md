@@ -1,6 +1,10 @@
 # Alterações
 
 ## 0.3.1 — dezembro de 2026
+
+- Guia novo `references/construir-a-arvore.md`: ordem geral, ciclo geração a geração, quando parar, passar achados para o ficheiro, arrumar material.
+- A resposta curta já não se aplica quando se pede o passo a passo; ao falar de uma terra inclui sempre a linha sobre os livros.
+- Valores esperados de ADN partilhado por parentesco.
 - `familysearch-texto-completo.md`: a regra «um separador de cada vez» estava errada. Corrigida para «um separador por leitor»: três leitores em livros diferentes funcionaram ao mesmo tempo. Nova secção 8, «Vários agentes em paralelo» (um agente por livro, o agente propõe e quem coordena confirma, registar também os zeros, ritmo humano).
 - O mesmo ficheiro: o filtro de lugar pára no concelho; cartões de alvo a meio de um filme marcam outro livro (recalibrar a fórmula imagem → ano); páginas em branco a separar anos; qualidade do texto automático que muda dentro do mesmo filme.
 - Mesmo ficheiro, depois de uma segunda ronda de quatro agentes: livros sem texto automático (leitura à vista, cerca de uma hora por alvo), procurar primeiro o índice alfabético do livro, rolos mistos com cartões, painel de índice ligado à imagem errada, como navegar no visualizador, anos por extenso, assento de regularização.

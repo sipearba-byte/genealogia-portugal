@@ -1,0 +1,50 @@
+# Construir a árvore, do princípio ao fim
+
+Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achados para pôr em ficheiro ou quando já tem muito material desarrumado.
+
+## 0. A ordem geral
+1. Os vivos (nomes, datas, terras, papéis em casa).
+2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Os livros com menos de cerca de 100 anos estão na Conservatória do Registo Civil (pede-se certidão, presencialmente ou no Civil Online); os mais antigos nos arquivos distritais ou regionais.
+3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
+
+**Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
+
+Antes de pesquisar, fixa a **freguesia**: um concelho tem várias. Vê no tombo.pt os livros de cada uma e qual o arquivo (Viseu: Arquivo Distrital de Viseu, no DigitArq; Madeira: ABM).
+
+## 1. O ciclo de cada geração
+Para subir de uma pessoa para os pais dela, repete sempre os mesmos passos:
+
+1. **Parte do que está documentado**: nome, terra e data aproximada da pessoa.
+2. **Escolhe o documento que diz os pais.** Normalmente o casamento (dá pais, naturalidades e muitas vezes idades); se não casou ou não o encontras, o batismo, o óbito ou os batismos dos filhos.
+3. **Encontra o livro** (tombo.pt, depois o arquivo ou o FamilySearch) e **vê a imagem**.
+4. **Escreve logo no ficheiro**: os pais, o grau de cada ligação, a fonte com livro e imagem.
+5. **Calcula onde procurar a seguir**: ano do casamento menos a idade dá o batismo (aproximado); o casamento dos pais costuma estar antes do batismo do primeiro filho (começa pelos 1 a 2 anos antes desse filho e alarga); a naturalidade diz a freguesia.
+6. **Confirma com o batismo da pessoa** antes de subir mais: tem de bater com os pais do casamento. Se não bater, a ligação fica `duv`.
+
+Se um passo falhar, do mais barato para o mais caro: variantes do nome; datas mais largas (a idade pode falhar 5 anos ou mais); o óbito, o casamento e os batismos dos filhos, que dizem a naturalidade; folhear as imagens; freguesias vizinhas; irmãos e padrinhos.
+
+**Quando parar:** quando percorreste os anos prováveis na freguesia indicada e nas vizinhas, e os documentos alternativos não deram nada. Escreve o que procuraste (livro, anos, imagens), o resultado e o que falta ver; deixa a ligação como `hip` e segue por outro ramo.
+
+Quando o pedido é explícito («passo a passo»), dá os passos completos, geração a geração, com o documento e o que ele dá. A regra da resposta curta é para perguntas abertas sem pedido de guia.
+
+## 2. Passar os achados para o ficheiro
+| Situação | Como registar |
+|---|---|
+| Imagem do assento vista por ti ou pela pessoa | `nivel: imagem`, ligação `orig`; em `notas`, quem leu. Se não viste a imagem, diz que o grau assenta na leitura da pessoa. |
+| Certidão em casa | Pede para a fotografar e diz de que livro é cópia. Se é fotocópia do assento, conta como `imagem`. Se é uma certidão passada por extrato ou copiada à mão, é derivada: `nivel: transcricao`, ligação `indice`, até ver o assento. |
+| Índice que concorda com uma imagem já vista | Facto à parte, `nivel: indice`. Se o índice é do mesmo assento, usa o mesmo `grupo` (não é prova nova). Se é de outro assento (batismo, além do casamento), outro `grupo`. Não baixa nem sobe o `orig`. |
+| Só memória da família | Cria a pessoa se houver ao menos um nome e a relação, com ligação `hip` e um facto `nivel: oral` com quem contou e quando. |
+| Nome incompleto | Escreve o que se sabe («Manuel (apelido desconhecido)»). Não completes o apelido. |
+| Quem pede a árvore e os vivos | Entram, para a árvore ter ponto de partida (os scripts omitem vivos ao exportar). Se faltar o nome, «Eu». |
+| Geração em falta (sabe-se que é bisneta, não por que avô) | Não inventes o elo. Pergunta, ou cria a pessoa em falta com nome «(desconhecido)» e a ligação `hip`. |
+
+Cada ligação precisa de um facto que a diga: no `texto` desse facto escreve a relação tal como está («filho de…»). Depois corre `scripts/auditoria_arvore.py`.
+
+## 3. Arrumar material já acumulado
+Não passes tudo a limpo de uma vez. Por esta ordem:
+
+1. **Uma pasta com três coisas**: a árvore num só sítio, `imagens/` e as notas. A árvore pode ser o `arvore.json` (que tu preenches e verificas por ela), uma folha de cálculo (colunas: pessoa, pai, mãe, grau, fonte) ou um programa como o Gramps (gratuito). Não obrigues um amador a editar ficheiros ou correr scripts.
+2. **Nome das imagens**: `ano_tipo_pessoa_freguesia_img.jpg` (ex.: `1884_casamento_JoaoTeste_SaoExemplo_img57.jpg`). Captura sem livro nem número de imagem vai para `imagens/por-identificar/`.
+3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica `hip`.
+4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
+5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
