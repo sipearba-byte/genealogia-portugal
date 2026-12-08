@@ -24,7 +24,7 @@ import re
 CERTEZA = {
     "orig": ["Provada no original", "#2e7d32"],
     "prov": ["Provada", "#2e7d32"],
-    "indice": ["Só em índice", "#558b2f"],
+    "indice": ["Só em índice", "#1565c0"],
     "prob": ["Provável", "#f9a825"],
     "hip": ["Hipótese", "#8e24aa"],
     "duv": ["Em dúvida", "#e65100"],
@@ -304,7 +304,8 @@ const ARV = (() => {
     }
     nos.forEach(s => { (porId[s.id] = porId[s.id] || []).push(s); maxG = Math.max(maxG, s.g); const p = P[s.id]; s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]); });
     for(let i = nos.length - 1; i >= 0; i--){ const s = nos[i]; s.total = s.kids.reduce((a, k) => a + 1 + k.total, 0); }  // nos está em pré-ordem: filhos vêm depois
-    prof = Math.min(2, maxG);  // ao abrir: a pessoa, os pais e os avós; o resto abre-se a pedido
+    let ocultas = 0; while(ocultas < maxG && nos.every(s => s.g !== ocultas || P[s.id].privado)) ocultas++;  // gerações só com pessoas vivas ocultas
+    prof = Math.min(2 + ocultas, maxG);  // ao abrir: duas gerações com nomes à vista; o resto abre-se a pedido
     nos.forEach(s => s.aberto = s.g < prof);
   }
   const filhos = s => !s.aberto ? [] : (foco && s.emCam && s !== foco ? s.kids.filter(k => k.emCam) : s.kids);  // com um ramo em foco, só se vê esse caminho
