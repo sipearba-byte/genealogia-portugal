@@ -22,7 +22,7 @@ São as médias teóricas; o valor real varia muito, e quanto mais longe o paren
 Um total sozinho não diz qual é o parentesco, e com endogamia os totais saem inflacionados.
 
 ## Mudanças recentes nas empresas
-- **MyHeritage**: deixou de aceitar ficheiros de ADN de outras empresas (2025) e passou a fazer sequenciação de baixa cobertura do genoma completo; o ficheiro bruto passa a ser CRAM. Não faz Y-ADN nem ADNmt. Levar estes resultados para outras bases depende de elas aceitarem o novo formato (por confirmar).
+- **MyHeritage**: deixou de aceitar ficheiros de ADN de outras empresas (2025) e passou a fazer sequenciação de baixa cobertura do genoma completo; os kits novos dão o ficheiro bruto habitual (CSV/TXT) e, à parte, um CRAM. Não faz Y-ADN nem ADNmt. A FamilyTreeDNA não aceita estes testes por sequenciação nem o CRAM (antes de carregar um ficheiro, vê as datas aceites na ajuda deles).
 - **Ancestry e 23andMe** não aceitam ficheiros de fora. A 23andMe mudou de dono em 2025, depois de falência.
 - **FamilyTreeDNA**: Y-ADN (incluindo Big Y), ADNmt e projetos de grupo; aceita alguns ficheiros de outras empresas.
 - **GEDmatch**: comparação entre empresas; tem opções de partilha com autoridades — lê e decide.

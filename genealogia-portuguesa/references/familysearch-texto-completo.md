@@ -19,7 +19,7 @@ Exige conta gratuita no FamilySearch.
 - Usa **sempre o filtro de lugar** (país → região → concelho; nos Açores há mais um nível, a ilha). Sem filtro, os resultados afogam-se no Brasil.
 - Filtrar só pela região varre a região inteira; filtrar pelo concelho tira ruído.
 - Frases de **2 a 4 palavras entre aspas** funcionam melhor. Frases longas dão zero (a transcrição nunca é exatamente igual ao que esperas); palavras soltas dão dezenas de milhares.
-- **Duas frases entre aspas funcionam como OU**, não como E.
+- **Duas frases entre aspas funcionam como OU**, não como E. Para exigir os dois termos, põe `+` antes de cada um (`+"Manoel Gomes" +"Anna"`); `-` exclui; `?` e `*` são curingas (não dentro de aspas nem no início da palavra). Uma frase entre aspas pode aceitar uma palavra pelo meio: confirma o nome no assento.
 - **Os acentos contam**: «Quitéria» e «Quiteria» dão resultados diferentes. Pesquisa as duas formas.
 - Usa a **grafia antiga**: «Joze», «Manoel», «Anna», «Roza», «Ignacia», «Izabel», «Glz» (Gonçalves).
 - Junta o **sítio** (lugar dentro da freguesia) para filtrar.

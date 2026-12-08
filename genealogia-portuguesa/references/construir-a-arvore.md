@@ -4,7 +4,7 @@ Lê isto quando a pessoa pede «guia-me», «passo a passo», quando traz achado
 
 ## 0. A ordem geral
 1. Os vivos (nomes, datas, terras, papéis em casa).
-2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Os livros com menos de cerca de 100 anos estão na Conservatória do Registo Civil (pede-se certidão, presencialmente ou no Civil Online); os mais antigos nos arquivos distritais ou regionais.
+2. Registo civil, desde 1911: nascimentos, casamentos e óbitos. Passam para os arquivos distritais ou regionais os livros de óbitos com mais de 30 anos, de casamentos com mais de 50 e de nascimentos com mais de 100; o resto está na Conservatória do Registo Civil (certidão ao balcão ou em civilonline.mj.pt, paga). As transferências podem estar atrasadas: confirma onde está o livro.
 3. Livros paroquiais, antes de 1911. Quem nasceu em 1905 tem batismo na paróquia, não registo civil.
 
 **Atalho:** o óbito ou o casamento civil de alguém nascido antes de 1911, mas que casou ou morreu depois, pode dar os pais e a naturalidade. É muitas vezes mais barato do que procurar o batismo.
