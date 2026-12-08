@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.1 — dezembro de 2026
+- `familysearch-texto-completo.md`: a regra «um separador de cada vez» estava errada. Corrigida para «um separador por leitor»: três leitores em livros diferentes funcionaram ao mesmo tempo. Nova secção 8, «Vários agentes em paralelo» (um agente por livro, o agente propõe e quem coordena confirma, registar também os zeros, ritmo humano).
+- O mesmo ficheiro: o filtro de lugar pára no concelho; cartões de alvo a meio de um filme marcam outro livro (recalibrar a fórmula imagem → ano); páginas em branco a separar anos; qualidade do texto automático que muda dentro do mesmo filme.
+- Mesmo ficheiro, depois de uma segunda ronda de quatro agentes: livros sem texto automático (leitura à vista, cerca de uma hora por alvo), procurar primeiro o índice alfabético do livro, rolos mistos com cartões, painel de índice ligado à imagem errada, como navegar no visualizador, anos por extenso, assento de regularização.
+- `ler-assentos.md`: a janela de anos em que os casamentos nomeiam os avós (com princípio e fim), usar um casal já conhecido como pais de noivos, certidões de outra freguesia copiadas no assento.
+- `armadilhas.md` (44-46): apelido trocado pelo texto automático, duas leituras da mesma avó em assentos irmãos, duas mulheres homónimas na mesma geração.
+
 ## 0.3.0 — dezembro de 2026
 - Fontes: nova linha sobre emigração para a Guiana Inglesa, Trindade e Suriname (com o que está verificado e o que não) e a cota-padrão do Registo Geral de Presos.
 - Exemplo público: `exemplo/familia-inventada.html` (+ `.json`, gerador e capturas de ecrã), uma família totalmente inventada de 254 antepassados em 9 gerações, para mostrar o resultado final sem expor ninguém real. Passa na auditoria do próprio repositório.

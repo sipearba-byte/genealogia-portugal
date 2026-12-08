@@ -57,6 +57,9 @@ Para saber **que livros existem** em texto completo numa terra, não procures no
 - Estima imagens por ano (ex.: 173 imagens para 15 anos ≈ 11 por ano) e salta para perto da data.
 - Cada salto devolve o texto das páginas; dá para ler um livro pela transcrição, uma imagem de cada vez, sem olhar para o manuscrito.
 - Guarda "mapas" imagem → data de cada livro, para não repetir.
+- **Um filme pode ter vários livros.** Cartões de alvo a meio do filme («COMEÇO», título e anos do volume seguinte) marcam a mudança de livro. A fórmula imagem → ano só vale dentro de um volume: recalibra a seguir a cada cartão.
+- **Anos em falta dentro de um livro.** Uma sequência de páginas em branco entre dois anos (por exemplo, de um ano para o ano a seguir ao seguinte) significa que esse ano não está neste filme. Procura-o noutro livro ou noutro arquivo, não releias o mesmo.
+- **A qualidade do texto automático muda dentro do mesmo filme**: o mesmo livro pode ter um troço bem lido e outro (às vezes décadas seguidas) quase ilegível. Mede-o logo: lê o texto de uma imagem por década e anota onde é preciso ler à vista.
 
 ## 4. Índices alfabéticos transcritos
 
@@ -100,10 +103,31 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 - **Não automatizes o FamilySearch.** Os termos de uso (versão de 2023) proíbem descarga em massa, "scraping" e contornar controlos do site sem autorização escrita. Usa a pesquisa e a vista de transcrição normalmente, a ritmo humano, com a sessão da própria pessoa; não escrevas rotinas que percorram centenas de imagens nem chamadas diretas ao serviço interno. Para triagem em volume, usa os resultados que a pesquisa já devolve (paginados) e os índices alfabéticos. Pesquisa por pares (pai **e** mãe juntos): um só nome comum enche tudo de falsos positivos. Confirma os termos atuais antes de afirmar.
 - **Cada imagem tem o seu ark**; mudar o parâmetro `i` não muda o texto. Para ler um livro inteiro é preciso o ark de cada imagem; na vista de filme, confirma o número da imagem no endereço e espera por ela (repete por vezes a imagem anterior).
 - **Tabela de calibração** imagem → mês/ano por livro, guardada nas notas; relação fólio ≈ imagem + N nos livros com índice por fólio. Um livro de casamentos com índice alfabético por marido: ler primeiro o índice.
-- **Usa um separador de cada vez**; dois em simultâneo bloqueiam o visualizador. Guarda o ponto de leitura e confirma-o ao retomar.
+- **Um separador por leitor.** Dois leitores (ou dois agentes) a mexer no mesmo separador baralham-se e o visualizador repete ou salta imagens. Cada leitor no seu separador, cada um num livro diferente, funcionou com três em simultâneo no caso real. Se o visualizador começar a repetir a imagem anterior ou a ficar sem texto, fecha o separador menos rentável e continua com menos. Guarda o ponto de leitura de cada separador e confirma-o ao retomar.
 - **A pesquisa por ano (filtro de anos) devolve zero**; filtra por lugar e lê as datas no resultado.
+- **O filtro de lugar pára no concelho**: não há filtro por freguesia, e uma frase sem filtro de lugar devolve milhões de resultados (Brasil incluído). Para ficar só numa freguesia, junta à frase a invocação da igreja ou o nome do pároco, ou vai diretamente ao livro.
 - **Procura nomes raros de mulher entre aspas**; nomes de homem e ofícios dão ruído.
 - **Onde há acentos, pesquisa as duas formas** e testa variantes deformadas do OCR («Pereira» lido «Pereyra» ou «Ferreira»).
 - **Mais de uma plataforma**: quando o OCR de uma falha, o índice de outra pode dar o livro e a folha.
 - **Livros mal catalogados**: um livro de «crismas» ou «índices» pode ser um livro de batismos completo; ver as primeiras imagens de um livro (às vezes há traslados de assentos mais antigos, copiados em visitação) antes de concluir que a série começa no ano do título.
 - **A invocação da igreja e o nome do pároco** são as chaves de controlo mais seguras.
+
+## 8. Vários agentes em paralelo (acrescentado na 0.3.1)
+
+Num caso real, três agentes leram ao mesmo tempo três livros diferentes e encontraram os pais de vários casais numa hora. O que resultou:
+
+- **Um agente, um livro, um separador, uma lista curta de alvos** (5 a 10 casais, com ano aproximado e as imagens onde procurar). Nunca dois agentes no mesmo livro.
+- **Dá a cada agente o mapa imagem → ano** já conhecido e diz-lhe onde estão os troços de texto mau, para que leia à vista só aí.
+- **O agente propõe, quem coordena confirma.** O agente devolve a transcrição do trecho, a imagem e o grau («só texto automático» ou «à vista»). Só entra na árvore depois de alguém conferir esse texto; o que vem só do texto automático entra como `duv` ou `indice`, nunca como `orig`.
+- **O agente regista também o que não encontrou** e em que imagens procurou; é isso que mostra que o casal casou noutra freguesia ou antes da série.
+- **Ritmo humano.** Paralelo não quer dizer automático: cada agente navega na interface normal, imagem a imagem, sem rotinas nem chamadas diretas ao serviço (princípio 9). Mantém o número de separadores baixo (o caso real usou três).
+- **Começa por um agente que descubra onde estão os livros** (catálogo, filme e número de imagens) das freguesias vizinhas antes de lançar os leitores: poupa leituras em livros errados.
+- Usa o modelo médio nos leitores e reserva o mais forte para quem decide as identidades (ver `poupar-tempo-e-quando-bates-num-muro.md`).
+- **Muitos livros não têm texto automático nem índice** («Não há indexação disponível para esta imagem»). Aí `get_page_text` só devolve números de miniaturas, e a leitura é à vista, com captura e zoom. Conta com cerca de uma hora por alvo e escolhe poucos alvos por agente. Confirma logo na primeira imagem se há texto; se não houver, avisa quem coordena antes de gastar tempo.
+- **Procura primeiro o índice alfabético do próprio livro** (costuma estar nas primeiras imagens, depois da capa e de um cartão «ÍNDICE»): dá a folha de cada noivo e poupa percorrer o livro. Num livro foliado, calibra folha ≈ imagem − N. Os índices só chegam até ao ano em que foram feitos; o que casou depois não lá está.
+- **Um rolo pode ser misto**: cada volume traz batismos, casamentos e óbitos, com cartões («COMEÇO», «CONTINUA NO ROLO SEGUINTE», «FIM») e títulos («Título dos defuntos»). Localiza a secção de casamentos de cada volume antes de saltar para um ano.
+- **O painel «Índice de imagens» pode estar ligado à imagem errada** (apareceram nomes de 1780 num livro que acaba em 1752). Não o uses como confirmação de data.
+- **Navegação no visualizador**: abrir o endereço com `?i=N` mostra a grelha de miniaturas; um duplo clique numa miniatura pode abrir a imagem errada. O que funcionou: triplo clique na caixa «Imagem N», escrever o número, Enter. O zoom mantém-se ao mudar de imagem (volta ao ecrã inteiro antes de ler), e o filtro de contraste melhora umas páginas e estraga outras. Depois de abrir uma imagem, espera cerca de 10 s antes da primeira captura.
+- **Anos por extenso confundem-se** («quarenta» e «cinquenta»): confirma pelo assento vizinho ou pela folha.
+- **Um segundo assento do mesmo casal pode ser regularização**: no caso real, o mesmo casal aparece em 1649 e em 1661 (registo posterior de um casamento feito numa ermida com licença). Conta como um só casamento e não uses o segundo como confirmação independente.
+- **Pais da noiva e nome da noiva podem não coincidir com o que se esperava** (lida «Luiza» onde se esperava «Maria»): regista a leitura da imagem e deixa a divergência escrita.
