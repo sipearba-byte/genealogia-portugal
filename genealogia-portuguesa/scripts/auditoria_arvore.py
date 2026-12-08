@@ -135,7 +135,10 @@ def auditar(pessoas):
                 a, b = pessoas[ids[i]], pessoas[ids[j]]
                 na, _ = ano(a.get("nascimento"))
                 nb, _ = ano(b.get("nascimento"))
-                mesmos_pais = (a.get("pai"), a.get("mae")) == (b.get("pai"), b.get("mae"))
+                # Dois homónimos sem pais registados não são "os mesmos pais": numa árvore real
+                # isso dava dezenas de falsos duplicados. Exige-se pelo menos um pai conhecido.
+                mesmos_pais = ((a.get("pai"), a.get("mae")) == (b.get("pai"), b.get("mae"))
+                               and (a.get("pai") or a.get("mae")))
                 datas_perto = na and nb and abs(na - nb) <= 2
                 if mesmos_pais and (datas_perto or not (na and nb)):
                     aviso("AVISO", f"{ids[i]} / {ids[j]}",
@@ -185,9 +188,28 @@ def main():
           (", ".join(f"{k}={v}" for k, v in sorted(certezas.items())) or "nenhuma registada"))
     erros = [a for a in avisos if a[0] == "ERRO"]
     print(f"Erros: {len(erros)}   Avisos: {len(avisos) - len(erros)}\n")
-    for nivel, pid, msg in sorted(avisos, key=lambda a: (a[0] != "ERRO", str(a[1]))):
+    # Numa árvore real o mesmo aviso repete-se centenas de vezes e esconde os poucos que importam.
+    # Por isso agrupa-se por tipo e mostram-se exemplos; --todos imprime a lista inteira.
+    todos = "--todos" in sys.argv
+    ordenados = sorted(avisos, key=lambda a: (a[0] != "ERRO", str(a[1])))
+    def linha(nivel, pid, msg):
         nome = pessoas.get(pid, {}).get("nome", "")
-        print(f"[{nivel}] {pid} {('(' + nome + ')') if nome else ''}: {msg}")
+        return f"[{nivel}] {pid} {('(' + nome + ')') if nome else ''}: {msg}"
+    if todos:
+        for nivel, pid, msg in ordenados:
+            print(linha(nivel, pid, msg))
+    else:
+        tipos = defaultdict(list)
+        for nivel, pid, msg in ordenados:
+            chave = (nivel, re.sub(r"'[^']*'", "'…'", msg))
+            tipos[chave].append((nivel, pid, msg))
+        for (nivel, chave), itens in sorted(tipos.items(), key=lambda x: -len(x[1])):
+            print(f"[{nivel}] {len(itens)}x  {chave}")
+            for a in itens[:3]:
+                print("    " + linha(*a))
+            if len(itens) > 3:
+                print(f"    … mais {len(itens) - 3}. Para ver todos: --todos")
+            print()
 
     raiz, repetidos = colapso(pessoas)
     if repetidos:

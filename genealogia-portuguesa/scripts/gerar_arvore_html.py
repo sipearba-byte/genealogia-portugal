@@ -24,7 +24,7 @@ import re
 CERTEZA = {
     "orig": ["Provada no original", "#2e7d32"],
     "prov": ["Provada", "#2e7d32"],
-    "indice": ["Só em índice", "#558b2f"],
+    "indice": ["Só em índice", "#1565c0"],
     "prob": ["Provável", "#f9a825"],
     "hip": ["Hipótese", "#8e24aa"],
     "duv": ["Em dúvida", "#e65100"],
@@ -38,7 +38,7 @@ def _ano(p):
 
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um filho nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
@@ -46,11 +46,16 @@ def possivelmente_vivo(p, pessoas=None):
     if a is not None:
         return hoje - a < 100
     if pessoas:
-        for q in pessoas.values():
-            if p.get("id") in (q.get("pai"), q.get("mae")):
-                aq = _ano(q)
-                if aq is not None and hoje - aq >= 100:
-                    return False
+        fila, vistos = [p.get("id")], set()
+        while fila:  # filhos, netos, ...
+            pid = fila.pop()
+            for q in pessoas.values():
+                if pid in (q.get("pai"), q.get("mae")) and q.get("id") not in vistos:
+                    vistos.add(q.get("id"))
+                    fila.append(q.get("id"))
+                    aq = _ano(q)
+                    if aq is not None and hoje - aq >= 100:
+                        return False
     return True
 
 
@@ -304,7 +309,8 @@ const ARV = (() => {
     }
     nos.forEach(s => { (porId[s.id] = porId[s.id] || []).push(s); maxG = Math.max(maxG, s.g); const p = P[s.id]; s.fim = !(p.pai && P[p.pai]) && !(p.mae && P[p.mae]); });
     for(let i = nos.length - 1; i >= 0; i--){ const s = nos[i]; s.total = s.kids.reduce((a, k) => a + 1 + k.total, 0); }  // nos está em pré-ordem: filhos vêm depois
-    prof = Math.min(2, maxG);  // ao abrir: a pessoa, os pais e os avós; o resto abre-se a pedido
+    let ocultas = 0; while(ocultas < maxG && nos.every(s => s.g !== ocultas || P[s.id].privado)) ocultas++;  // gerações só com pessoas vivas ocultas
+    prof = Math.min(2 + ocultas, maxG);  // ao abrir: duas gerações com nomes à vista; o resto abre-se a pedido
     nos.forEach(s => s.aberto = s.g < prof);
   }
   const filhos = s => !s.aberto ? [] : (foco && s.emCam && s !== foco ? s.kids.filter(k => k.emCam) : s.kids);  // com um ramo em foco, só se vê esse caminho

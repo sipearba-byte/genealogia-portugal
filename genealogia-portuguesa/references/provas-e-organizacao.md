@@ -47,6 +47,10 @@ Regista o grau **por ligação** (pessoa → pai, pessoa → mãe), não só por
 
 O código antigo `prov` (v0.1) é aceite e lido como `orig`; a auditoria pede que o substituas.
 
+Duas regras que evitam graus inflacionados:
+- **Só índice ou transcrição, mesmo repetido em vários sítios, é `indice`, nunca `prob`.**
+- **Datas que se contradizem** (por exemplo, a mãe morre antes de o filho nascer) **dão `duv`**; `refut` só depois de a contradição ser verificada na imagem.
+
 Regra prática: só `orig` e `prob` podem aparecer como "facto" na história da família, e o `prob` sempre com a palavra "provavelmente".
 
 ## 4. Grupos de independência

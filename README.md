@@ -78,3 +78,15 @@ Ver [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: uma lição só entra quando 
 ## Licença
 
 MIT.
+
+## Que plano e que modelo usar
+
+*Os modelos mudam depressa. Esta recomendação é por escalão e vale para a data indicada.*
+
+- Para o Claude pesquisar no browser (Claude in Chrome) é preciso um plano pago; o Pro chega. Confirma em claude.com/pricing.
+- **Modelo médio (Sonnet) mais recente** para o dia a dia: pesquisar, montar e organizar a árvore.
+- **Modelo mais forte (Opus)** só para o difícil: letra antiga, contradições, homónimos, uma ligação importante.
+- **Modelo pequeno (Haiku)** não é aconselhado para montar a árvore.
+- Para os créditos renderem: uma freguesia ou uma pergunta por conversa, a árvore e as notas em ficheiro, conversa nova a seguir, e imagens só das páginas certas.
+
+Testado em 8 de dezembro de 2026 com Sonnet 5.5, Opus 5.5 e Haiku 5.5. Quando sair um modelo novo, corre os casos da pasta `evals/` antes de mudar a recomendação.

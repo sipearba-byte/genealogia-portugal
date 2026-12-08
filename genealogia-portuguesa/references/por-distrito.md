@@ -4,7 +4,7 @@
 
 ## Regras gerais (válidas para todo o continente)
 1. **DigitArq** (digitarq.arquivos.pt, nova versão desde 7 abril 2025): uma só pesquisa para a Torre do Tombo, os arquivos distritais da DGLAB, o AHU e o CPF. Os endereços antigos de vários distritos (`digitarq.<sigla>.arquivos.pt`) redirecionam para lá (confirmado para Setúbal, Faro, Évora, Beja, Portalegre, Porto, Viana do Castelo e Vila Real). Muitos links antigos para livros deixaram de funcionar; guarda a cota e o nome do fundo, não só o endereço.
-2. **Onde estão os livros**: os arquivos distritais (criados sobretudo em 1965) na maior parte não receberam livros anteriores a 1860, que ficaram na **Torre do Tombo** (a seguir a um decreto de 1915 e à criação em 1916 do Arquivo dos Registos Paroquiais). Em Guarda e Castelo Branco convém pesquisar nos dois sítios. Alguns arquivos ficam fora da rede: **Braga** (Universidade do Minho, catálogo próprio), **Coimbra** (Arquivo da Universidade de Coimbra), **Lamego** (arquivo diocesano local).
+2. **Onde estão os livros**: os arquivos distritais (criados sobretudo em 1965) guardam em geral os livros paroquiais do distrito, incluindo muito antigos; a **Torre do Tombo** tem sobretudo Lisboa e parte de alguns distritos (por exemplo, na Guarda e em Castelo Branco convém pesquisar nos dois sítios). Alguns arquivos ficam fora da rede: **Braga** (Universidade do Minho, catálogo próprio), **Coimbra** (Arquivo da Universidade de Coimbra), **Lamego** (arquivo diocesano local).
 3. **FamilySearch** tem uma coleção por distrito (cada uma com centenas de milhares de imagens). Serve para descobrir a paróquia e o ano; as datas e os arquivos de origem indicados nas páginas contradizem-se, e algumas coleções incluem paróquias de distritos vizinhos: se uma freguesia não aparecer, procura na coleção do vizinho. A fonte principal continua a ser o arquivo.
 4. **Passaportes do Governo Civil** são o melhor caminho para emigrantes (séries com falhas de anos): Aveiro 1882–1966; Viseu desde 1854; Guarda desde 1871; Castelo Branco desde 1881; Leiria desde 1861; Coimbra 1835–1938 (coleção FS, originais no AUC); Braga 1800–1946 (FS); ABM (Funchal) 1860–1975. Confirma as datas no tombo.pt.
 5. **Registo civil desde 1911** em conservatórias; certidões pedem-se pelos canais oficiais (gov.pt; Instituto dos Registos e do Notariado).
@@ -14,9 +14,9 @@
 | Distrito | Onde começar | Notas |
 |---|---|---|
 | **Porto** | DigitArq (catálogo antigo redireciona); FamilySearch ~1,2 M imagens | Arquivo Histórico Municipal e Biblioteca Pública Municipal do Porto (endereços de fonte secundária); passaportes da Companhia do Alto Douro 1805–1832, 91% para o Brasil |
-| **Braga** | Arquivo da Universidade do Minho (catálogo Archeevo próprio; abriu vazio); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé; endereço do arquivo contraditório entre fontes |
+| **Braga** | Arquivo da Universidade do Minho (catálogo próprio em pesquisa.adb.uminho.pt); FamilySearch ~857 mil imagens 1530–1912 | Habilitações «de genere et moribus» (sacerdotes) 1596–1911, 970 mil imagens no FS, com genealogia até aos avós; passaportes 1800–1946; fundo do Cabido da Sé |
 | **Viana do Castelo** | DigitArq; FS ~786 mil imagens, 1537–1912 | Coleção «miscellaneous» 1636–1962 no FS (passaportes, testamentos, tutelas, inventários) |
-| **Vila Real** | DigitArq; FS ~396 mil imagens | Registos diocesanos 1575–1992 no FS (processos de casamento e dispensas que citam os pais) |
+| **Vila Real** | DigitArq; FS ~396 mil imagens | Registos diocesanos 1575–1992 no FS (processos de casamento e dispensas que citam os pais); alguns livros do sistema antigo ainda não foram repostos no DigitArq |
 | **Bragança** | FS ~960 mil imagens; arquivo publicou imagens de paroquiais 2018–2022 | Livros da diocese Bragança-Miranda (142 mil imagens); o resto não confirmado |
 Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 
@@ -43,7 +43,7 @@ Guimarães: Arquivo Municipal Alfredo Pimenta (Archeevo; notariais).
 | **Évora** | DigitArq; FS 1533–1912, ~700 mil imagens | Paróquias acrescentadas aos poucos online: cobertura desigual |
 | **Beja** | DigitArq; FS 1550–1913 | |
 | **Portalegre** | DigitArq; FS ~179 mil imagens (muitos registos indexados) | |
-| **Faro** | DigitArq; FS 1544–1911 | O distrito mais documentado: cerca de 93% dos livros paroquiais online (palestra sem data); arquivo municipal de Faro inativo após ciberataque de 2022; só 7 de 16 municípios têm portal próprio; Genealogia do Algarve (voluntários) |
+| **Faro** | DigitArq; FS 1544–1911 | Cerca de 95% dos livros paroquiais online (tombo.pt, junho de 2026); arquivo municipal de Faro inativo após ciberataque de 2022; só 7 de 16 municípios têm portal próprio; Genealogia do Algarve (voluntários) |
 
 ## Madeira
 Arquivo e Biblioteca da Madeira (**ABM**, plataforma Archeevo): casamentos desde 1538/1539 até 1911 (a data de início varia entre fontes) em base de dados, sem os nomes dos pais dos noivos; antes de 1860 normalmente só descrição ao nível do livro e navegas nas imagens; pedidos de cópias limitados a 30 registos; passaportes do Funchal (1860–1975), lista de passageiros para o Havai (1883–1884). O site não permite leitura automática: consulta-o tu, no browser. FamilySearch tem coleções de índice com imagens e, para várias freguesias, texto completo pesquisável.

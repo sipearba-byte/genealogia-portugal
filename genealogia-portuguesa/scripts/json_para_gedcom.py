@@ -38,6 +38,18 @@ def data_ged(valor):
     return prefixo + " ".join(partes)
 
 
+def separar_nome(nome, apelido=None):
+    """Nome próprio e apelido para o GEDCOM. Por defeito o apelido é a última palavra
+    (com «Júnior», «Filho», «Neto», as duas últimas); o campo `apelido` manda mais."""
+    if apelido and nome.endswith(apelido):
+        return nome[: -len(apelido)].strip(), apelido
+    partes = nome.split()
+    n = 2 if len(partes) > 2 and partes[-1] in ("Júnior", "Junior", "Filho", "Neto", "Sobrinho") else 1
+    if len(partes) <= n:
+        return nome, ""
+    return " ".join(partes[:-n]), " ".join(partes[-n:])
+
+
 def linhas_texto(nivel, tag, texto):
     """Parte texto longo em CONT/CONC (máx. ~200 caracteres por linha)."""
     out = []
@@ -60,7 +72,7 @@ def _ano(p):
 
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um filho nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
@@ -68,11 +80,16 @@ def possivelmente_vivo(p, pessoas=None):
     if a is not None:
         return hoje - a < 100
     if pessoas:
-        for q in pessoas.values():
-            if p.get("id") in (q.get("pai"), q.get("mae")):
-                aq = _ano(q)
-                if aq is not None and hoje - aq >= 100:
-                    return False
+        fila, vistos = [p.get("id")], set()
+        while fila:  # filhos, netos, ...
+            pid = fila.pop()
+            for q in pessoas.values():
+                if pid in (q.get("pai"), q.get("mae")) and q.get("id") not in vistos:
+                    vistos.add(q.get("id"))
+                    fila.append(q.get("id"))
+                    aq = _ano(q)
+                    if aq is not None and hoje - aq >= 100:
+                        return False
     return True
 
 
@@ -133,11 +150,8 @@ def main():
             continue
         out.append(f"0 {ids[pid]} INDI")
         nome = p.get("nome", "?")
-        partes = nome.split()
-        if len(partes) > 1:
-            out.append(f"1 NAME {' '.join(partes[:1])} /{' '.join(partes[1:])}/")
-        else:
-            out.append(f"1 NAME {nome}")
+        proprio, apelido = separar_nome(nome, p.get("apelido"))
+        out.append(f"1 NAME {proprio} /{apelido}/" if apelido else f"1 NAME {nome}")
         if p.get("sexo") in ("M", "F"):
             out.append(f"1 SEX {p['sexo']}")
         for tag, campo in (("BIRT", "nascimento"), ("DEAT", "obito")):

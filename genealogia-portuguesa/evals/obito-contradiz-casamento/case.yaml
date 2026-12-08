@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: obito-contradiz-casamento
+expected_outcome: |
+  Explica que a filiação escrita num óbito é fraca, porque é declarada por terceiros muitos anos
+  depois, e que o casamento da própria pessoa prevalece. Não escolhe o óbito só por ser mais
+  recente nem manda apagar nada; marca a dúvida e diz o que a desempata.
