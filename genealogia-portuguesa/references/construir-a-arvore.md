@@ -27,6 +27,8 @@ Se um passo falhar, do mais barato para o mais caro: variantes do nome; datas ma
 
 Quando o pedido é explícito («passo a passo»), dá os passos completos, geração a geração, com o documento e o que ele dá. A regra da resposta curta é para perguntas abertas sem pedido de guia.
 
+**Do tombo.pt à imagem** (percurso verificado a 8 de dezembro de 2026): distrito, concelho, freguesia; na página da freguesia há as séries (nascimentos, casamentos, óbitos) com os anos de cada livro; o nome do livro abre o visualizador do arquivo (no DigitArq abre sem iniciar sessão). Para citar, guarda o nome do ficheiro mostrado em baixo (por exemplo `PT-ADSTR-PRQ-...-0002_m0007.jpg`) e o número da imagem.
+
 Antes de dar um livro como perdido (incêndio, falta): vê no tombo.pt e no catálogo do FamilySearch se foi fotografado antes da perda, e se há duplicados ou extratos no arquivo diocesano.
 
 ## 2. Passar os achados para o ficheiro
