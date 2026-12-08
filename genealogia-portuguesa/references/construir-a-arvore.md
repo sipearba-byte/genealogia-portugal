@@ -27,6 +27,8 @@ Se um passo falhar, do mais barato para o mais caro: variantes do nome; datas ma
 
 Quando o pedido é explícito («passo a passo»), dá os passos completos, geração a geração, com o documento e o que ele dá. A regra da resposta curta é para perguntas abertas sem pedido de guia.
 
+Antes de dar um livro como perdido (incêndio, falta): vê no tombo.pt e no catálogo do FamilySearch se foi fotografado antes da perda, e se há duplicados ou extratos no arquivo diocesano.
+
 ## 2. Passar os achados para o ficheiro
 | Situação | Como registar |
 |---|---|
@@ -34,6 +36,7 @@ Quando o pedido é explícito («passo a passo»), dá os passos completos, gera
 | Certidão em casa | Pede para a fotografar e diz de que livro é cópia. Se é fotocópia do assento, conta como `imagem`. Se é uma certidão passada por extrato ou copiada à mão, é derivada: `nivel: transcricao`, ligação `indice`, até ver o assento. |
 | Índice que concorda com uma imagem já vista | Facto à parte, `nivel: indice`. Se o índice é do mesmo assento, usa o mesmo `grupo` (não é prova nova). Se é de outro assento (batismo, além do casamento), outro `grupo`. Não baixa nem sobe o `orig`. |
 | Só memória da família | Cria a pessoa se houver ao menos um nome e a relação, com ligação `hip` e um facto `nivel: oral` com quem contou e quando. |
+| Data de um batismo | Em `nascimento` com `"tipo": "batismo"`. Não ponhas datas estimadas para quem o documento não data. Ser nomeado como avô não prova que estava vivo. |
 | Nome incompleto | Escreve o que se sabe («Manuel (apelido desconhecido)»). Não completes o apelido. |
 | Quem pede a árvore e os vivos | Entram, para a árvore ter ponto de partida (os scripts omitem vivos ao exportar). Se faltar o nome, «Eu». |
 | Geração em falta (sabe-se que é bisneta, não por que avô) | Não inventes o elo. Pergunta, ou cria a pessoa em falta com nome «(desconhecido)» e a ligação `hip`. |
@@ -48,3 +51,6 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 3. **Começa pela linha direta**, de ti para cima, uma geração de cada vez. Para cada ligação pergunta: «que documento diz isto e onde está?». Sem resposta, fica `hip`.
 4. **Os cadernos não se deitam fora**: numera-os e cita a página em `notas`.
 5. **Colaterais depois.** Termina a sessão com três próximos alvos escritos.
+
+## 4. Uma prenda para a família
+Árvore e uma página de história, só com o que está confirmado (o resto assinalado como «pensamos que»). Os scripts escondem os vivos por defeito; para uma prenda privada, com o acordo dos próprios, usa `--incluir-vivos` (senão a avó não aparece) e não a publiques na internet. Com quem não é genealogista, fala em «visto no original», «só num índice», «ainda por confirmar», não em códigos nem nomes de scripts.
