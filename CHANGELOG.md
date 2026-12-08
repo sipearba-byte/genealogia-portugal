@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.2 — dezembro de 2026
+Vindas de uma pesquisa real na Madeira.
+- ABM: as descrições por assento dão muitas vezes os pais; pesquisa avançada por código de referência e título; nomes deformados; itens que mostram folhas vizinhas.
+- `construir-a-arvore.md`: Madeira no século XX e cuidados com figuras públicas e terceiros.
+- Armadilha 50 (o nome que muda) e regra para anotações sensíveis de catálogo.
+- `scripts/auditoria_arvore.py`: a opção `--todos` não funcionava.
+
 ## 0.3.1 — dezembro de 2026
 
 - Guia novo `references/construir-a-arvore.md`: ordem geral, ciclo geração a geração, quando parar, passar achados para o ficheiro, arrumar material.

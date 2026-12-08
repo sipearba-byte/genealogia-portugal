@@ -12,6 +12,7 @@
 
 ## Temas sensíveis
 - Os registos revelam expostos, filhos ilegítimos, escravatura (donos e escravizados), pobreza extrema, mortes violentas e de crianças. São história, mas podem doer a quem está vivo. Pergunta antes de divulgar e conta com cuidado.
+- Os catálogos e os averbamentos trazem por vezes anotações duras (causa de morte, assistência por pobreza, pai não declarado). Em árvores de outras famílias, ou numa prenda, **não as copies** para o ficheiro nem para a história: filtra antes de gerar, incluindo `notas`, `factos` e `curiosidades`, porque aparecem nas fichas.
 - Não tires conclusões sobre etnia ou origem a partir de apelidos ou alcunhas.
 - Quando os documentos mostram antepassados que tiveram pessoas escravizadas, regista-o com rigor e sem eufemismo; é parte da história.
 
