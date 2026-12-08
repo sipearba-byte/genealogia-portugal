@@ -1,5 +1,20 @@
 # Alterações
 
+## 0.3.1 — dezembro de 2026
+- `familysearch-texto-completo.md`: a regra «um separador de cada vez» estava errada. Corrigida para «um separador por leitor»: três leitores em livros diferentes funcionaram ao mesmo tempo. Nova secção 8, «Vários agentes em paralelo» (um agente por livro, o agente propõe e quem coordena confirma, registar também os zeros, ritmo humano).
+- O mesmo ficheiro: o filtro de lugar pára no concelho; cartões de alvo a meio de um filme marcam outro livro (recalibrar a fórmula imagem → ano); páginas em branco a separar anos; qualidade do texto automático que muda dentro do mesmo filme.
+- Mesmo ficheiro, depois de uma segunda ronda de quatro agentes: livros sem texto automático (leitura à vista, cerca de uma hora por alvo), procurar primeiro o índice alfabético do livro, rolos mistos com cartões, painel de índice ligado à imagem errada, como navegar no visualizador, anos por extenso, assento de regularização.
+- `ler-assentos.md`: a janela de anos em que os casamentos nomeiam os avós (com princípio e fim), usar um casal já conhecido como pais de noivos, certidões de outra freguesia copiadas no assento.
+- Depois de testes com vários modelos: limite de 3 agentes em paralelo; só índice nunca é `prob`; datas contraditórias dão `duv`; armadilha 44 passa a `hip`.
+- `armadilhas.md` (44-46): apelido trocado pelo texto automático, duas leituras da mesma avó em assentos irmãos, duas mulheres homónimas na mesma geração.
+- Depois de 1283 execuções de backtest em seis modelos (78% de critérios cumpridos com a skill contra 47% sem ela): bloco novo no `SKILL.md`, «Regras que não podem faltar na resposta», com graus, abreviaturas, dispensas, ADN e limites de uso das plataformas. Foi a alteração que mais rendeu em todos os modelos testados.
+- `familysearch-texto-completo.md`: décima causa de um zero (o livro está no filme mas não em texto completo — folhear o filme antes de mandar a pessoa ao arquivo); como citar uma imagem de forma que se consiga seguir (número do visualizador e `ark`, nunca «item 2, imagem 131»); assentos que saltam de imagem começam pelas notas marginais na transcrição automática.
+- `armadilhas.md` (28, reescrita): a filiação escrita num óbito é das informações mais fracas do assento; quando contradiz o casamento do próprio, ganha o casamento e guardam-se as duas leituras.
+- `armadilhas.md` (47-49), vindas de um segundo teste cego num casamento de 1743: a transcrição automática pode fundir o nome do pároco com o do noivo e criar um antepassado que nunca existiu; um `ark` que te deram pode abrir noutra imagem; não expandas uma abreviatura só porque o filho usa esse nome.
+- `arquivos-por-regiao.md` e `curiosidades-e-motivacao.md`: factos verificados (Decreto de 19 de agosto de 1859, regulamentado pelo Decreto de 2 de abril de 1862; Código de 1917 cân. 1076 e Código de 1983 cân. 1091).
+- `scripts/auditoria_arvore.py`: dois defeitos encontrados ao correr numa árvore real de 742 pessoas — os avisos repetidos passam a vir agrupados por tipo (`--todos` mostra tudo) e duas pessoas sem pais registados deixam de contar como duplicados.
+- `evals/`: dois casos novos, `obito-contradiz-casamento` e `citacao-que-se-segue`.
+
 ## 0.3.0 — dezembro de 2026
 - Fontes: nova linha sobre emigração para a Guiana Inglesa, Trindade e Suriname (com o que está verificado e o que não) e a cota-padrão do Registo Geral de Presos.
 - Exemplo público: `exemplo/familia-inventada.html` (+ `.json`, gerador e capturas de ecrã), uma família totalmente inventada de 254 antepassados em 9 gerações, para mostrar o resultado final sem expor ninguém real. Passa na auditoria do próprio repositório.

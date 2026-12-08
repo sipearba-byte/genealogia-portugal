@@ -1,0 +1,5 @@
+﻿schema_version: "1.1"
+name: citacao-que-se-segue
+expected_outcome: |
+  Avisa que a citação não se consegue seguir, porque a numeração por item não é a do filme, e diz
+  como citar: número de imagem como o visualizador o mostra, ou o ark. Não finge que confirmou.
