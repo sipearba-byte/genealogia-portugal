@@ -78,3 +78,13 @@ Ver [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: uma lição só entra quando 
 ## Licença
 
 MIT.
+
+## Que plano e que modelo usar
+
+*Verificado em 8 de dezembro de 2026; confirma em claude.com/pricing.*
+
+- Para o Claude pesquisar no browser (Claude in Chrome) é preciso um plano pago; o Pro chega. O gratuito não inclui.
+- **Sonnet** para o dia a dia: pesquisar, montar e organizar a árvore.
+- **Opus** só para o que é difícil: letra antiga, contradições, homónimos, uma ligação importante.
+- **Haiku** não é aconselhado para montar a árvore (nos nossos testes orientou bastante pior).
+- Para os créditos renderem: uma freguesia ou uma pergunta por conversa, guardar a árvore e as notas em ficheiro e começar conversa nova, e pedir leitura de imagens só das páginas certas.
