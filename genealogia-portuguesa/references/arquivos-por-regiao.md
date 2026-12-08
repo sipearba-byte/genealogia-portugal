@@ -41,7 +41,7 @@ Notas sobre o DigitArq:
 ## Madeira
 
 - **Arquivo e Biblioteca da Madeira (ABM)**. Pesquisa no **Archeevo** (`arquivo-abm.madeira.gov.pt`).
-- Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. A base de casamentos não dá os pais dos noivos.
+- Pesquisa avançada: nomes no campo do título, intervalo de datas, e a freguesia em "fundos/coleções". O índice nominal dos batismos é sobretudo **a partir de 1860**; antes disso, folheia as imagens. Muitas descrições por assento já dão os pais dos noivos, os avós nos nascimentos civis e os averbamentos nos batismos (verificado em pesquisas a 8 de dezembro de 2026; nem todos os registos as têm). **Para a Madeira entre 1860 e 1975, começa pelo ABM** e só depois pelo texto completo do FamilySearch.
 - A pesquisa do Archeevo é **instável** (a mesma pesquisa dá milhares de resultados ou zero, sem padrão) e não permite leitura automática: consulta-o tu, no browser, e repete antes de concluir.
 - Pedidos de cópias e de busca são pagos e feitos com conta; se o link de download falhar, escreve ao arquivo.
 - **Navegar no Archeevo** (receita de um caso real; confirma se mudou): a caixa de pesquisa da página inicial só encontra títulos de volumes, não nomes dentro dos livros. Abre a descrição do volume e usa o botão **Visualizar**; o endereço do visualizador tem a forma `/viewer/descriptions/<descrição>/<imagem>`. Há painel de miniaturas, setas no fundo e «ajustar à altura» para ver a página inteira; amplia por região para ler. Em livros de batismos do fim do séc. XIX há um assento por página e a ordem das imagens nem sempre segue o número do assento: confirma pela margem.
