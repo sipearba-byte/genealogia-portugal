@@ -63,3 +63,5 @@ Não passes tudo a limpo de uma vez. Por esta ordem:
 
 ## 6. Continuar noutra conversa e poupar créditos
 No fim de cada sessão guarda a árvore, uma nota (achados, zeros, próximos três alvos) e o registo de pesquisas na mesma pasta. Na sessão seguinte abre uma **conversa nova** e lê só essa pasta; é mais barato do que arrastar uma conversa longa. Se tens acesso à pasta, lê-a tu em vez de pedir à pessoa para colar.
+
+Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; quando o apelido são duas ou mais palavras («da Silva», «Costa Pimenta»), acrescenta o campo `apelido` à pessoa.
