@@ -38,7 +38,7 @@ def _ano(p):
 
 def possivelmente_vivo(p, pessoas=None):
     """Na dúvida, trata como vivo. Sem óbito: vivo se nasceu há menos de 100 anos; sem data de
-    nascimento, só é dado como falecido se tiver um filho nascido há mais de 100 anos."""
+    nascimento, só é dado como falecido se tiver um descendente nascido há mais de 100 anos."""
     if p.get("obito"):
         return False
     hoje = datetime.date.today().year
@@ -46,11 +46,16 @@ def possivelmente_vivo(p, pessoas=None):
     if a is not None:
         return hoje - a < 100
     if pessoas:
-        for q in pessoas.values():
-            if p.get("id") in (q.get("pai"), q.get("mae")):
-                aq = _ano(q)
-                if aq is not None and hoje - aq >= 100:
-                    return False
+        fila, vistos = [p.get("id")], set()
+        while fila:  # filhos, netos, ...
+            pid = fila.pop()
+            for q in pessoas.values():
+                if pid in (q.get("pai"), q.get("mae")) and q.get("id") not in vistos:
+                    vistos.add(q.get("id"))
+                    fila.append(q.get("id"))
+                    aq = _ano(q)
+                    if aq is not None and hoje - aq >= 100:
+                        return False
     return True
 
 
