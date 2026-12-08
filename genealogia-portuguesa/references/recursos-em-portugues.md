@@ -3,7 +3,7 @@
 *Verificado em dezembro de 2026 por pesquisa; vários sites bloquearam leitura automática. Confirma antes de dar como certo.*
 
 ## Arquivos e portais
-- **DigitArq** (plataforma única desde abril de 2025: Torre do Tombo, 15 distritais, AHU, CPF); **tombo.pt** (agregador independente de um só autor, 26 instituições, sem imagens próprias); **Portal Português de Arquivos** (portal.arquivos.pt, milhões de descrições de dezenas de fontes).
+- **DigitArq** (plataforma única desde abril de 2025: Torre do Tombo, 15 distritais, AHU, CPF); **tombo.pt** (agregador independente de um só autor, sem imagens próprias); **arquivos.eu** (recupera links antigos do DigitArq); a **wiki do FamilySearch sobre Portugal** (glossário e páginas por distrito); **Portal Português de Arquivos** (portal.arquivos.pt, milhões de descrições de dezenas de fontes).
 - **ABM (Madeira)**: índices nominais, passaportes do Funchal (1860–1975) e casamentos desde 1538/1539 em índice; pesquisa por registo só desde cerca de 1860; imagens com marca de água.
 - **Açores**: portal do Governo Regional, registos e passaportes (cerca de 1541–1911, ~900 mil imagens): é preciso saber a ilha e a freguesia.
 - **FamilySearch Madeira**: coleção de índice com imagens (mais de um milhão de registos, datas inconsistentes na página); não a confundas com a pesquisa de texto completo.
