@@ -71,3 +71,11 @@ Para o MyHeritage e outros sites: o GEDCOM toma a última palavra como apelido; 
 - **Ultramar (Cabo Verde e outros):** do lado de lá, o arquivo nacional do país, o registo civil local e as coleções do FamilySearch dão muitas vezes a naturalidade em Portugal. Quem foi como militar, funcionário ou degredado pode não ter passaporte.
 - **Madeira no século XX:** ABM (Archeevo) primeiro: casamentos civis e batismos com averbamentos. Um item pode mostrar as folhas erradas ou um assento cortado: vê os itens vizinhos. Os perfis da árvore do FamilySearch trazem por vezes a ligação direta ao ABM.
 - **Figuras públicas e terceiros:** só antepassados falecidos; filiações incógnitas, doenças ou prisões não vão para nada que se partilhe; diz que a ponte até às pessoas vivas assenta em informação pública, se for o caso.
+
+## 7. Árvores grandes: crescer sem estragar
+Do mesmo caso real (uma árvore de mais de 700 antepassados diretos, trabalhada com vários leitores):
+- **Conta só antepassados diretos.** Antes de dizer «+2», confirma que o casal novo está na linha direta: num lote, um casal bem documentado era de um ramo colateral e não mudava a contagem.
+- **Escolhe as pontas soltas pelo retorno**, não pela ordem da família: livros com imagem e índice, sítios ainda pouco trabalhados, casamentos que nomeiam pais e avós. Uma ponta numa freguesia com livros ilegíveis fica para o pedido ao arquivo.
+- **Trabalha por lotes**: os leitores propõem (com livro e imagem), outro leitor confere às cegas, só depois se aplica. Faz cópia de segurança da árvore antes de cada lote e conta outra vez depois.
+- **Revê os rótulos herdados.** Uma árvore importada mistura «provado» por imagem e por índice. Uma auditoria encontrou filhos nascidos antes do casamento dos pais, pais com 6 a 16 anos e duas pessoas fundidas numa: separa os rótulos antes de crescer.
+- **Diz sempre o número de antepassados diretos** no início de cada atualização: é o que a pessoa quer saber.

@@ -130,6 +130,13 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 - **Livros mal catalogados**: um livro de «crismas» ou «índices» pode ser um livro de batismos completo; ver as primeiras imagens de um livro (às vezes há traslados de assentos mais antigos, copiados em visitação) antes de concluir que a série começa no ano do título.
 - **A invocação da igreja e o nome do pároco** são as chaves de controlo mais seguras.
 
+## 7b. Atalhos que renderam numa pesquisa de 700 antepassados (dezembro de 2026)
+- **Pesquisa de registos por nomes e anos**, lendo o texto da página de resultados, é muito mais rápida do que percorrer o painel «Índice de imagens» de um filme (incompleto, datas misturadas, nomes estragados).
+- **Pesquisa só pelo nome do pai** (sem a mãe), na freguesia e nos anos certos: aparecem os irmãos, e o batismo de um irmão confirma o casal quando o do antepassado não se encontra.
+- Para casamentos, a data exata no filtro (`q.marriageLikeDate.exact=true`) corta os homónimos de outros anos.
+- **A numeração das imagens desfasa-se** (cartões, imagens repetidas ou em falta). Antes de mandar ler um intervalo, faz um mapa imagem → mês/ano com pontos lidos a cada 15 a 30 imagens, e corrige-o quando um ponto não bate.
+- Com vários leitores no mesmo browser, um separador em segundo plano pode ficar com a janela a zero e não mostrar a imagem: fecha-o e abre outro.
+
 ## 8. Vários agentes em paralelo (acrescentado na 0.3.1)
 
 Num caso real, três agentes leram ao mesmo tempo três livros diferentes e encontraram os pais de vários casais numa hora. O que resultou:

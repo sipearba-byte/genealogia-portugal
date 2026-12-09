@@ -6,6 +6,7 @@ Vindas de uma pesquisa real na Madeira.
 - `construir-a-arvore.md`: Madeira no século XX e cuidados com figuras públicas e terceiros.
 - Armadilha 50 (o nome que muda) e regra para anotações sensíveis de catálogo.
 - `scripts/auditoria_arvore.py`: a opção `--todos` não funcionava.
+- De uma árvore real com mais de 700 antepassados diretos: livros restritos no FamilySearch que abrem no ABM sem conta, pesquisa por endereço no Archeevo, grafias normalizadas no índice, índices alfabéticos no fim dos livros, índices do MyHeritage que vêm do ABM; no FamilySearch, pesquisar pelo nome do pai para achar irmãos, datas exatas e mapa imagem → ano; nova secção «Árvores grandes» em `construir-a-arvore.md`.
 
 ## 0.3.1 — dezembro de 2026
 
