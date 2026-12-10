@@ -10,7 +10,7 @@
 
 ## Bases e projetos de voluntários
 - **GenealogiaFB** (blogue, índices de registos paroquiais por distrito, voluntários).
-- **Repositório Genealógico Nacional** (Universidade do Minho, ainda em construção).
+- **Repositório Genealógico Nacional** (Casa de Sarmento, Universidade do Minho, Guimarães; `porgener.csarmento.uminho.pt`): reconstituição de paróquias pelo método de Norberta Amorim, do séc. XVI a 1911, gratuito; mais de um milhão de indivíduos (número de 2016), sobretudo no Norte e em duas ilhas dos Açores (uma é o Pico). Confirma a ligação com os assentos: é uma base derivada.
 - **DIGIGOV** (texto do Diário do Governo, com operadores; exige grafias da época).
 - **Biblioteca Nacional Digital** (nobiliários e a revista *Tombo Histórico e Genealógico*); **Hemeroteca Digital de Lisboa**.
 - **Fontes pagas** (2023): bases de remessas para o Brasil do CEPESE; Genregis (zona de Sabugal); obras como *Genealogias da Madeira e Porto Santo*.

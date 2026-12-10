@@ -1,5 +1,12 @@
 # Alterações
 
+## 0.3.3 — dezembro de 2026
+Depois de uma segunda pesquisa com fontes.
+- MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa (termos de 2026): aí é a pessoa que navega. A Ancestry proíbe acesso acima do uso humano normal.
+- Abreviaturas: mais apelidos, meses (7bro a Xbro), ordinais que não são meses, abreviaturas ambíguas, algarismos que se confundem e numerais romanos, com fonte.
+- Repositório Genealógico Nacional: endereço, cobertura e método.
+- ADN: estado da 23andMe, da Ancestry e da FamilyTreeDNA em 2026.
+
 ## 0.3.2 — dezembro de 2026
 Vindas de uma pesquisa real na Madeira.
 - ABM: as descrições por assento dão muitas vezes os pais; pesquisa avançada por código de referência e título; nomes deformados; itens que mostram folhas vizinhas.

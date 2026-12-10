@@ -28,7 +28,7 @@ Quando a pergunta é aberta («por onde começo?», «de onde vinha a família d
 6. **Antes de anunciar um achado ou mudar uma ligação, procura nas notas.** Pode já estar registado — ou já ter sido refutado.
 7. **Regras sobre plataformas envelhecem depressa.** As referências dizem quando foram verificadas; se tiverem mais de 3 meses, confirma antes de afirmar.
 8. **Pessoas vivas não se publicam.** Usar os nomes de familiares vivos na pesquisa privada é normal (é por onde se começa): não faças sermões sobre isso. A regra é só para publicar ou partilhar. Ver `references/privacidade-e-etica.md`.
-9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). Com vários agentes, no máximo 3 ao mesmo tempo, mesmo que peçam mais. Ver `references/familysearch-texto-completo.md`.
+9. **Respeita os termos das plataformas.** Pesquisa e lê a ritmo humano, na conta da própria pessoa; não automatizes o FamilySearch nem outros sites, não descarregues em massa, não contornes bloqueios (se um site não deixar leitura automática, é a pessoa que o consulta). **MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa** (termos de abril e agosto de 2026): aí é a pessoa que navega, e tu só analisas o texto ou as capturas que ela te der. A Ancestry proíbe acesso acima do «uso humano normal». Com vários agentes, no máximo 3 ao mesmo tempo, mesmo que peçam mais. Ver `references/familysearch-texto-completo.md`.
 
 ## Regras que não podem faltar na resposta (mesmo sem abrir as referências)
 
