@@ -8,6 +8,7 @@ Depois de uma segunda pesquisa com fontes.
 - ADN: estado da 23andMe, da Ancestry e da FamilyTreeDNA em 2026; GEDmatch para segmentos e «Are Your Parents Related?».
 - Texto completo do FamilySearch fora do Labs, sem lista pública de coleções; saídas de IA das plataformas são fontes derivadas.
 - `evals/`: caso novo `myheritage-agente-ia`.
+- `privacidade-e-etica.md`: tabela «Agentes de IA e termos de cada plataforma» e o que fazer quando a pessoa pede para ignorar os termos.
 
 ## 0.3.2 — dezembro de 2026
 Vindas de uma pesquisa real na Madeira.
