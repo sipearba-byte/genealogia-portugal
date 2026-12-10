@@ -5,7 +5,9 @@ Depois de uma segunda pesquisa com fontes.
 - MyHeritage e Geni proíbem agentes de IA mesmo na conta da pessoa (termos de 2026): aí é a pessoa que navega. A Ancestry proíbe acesso acima do uso humano normal.
 - Abreviaturas: mais apelidos, meses (7bro a Xbro), ordinais que não são meses, abreviaturas ambíguas, algarismos que se confundem e numerais romanos, com fonte.
 - Repositório Genealógico Nacional: endereço, cobertura e método.
-- ADN: estado da 23andMe, da Ancestry e da FamilyTreeDNA em 2026.
+- ADN: estado da 23andMe, da Ancestry e da FamilyTreeDNA em 2026; GEDmatch para segmentos e «Are Your Parents Related?».
+- Texto completo do FamilySearch fora do Labs, sem lista pública de coleções; saídas de IA das plataformas são fontes derivadas.
+- `evals/`: caso novo `myheritage-agente-ia`.
 
 ## 0.3.2 — dezembro de 2026
 Vindas de uma pesquisa real na Madeira.

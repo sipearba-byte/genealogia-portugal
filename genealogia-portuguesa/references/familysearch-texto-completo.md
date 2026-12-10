@@ -4,7 +4,9 @@
 
 O FamilySearch transcreveu automaticamente (com IA) milhões de imagens de livros paroquiais que **não têm índice**. A pesquisa de texto completo procura palavras dentro dessas transcrições e devolve o assento com o texto. Para regiões com boa cobertura (a Madeira, por exemplo, desde o século XVI em vários livros), é o motor mais rápido que existe.
 
-Exige conta gratuita no FamilySearch.
+Exige conta gratuita no FamilySearch. Saiu do Labs a 30 de agosto de 2025 (menu Pesquisa > Texto completo). Não há lista pública de que coleções portuguesas têm texto completo: confirma no próprio livro antes de dizer que não tem.
+
+O texto, os resumos e as respostas dos assistentes de IA das plataformas (FamilySearch, Ancestry, MyHeritage) são **fontes derivadas**: servem para encontrar o assento, nunca para o substituir.
 
 ## Índice
 1. Como montar a pesquisa
