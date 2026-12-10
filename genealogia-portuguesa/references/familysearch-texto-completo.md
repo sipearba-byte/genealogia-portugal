@@ -130,6 +130,15 @@ Centenas de pesquisas numa só plataforma mostram o limite **da plataforma**, n�
 - **Livros mal catalogados**: um livro de «crismas» ou «índices» pode ser um livro de batismos completo; ver as primeiras imagens de um livro (às vezes há traslados de assentos mais antigos, copiados em visitação) antes de concluir que a série começa no ano do título.
 - **A invocação da igreja e o nome do pároco** são as chaves de controlo mais seguras.
 
+## 7b. Atalhos que renderam numa pesquisa de 700 antepassados (dezembro de 2026)
+- **Pesquisa de registos por nomes e anos**, lendo o texto da página de resultados, é muito mais rápida do que percorrer o painel «Índice de imagens» de um filme (incompleto, datas misturadas, nomes estragados).
+- **Pesquisa só pelo nome do pai** (sem a mãe), na freguesia e nos anos certos: aparecem os irmãos, e o batismo de um irmão confirma o casal quando o do antepassado não se encontra. Isto só funciona nas coleções indexadas por nome: em várias coleções da Madeira a pesquisa pelos pais deu zero por a coleção não estar indexada assim, e esse zero não prova nada.
+- Para casamentos, a data exata no filtro (`q.marriageLikeDate.exact=true`) corta os homónimos de outros anos.
+- **A numeração das imagens desfasa-se** (cartões, imagens repetidas ou em falta). Antes de mandar ler um intervalo, faz um mapa imagem → mês/ano com pontos lidos a cada 15 a 30 imagens, e corrige-o quando um ponto não bate. Há imagens duplicadas (duas seguidas com a mesma página) e o número no endereço pode estar um abaixo do que o visualizador mostra: confere sempre o fólio ou a data no assento antes de citar.
+- **Uma cópia «em mau estado» no FamilySearch pode estar legível no arquivo**, e o contrário também: no caso real, uma leitura feita no ABM estava errada e a do filme do FamilySearch acertou. Quando um assento importa e a letra é difícil, lê-o nas duas fontes; três leituras concordantes resolvem.
+- **Imagens restritas** (só num centro FamilySearch ou biblioteca afiliada): antes de mandar a pessoa a um centro, procura o mesmo livro com imagem pública no arquivo (na Madeira, o ABM).
+- Com vários leitores no mesmo browser, um separador em segundo plano pode ficar com a janela a zero e não mostrar a imagem: fecha-o e abre outro.
+
 ## 8. Vários agentes em paralelo (acrescentado na 0.3.1)
 
 Num caso real, três agentes leram ao mesmo tempo três livros diferentes e encontraram os pais de vários casais numa hora. O que resultou:

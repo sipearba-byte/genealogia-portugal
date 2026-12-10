@@ -1,5 +1,15 @@
 # Alterações
 
+## 0.3.2 — dezembro de 2026
+Vindas de uma pesquisa real na Madeira.
+- ABM: as descrições por assento dão muitas vezes os pais; pesquisa avançada por código de referência e título; nomes deformados; itens que mostram folhas vizinhas.
+- `construir-a-arvore.md`: Madeira no século XX e cuidados com figuras públicas e terceiros.
+- Armadilha 50 (o nome que muda) e regra para anotações sensíveis de catálogo.
+- `scripts/auditoria_arvore.py`: a opção `--todos` não funcionava.
+- De uma árvore real com mais de 700 antepassados diretos: livros restritos no FamilySearch que abrem no ABM sem conta, pesquisa por endereço no Archeevo, grafias normalizadas no índice, índices alfabéticos no fim dos livros, índices do MyHeritage que vêm do ABM; no FamilySearch, pesquisar pelo nome do pai para achar irmãos, datas exatas e mapa imagem → ano; nova secção «Árvores grandes» em `construir-a-arvore.md`.
+- Da continuação da mesma pesquisa: a pesquisa pelos pais só funciona em coleções indexadas por nome; imagens duplicadas e números desfasados; ler um assento difícil no FamilySearch e no arquivo; imagens restritas que estão públicas no arquivo; no ABM, prefixo curto do código e base do número da imagem por livro; em «Árvores grandes», dois assentos à vista para subir de grau, livro anterior que não existe, corrigir o nome pela fonte, pistas refutadas e rendimento real da leitura.
+- Depois de uma pesquisa com fontes (dezembro de 2026): prazos de acesso corrigidos (DL 16/93, art. 17.º; Lei 26/2016; Lei 58/2019, art. 17.º); base legal da transferência do registo civil (DL 324/2007, art. 15.º); leituras concordantes que podem estar todas erradas; texto completo do FamilySearch que troca papéis; aviso do ABM sobre descrições recentes por rever; endereço da plataforma dos Açores.
+
 ## 0.3.1 — dezembro de 2026
 
 - Guia novo `references/construir-a-arvore.md`: ordem geral, ciclo geração a geração, quando parar, passar achados para o ficheiro, arrumar material.

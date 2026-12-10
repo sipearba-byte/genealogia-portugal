@@ -172,10 +172,10 @@ def colapso(pessoas):
 
 
 def main():
-    if len(sys.argv) != 2:
+    if len([a for a in sys.argv[1:] if a != "--todos"]) != 1:
         print(__doc__)
         sys.exit(1)
-    pessoas = carregar(sys.argv[1])
+    pessoas = carregar([a for a in sys.argv[1:] if a != "--todos"][0])
     avisos = auditar(pessoas)
     certezas = defaultdict(int)
     for p in pessoas.values():
