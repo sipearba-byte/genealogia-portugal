@@ -57,6 +57,15 @@
 | d.o, d.a | dito, dita |
 | m.er, mer | mulher |
 | freg.a | freguesia |
+| Alz, Alv.z | Álvares (o índice pode escrever «Alves») |
+| Piz | Pires |
+| f.o, f.a, leg.o | filho, filha, legítimo |
+| 7bro, Sbro / 8bro / 9bro / Xbro | setembro / outubro / novembro / dezembro (X = dez) |
+| P.o | Pedro ou Paulo (ambígua) |
+| V.te | Vicente ou vinte (ambígua) |
+| Fr. | Frei ou Freire (ambígua) |
+
+Atenção: «8.º» e «9.º» sem «bro» são ordinais (oitavo, nono), não meses. Nos números, os algarismos 1 e 7, 5 e 9 confundem-se; os numerais romanos aparecem muitas vezes em minúscula e um sinal parecido com «U» separa os milhares («1 U DXCI» = 1591). Fonte: BYU Script Tutorial, «Common Abbreviations» (português); referência impressa: E. Borges Nunes, *Abreviaturas Paleográficas Portuguesas* (Lisboa, 1981).
 
 Uma abreviatura expandida é **um palpite**: só aceites a leitura quando a vires por extenso noutro assento da mesma pessoa. Os assentos mais antigos costumam abreviar menos.
 

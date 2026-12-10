@@ -23,9 +23,9 @@ Um total sozinho não diz qual é o parentesco, e com endogamia os totais saem i
 
 ## Mudanças recentes nas empresas
 - **MyHeritage**: deixou de aceitar ficheiros de ADN de outras empresas (2025) e passou a fazer sequenciação de baixa cobertura do genoma completo; os kits novos dão o ficheiro bruto habitual (CSV/TXT) e, à parte, um CRAM. Não faz Y-ADN nem ADNmt. A FamilyTreeDNA não aceita estes testes por sequenciação nem o CRAM (antes de carregar um ficheiro, vê as datas aceites na ajuda deles).
-- **Ancestry e 23andMe** não aceitam ficheiros de fora. A 23andMe mudou de dono em 2025, depois de falência.
-- **FamilyTreeDNA**: Y-ADN (incluindo Big Y), ADNmt e projetos de grupo; aceita alguns ficheiros de outras empresas.
-- **GEDmatch**: comparação entre empresas; tem opções de partilha com autoridades — lê e decide.
+- **Ancestry e 23andMe** não aceitam ficheiros de fora. A Ancestry continua sem navegador de cromossomas (mostra o total e o maior segmento). A 23andMe passou em julho de 2025 para a TTAM, uma fundação sem fins lucrativos; em 2026 voltou a ter uma comparação de segmentos.
+- **FamilyTreeDNA**: Y-ADN (incluindo Big Y), ADNmt e projetos de grupo; aceita alguns ficheiros de outras empresas. Desde agosto de 2026 os ficheiros transferidos já não têm navegador de cromossomas (continuam a ter *matches* e descarga de segmentos); há um teste novo por sequenciação.
+- **GEDmatch**: comparação entre empresas e o único sítio para ver segmentos de quem testou só na Ancestry; tem a ferramenta «Are Your Parents Related?» (útil em famílias endogâmicas) e opções de partilha com autoridades — lê e decide.
 - **Nunca colas tokens ou credenciais da tua conta de ADN num site ou ferramenta de terceiros** (nem em «truques» que prometem mais dados). Percentagens abaixo de 1 % são ruído estatístico, não sinal. Ferramentas que leem o ficheiro bruto só no teu browser são menos arriscadas, mas confirma o que fazem antes de o carregares.
 
 ## Endogamia
