@@ -7,6 +7,7 @@ Vindas de uma pesquisa real na Madeira.
 - Armadilha 50 (o nome que muda) e regra para anotações sensíveis de catálogo.
 - `scripts/auditoria_arvore.py`: a opção `--todos` não funcionava.
 - De uma árvore real com mais de 700 antepassados diretos: livros restritos no FamilySearch que abrem no ABM sem conta, pesquisa por endereço no Archeevo, grafias normalizadas no índice, índices alfabéticos no fim dos livros, índices do MyHeritage que vêm do ABM; no FamilySearch, pesquisar pelo nome do pai para achar irmãos, datas exatas e mapa imagem → ano; nova secção «Árvores grandes» em `construir-a-arvore.md`.
+- Da continuação da mesma pesquisa: a pesquisa pelos pais só funciona em coleções indexadas por nome; imagens duplicadas e números desfasados; ler um assento difícil no FamilySearch e no arquivo; imagens restritas que estão públicas no arquivo; no ABM, prefixo curto do código e base do número da imagem por livro; em «Árvores grandes», dois assentos à vista para subir de grau, livro anterior que não existe, corrigir o nome pela fonte, pistas refutadas e rendimento real da leitura.
 
 ## 0.3.1 — dezembro de 2026
 

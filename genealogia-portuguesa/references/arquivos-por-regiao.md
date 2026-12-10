@@ -46,6 +46,8 @@ Notas sobre o DigitArq:
 - **Livros restritos no FamilySearch podem abrir no ABM sem sessão iniciada.** Num caso real (9 de dezembro de 2026), livros de batismos e casamentos dos séculos XVII e XVIII que o FamilySearch só mostra num centro FamilySearch abriram no Archeevo, sem conta: Guia de Fundos, a paróquia, a série e o livro, depois **Visualizar**. Antes de dar um livro como inacessível, procura-o nos dois sítios.
 - **Pesquisa por endereço**: a lista de resultados aceita os filtros no próprio endereço (`filter.ReferenceCode.Like=<código da série>` e `filter.UnitTitle.ContainsAllWords=<nomes>`), o que poupa cliques quando procuras muitos casais na mesma série.
 - **O índice normaliza a grafia** («Manoel» passa a «Manuel»; usa «Álvares», não «Alves», se é assim que o índice escreve): pesquisa com a grafia do índice, não com a do assento.
+- Para apanhar todas as paróquias de um concelho numa só pesquisa, usa um prefixo curto do código (por exemplo `PT/ABM/P` com o nome no título) em vez do código completo de uma série.
+- Livros sem títulos por assento lêem-se folha a folha. Em muitos livros o número da imagem no endereço é o primeiro número do livro mais a posição: anota essa base por livro para saltar direto para a imagem certa (confirma sempre a data).
 - Um item sem o botão **Visualizar objetos digitais** não tem imagem: é só índice.
 - Os números das imagens nem sempre são seguidos e a imagem ligada a um item pode mostrar outro assento: confirma a data e os nomes no assento, e usa as setas em vez de calcular o número.
 - Alguns livros paroquiais (por exemplo de Ribeira Brava, séculos XVII-XVIII) têm no fim um **índice alfabético** com o nome da criança, os pais e o fólio. Lê-o antes de folhear o livro inteiro; a ordem é por nome próprio.
