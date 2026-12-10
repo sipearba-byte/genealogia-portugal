@@ -10,7 +10,8 @@
 - O erro inverso também existe: o modelo **inventa arcaísmos** que não estão na fonte.
 - **Pedir ao mesmo modelo que se corrija não ajuda**, e corrigir só a partir do texto (sem a imagem) pode piorar.
 - O que mais ajuda é **comparar leituras de modelos de famílias diferentes** e rever só onde discordam: num estudo em inglês, as divergências cobriram ~4% do texto e apanharam ~3/4 dos erros restantes.
-- A transcrição automática do FamilySearch (texto completo) tem erros; o próprio FamilySearch manda verificar a imagem.
+- A transcrição automática do FamilySearch (texto completo) tem erros; o próprio FamilySearch manda verificar a imagem. Também troca papéis: num assento açoriano, deu à criança os pais da madrinha (relato de utilizadores). Usa-a só para encontrar o assento.
+- **Quando duas ou três leituras concordam, podem estar todas erradas.** No estudo de 2026 com três modelos, cerca de 33 erros passaram por todos porque todos leram o mesmo errado. A concordância diminui a revisão, não a dispensa nos nomes, datas, pais e padrinhos.
 - Os modelos têm enviesamento para o inglês: os números ingleses não se transferem diretamente para um pároco rural de 1640.
 
 ## Protocolo
